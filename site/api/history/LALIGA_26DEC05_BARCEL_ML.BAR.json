@@ -1,0 +1,98 @@
+{
+ "desk": "prediction",
+ "market_id": "LALIGA_26DEC05_BARCEL_ML.BAR",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($408 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.855).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $9,425 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.855,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "LALIGA_26DEC05_BARCEL_ML.BAR",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($408 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($407 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.855).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $10,929 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.855,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "LALIGA_26DEC05_BARCEL_ML.BAR",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($407 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($408 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.855).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $10,929 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.855,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "LALIGA_26DEC05_BARCEL_ML.BAR",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($408 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($408 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.855).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $2,247 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.855,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "LALIGA_26DEC05_BARCEL_ML.BAR",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($408 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "desk": "prediction",
+ "market_id": "VARIATIONAL_FDV_1D_SCL.0_5B",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "One holder is 83.9% of the listed long side ($284 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Tight book: 0.3\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2575,
+   "fair_price_basis": "pascal_mid",
+   "label": "TRUSTED",
+   "market_id": "VARIATIONAL_FDV_1D_SCL.0_5B",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "One holder is 83.9% of the listed long side ($286 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Tight book: 0.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.259,
+   "fair_price_basis": "pascal_mid",
+   "label": "TRUSTED",
+   "market_id": "VARIATIONAL_FDV_1D_SCL.0_5B",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "One holder is 83.9% of the listed long side ($286 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Tight book: 0.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.259,
+   "fair_price_basis": "pascal_mid",
+   "label": "TRUSTED",
+   "market_id": "VARIATIONAL_FDV_1D_SCL.0_5B",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "One holder is 83.9% of the listed long side ($286 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Tight book: 0.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.259,
+   "fair_price_basis": "pascal_mid",
+   "label": "TRUSTED",
+   "market_id": "VARIATIONAL_FDV_1D_SCL.0_5B",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}

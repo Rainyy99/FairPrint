@@ -1,0 +1,106 @@
+{
+ "desk": "prediction",
+ "market_id": "RUS_EU_STRIKE_BY.26DEC31",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 72.6% of the listed long side ($178 listed)."
+   ],
+   "bull_evidence": [
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.228).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.228,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNRESOLVABLE",
+   "market_id": "RUS_EU_STRIKE_BY.26DEC31",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $4 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 72.6% of the listed long side ($177 listed)."
+   ],
+   "bull_evidence": [
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.228).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.228,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNRESOLVABLE",
+   "market_id": "RUS_EU_STRIKE_BY.26DEC31",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 72.6% of the listed long side ($180 listed)."
+   ],
+   "bull_evidence": [
+    "Pascal's mid is within 0.8\u00a2 of the Polymarket mirror (0.238).",
+    "Tight book: 1.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2385,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNRESOLVABLE",
+   "market_id": "RUS_EU_STRIKE_BY.26DEC31",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $7 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $7 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 72.6% of the listed long side ($164 listed)."
+   ],
+   "bull_evidence": [
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.208).",
+    "Tight book: 0.5\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2085,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNRESOLVABLE",
+   "market_id": "RUS_EU_STRIKE_BY.26DEC31",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $7 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}
