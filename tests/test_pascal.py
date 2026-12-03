@@ -106,9 +106,11 @@ class TestPascalSnapshot(unittest.TestCase):
     def test_holder_concentration_bounds(self):
         holders = raw("top_holders")
         checked = 0
+        both_sides = 0
         for sym in holders["data"]["holders"]:
             conc = pascal.holder_concentration(holders, sym)
             self.assertIsNotNone(conc, sym)
+            present = []
             for side in ("longs", "shorts"):
                 share = conc[side]["top1_share_of_listed"]
                 if share is not None:
@@ -117,7 +119,14 @@ class TestPascalSnapshot(unittest.TestCase):
                     self.assertGreaterEqual(
                         conc[side]["top3_share_of_listed"], share, sym)
                     checked += 1
+                    present.append(side)
+            if len(present) == 2:
+                both_sides += 1
         self.assertGreater(checked, 0)
+        # the real snapshot has markets with holders on BOTH sides
+        # (short sizes are negative as published — magnitudes must
+        # still produce shares, never a silent None)
+        self.assertGreater(both_sides, 0)
 
     def test_resolved_records_have_outcomes(self):
         rows = pascal.resolved_records(raw("resolved_24h"))

@@ -302,7 +302,10 @@ def holder_concentration(holders_payload, symbol: str) -> dict | None:
         return None
 
     def side(rows):
-        sizes = sorted((parse_float((r.get("position") or {}).get("size")) or 0.0
+        # Position sizes are signed as published: longs positive,
+        # shorts NEGATIVE (verified on the real payload) — shares are
+        # computed on magnitudes.
+        sizes = sorted((abs(parse_float((r.get("position") or {}).get("size")) or 0.0)
                         for r in rows or []), reverse=True)
         total = sum(sizes)
         if total <= 0:
