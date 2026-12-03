@@ -16,6 +16,7 @@ from __future__ import annotations
 import gzip
 import hashlib
 import json
+import threading
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -88,6 +89,7 @@ class SnapshotWriter:
         self.stamp = stamp
         self.venue = venue
         self.files: dict[str, dict] = {}
+        self._lock = threading.Lock()
 
     def write_json(self, name: str, payload, meta: dict,
                    compact: bool = False) -> Path:
@@ -96,20 +98,22 @@ class SnapshotWriter:
                 if compact else
                 json.dumps(payload, indent=1, sort_keys=True))
         path.write_text(body, encoding="utf-8")
-        self.files[f"{name}.json"] = {
-            **meta,
-            "sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
-        }
+        with self._lock:
+            self.files[f"{name}.json"] = {
+                **meta,
+                "sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
+            }
         return path
 
     def write_text(self, name: str, text: str, meta: dict) -> Path:
         path = self.dir / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")
-        self.files[name] = {
-            **meta,
-            "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
-        }
+        with self._lock:
+            self.files[name] = {
+                **meta,
+                "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+            }
         return path
 
     def finish(self, extra: dict | None = None) -> Path:

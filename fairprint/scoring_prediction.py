@@ -358,6 +358,12 @@ def score_market(market, mirror_rec, rules_screen, book, concentration,
         label = "TRUSTED"
     else:
         label = "INSUFFICIENT_DATA"
+    if label == "INSUFFICIENT_DATA":
+        # No fair claim exists for a market the bureau cannot judge:
+        # the mid/mark is a reference print, not a fair price, and
+        # publishing it as one invites a consumer (the desk did, in
+        # the 3 Dec cycles) to trade mark-mid noise against it.
+        fair_price, basis = None, None
     if flags:
         score = min(score, 65.0)
     score = max(0.0, min(100.0, score))

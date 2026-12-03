@@ -54,6 +54,23 @@ class TestPredictionScorer(unittest.TestCase):
             PSNAP.name, now_ms=self.now_ms,
             mirror_expected=mrec is not None, **kw)
 
+    # ---------------------------------------------------------- fair price discipline
+    def test_insufficient_data_carries_no_fair_price(self):
+        # Regression (3 Dec desk bug): an INSUFFICIENT_DATA verdict
+        # must not publish a fair price — the desk opened 99
+        # positions against the placeholder mid before the gate was
+        # fixed to require the MISPRICED label.
+        found = 0
+        for m in self.shortlist:
+            v = self.score(m["symbol"])
+            if v.label == "INSUFFICIENT_DATA":
+                self.assertIsNone(v.fair_price, m["symbol"])
+                self.assertIsNone(v.fair_price_basis, m["symbol"])
+                found += 1
+                if found >= 25:
+                    break
+        self.assertGreater(found, 0)
+
     # ---------------------------------------------------------- rules screen
     def test_screen_covers_cached_rules(self):
         self.assertGreater(len(self.screens), 50)

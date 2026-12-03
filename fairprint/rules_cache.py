@@ -14,10 +14,13 @@ from __future__ import annotations
 
 import hashlib
 import json
+import threading
 from pathlib import Path
 
 from . import pascal, snapshots
 from .scoring_prediction import screen_rules
+
+_INDEX_LOCK = threading.Lock()
 
 
 def _index_path(cache_dir: Path) -> Path:
@@ -44,21 +47,27 @@ def get_rules(cache_dir, symbol: str, rules_url: str):
     ``changed`` means the text behind a previously-seen market moved.
     """
     cache_dir = Path(cache_dir)
-    index = _load_index(cache_dir)
-    entry = index.get(symbol)
     path = cache_dir / "rules" / f"{symbol}.md"
+    with _INDEX_LOCK:
+        entry = _load_index(cache_dir).get(symbol)
     if entry and entry.get("rules_url") == rules_url and path.is_file():
         return path.read_text(encoding="utf-8"), {**entry, "cached": True,
                                                   "changed": False}
+    # the network fetch stays OUTSIDE the lock (the tranche fetches in
+    # parallel); only the index read-modify-write is serialised
     text = pascal.fetch_rules(rules_url)
     digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
-    changed = bool(entry and entry.get("sha256") != digest)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
-    index[symbol] = {"rules_url": rules_url, "sha256": digest,
-                     "fetched_at": snapshots.iso(snapshots.utcnow())}
-    _save_index(cache_dir, index)
-    return text, {**index[symbol], "cached": False, "changed": changed}
+    with _INDEX_LOCK:
+        index = _load_index(cache_dir)
+        changed = bool(index.get(symbol)
+                       and index[symbol].get("sha256") != digest)
+        index[symbol] = {"rules_url": rules_url, "sha256": digest,
+                         "fetched_at": snapshots.iso(snapshots.utcnow())}
+        _save_index(cache_dir, index)
+        stored = index[symbol]
+    return text, {**stored, "cached": False, "changed": changed}
 
 
 def screen_for(cache_dir, symbol: str, rules_url: str):

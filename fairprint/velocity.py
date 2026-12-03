@@ -22,6 +22,7 @@ tests re-derive them every cycle):
 
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from . import snapshots
@@ -111,7 +112,8 @@ def fetch_snapshot(data_dir, symbols=PERP_SYMBOLS, funding_pages: int = 4,
 
     markets, meta = snapshots.http_get_json(f"{DATA_BASE}/stats/markets")
     writer.write_json("markets", markets, meta)
-    for symbol in symbols:
+
+    def fetch_market(symbol):
         funding = fetch_funding(symbol, pages=funding_pages)
         writer.write_json(f"funding_{symbol}", funding, {
             "url": f"{DATA_BASE}/market/{symbol}/fundingRates",
@@ -128,6 +130,11 @@ def fetch_snapshot(data_dir, symbols=PERP_SYMBOLS, funding_pages: int = 4,
         book, meta = snapshots.http_get_json(
             f"{DLOB_BASE}/l2?marketName={symbol}&depth={BOOK_DEPTH}")
         writer.write_json(f"book_{symbol}", book, meta)
+
+    # the five markets are independent of each other (pages within a
+    # market stay sequential); the writer's manifest is lock-guarded
+    with ThreadPoolExecutor(max_workers=len(symbols) or 1) as pool:
+        list(pool.map(fetch_market, symbols))
     liqs, meta = snapshots.http_get_json(f"{DATA_BASE}/stats/liquidations")
     writer.write_json("liquidations", liqs, meta)
     writer.finish({"symbols": list(symbols)})

@@ -1,0 +1,93 @@
+{
+ "desk_realised_pnl": -10705.333900000005,
+ "note": "Paper PnL is published next to calibration, never instead of it. A bureau that is well-calibrated and slightly losing is succeeding; one that is winning and uncalibrated is lucky.",
+ "perps_crowding": {
+  "counts": {
+   "hit": 0,
+   "miss": 0,
+   "pending": 12
+  },
+  "graded": [
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T153001Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T154012Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T153001Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T154012Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T153001Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T154012Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261203T155132Z"
+   }
+  ],
+  "window_hours": 72
+ },
+ "prediction": {
+  "buckets": [],
+  "graded": [],
+  "mean_brier": null,
+  "n": 0
+ },
+ "snapshot_id": "20261203T155132Z"
+}

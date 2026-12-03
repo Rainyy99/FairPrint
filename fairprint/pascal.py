@@ -27,6 +27,7 @@ never silently dropped.
 
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote
 
@@ -46,36 +47,60 @@ def fetch_markets():
     return payload
 
 
+def _parallel(fn, items, workers: int = 8):
+    """Map ``fn`` over ``items`` on a small thread pool, preserving
+    input order in the results.  The venue calls are independent;
+    a failure in any one propagates (a half-fetched snapshot is
+    evidence, never a snapshot)."""
+    items = list(items)
+    if len(items) <= 1:
+        return [fn(x) for x in items]
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return list(pool.map(fn, items))
+
+
 def fetch_books(symbols):
     """Batched /books for the given symbols -> merged envelope whose
     data.books maps symbol -> {bids, asks}."""
-    merged: dict = {}
-    for chunk in _chunks(list(symbols), BATCH):
+    chunks = list(_chunks(list(symbols), BATCH))
+
+    def one(chunk):
         payload, _ = snapshots.http_get_json(
             f"{API_BASE}/books?symbols={_join(chunk)}")
-        merged.update((payload.get("data") or {}).get("books") or {})
+        return (payload.get("data") or {}).get("books") or {}
+
+    merged: dict = {}
+    for books in _parallel(one, chunks):
+        merged.update(books)
     return {"status": "success", "data": {"books": merged}}
 
 
 def fetch_trades(symbols, limit: int = 100):
     """Per-symbol /trades (the endpoint's limit is global, so a batch
     call would starve all but one symbol).  Returns {symbol: payload}."""
-    out = {}
-    for symbol in symbols:
+    symbols = list(symbols)
+
+    def one(symbol):
         payload, _ = snapshots.http_get_json(
             f"{API_BASE}/trades?symbols={quote(symbol, safe='')}"
             f"&limit={limit}")
-        out[symbol] = payload
-    return out
+        return payload
+
+    return dict(zip(symbols, _parallel(one, symbols)))
 
 
 def fetch_top_holders(symbols):
     """Batched /top-holders -> merged envelope, data.holders by symbol."""
-    merged: dict = {}
-    for chunk in _chunks(list(symbols), BATCH):
+    chunks = list(_chunks(list(symbols), BATCH))
+
+    def one(chunk):
         payload, _ = snapshots.http_get_json(
             f"{API_BASE}/top-holders?symbols={_join(chunk)}")
-        merged.update((payload.get("data") or {}).get("holders") or {})
+        return (payload.get("data") or {}).get("holders") or {}
+
+    merged: dict = {}
+    for holders in _parallel(one, chunks):
+        merged.update(holders)
     return {"status": "success", "data": {"holders": merged}}
 
 
@@ -234,6 +259,26 @@ def build_shortlist(records, now_ms: int | None = None):
         else:
             shortlist.append(m)
     return shortlist, unscored
+
+
+def book_levels(books_payload, symbol: str) -> dict | None:
+    """One symbol's raw book levels (best-first), for the settlement
+    guard's exit walking: {bids: [{price, size}], asks: [...]}."""
+    book = ((books_payload or {}).get("data") or {}).get("books", {}).get(symbol)
+    if not book:
+        return None
+
+    def conv(levels, reverse):
+        out = []
+        for price, size in levels or []:
+            p, s = parse_float(price), parse_float(size)
+            if p is None or s is None:
+                continue
+            out.append({"price": p, "size": s})
+        return sorted(out, key=lambda lv: -lv["price"] if reverse else lv["price"])
+
+    return {"bids": conv(book.get("bids"), True),
+            "asks": conv(book.get("asks"), False)}
 
 
 def book_depth(books_payload, symbol: str) -> dict | None:
