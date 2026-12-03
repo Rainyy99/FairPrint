@@ -1,0 +1,44 @@
+{
+ "bear_evidence": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $7 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $7 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 72.6% of the listed long side ($164 listed)."
+ ],
+ "bull_evidence": [
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.208).",
+  "Tight book: 0.5\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.2085,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNRESOLVABLE",
+ "market_id": "RUS_EU_STRIKE_BY.26DEC31",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $7 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "38d8a6793d86daf6429d7e6182eebd80a660336e3ad4526ee11a2bdc08c27a83",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

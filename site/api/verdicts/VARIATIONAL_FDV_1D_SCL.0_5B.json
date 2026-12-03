@@ -1,0 +1,35 @@
+{
+ "bear_evidence": [
+  "One holder is 83.9% of the listed long side ($286 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the most liquid price source available) and state their settlement values.",
+  "Tight book: 0.2\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.259,
+ "fair_price_basis": "pascal_mid",
+ "label": "TRUSTED",
+ "market_id": "VARIATIONAL_FDV_1D_SCL.0_5B",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": null,
+  "deviation_clause": false,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "6c7f2dc206f13169a99b2d10b75b4443192a8cd65fa2f142cd054f8270dd1b93",
+  "settlement_values_stated": true,
+  "source_name": "the most liquid price source available"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

@@ -1,0 +1,45 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 100.0% of the listed long side ($159 listed) \u2014 a settlement-relevant share in one hand.",
+  "Dust-priced certainty: the print is 2.7\u00a2 with resolution 199 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from the NBA; a consensus of credible reporting may also be used) and state their settlement values.",
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.025).",
+  "Tight book: 0.5\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.10000000000000044,
+ "fair_price": 0.0255,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "NBA_2027_CHAMPION.DEN",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Concentrated OI: one holder is 100.0% of the listed long side ($159 listed) \u2014 a settlement-relevant share in one hand.",
+  "Dust-priced certainty: the print is 2.7\u00a2 with resolution 199 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x6f27ddb01fa63c7993ffa02611613ab2c1dcef7e7f9ecad74eb8ed6b5ac7a46d",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "59eaf546eb94b5f2b53a7baa7bbb27817c9ee5c41c614d545cefb7b64ceafdc4",
+  "settlement_values_stated": true,
+  "source_name": "official information from the NBA; a consensus of credible reporting may also be used"
+ },
+ "score": 48.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed short side ($14 listed).",
+  "Dust-priced certainty: the print is 97.0\u00a2 with resolution 394 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the most liquid price source available) and state their settlement values.",
+  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.973).",
+  "Tight book: 1.9\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.2500000000000058,
+ "fair_price": 0.973,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "VARIATIONAL_FDV_1D_ABOVE.200M",
+ "red_flags": [
+  "Dust-priced certainty: the print is 97.0\u00a2 with resolution 394 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x195b7365dc4011dc6f7e1acb52cb42c6a54ebea9b8ef00b84a0cadb985412ca6",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "0010ac4c5c3fee949856049a181746c132ef1570afa0038b4263e619e99751ad",
+  "settlement_values_stated": true,
+  "source_name": "the most liquid price source available"
+ },
+ "score": 65.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}
