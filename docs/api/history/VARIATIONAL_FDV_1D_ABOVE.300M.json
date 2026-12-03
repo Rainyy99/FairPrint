@@ -1,0 +1,86 @@
+{
+ "desk": "prediction",
+ "market_id": "VARIATIONAL_FDV_1D_ABOVE.300M",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed short side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.958).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9575,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "VARIATIONAL_FDV_1D_ABOVE.300M",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed short side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.958).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9575,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "VARIATIONAL_FDV_1D_ABOVE.300M",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed short side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.958).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9575,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "VARIATIONAL_FDV_1D_ABOVE.300M",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed short side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.958).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9575,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "VARIATIONAL_FDV_1D_ABOVE.300M",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}

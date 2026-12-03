@@ -1,0 +1,85 @@
+{
+ "desk": "prediction",
+ "market_id": "NBA_26DEC03_CLECHI_SP.CLE_4",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 2.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.46799999999999997,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "NBA_26DEC03_CLECHI_SP.CLE_4",
+   "red_flags": [],
+   "score": 77.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "The \u00b12% book holds only $92 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.46499999999999997,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "NBA_26DEC03_CLECHI_SP.CLE_4",
+   "red_flags": [],
+   "score": 77.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.46499999999999997,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "NBA_26DEC03_CLECHI_SP.CLE_4",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $4,399 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "NBA_26DEC03_CLECHI_SP.CLE_4",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}

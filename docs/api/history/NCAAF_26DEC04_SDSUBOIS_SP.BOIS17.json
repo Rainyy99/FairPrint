@@ -1,0 +1,82 @@
+{
+ "desk": "prediction",
+ "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS17",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.495,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS17",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.495,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS17",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.495,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS17",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS17",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}

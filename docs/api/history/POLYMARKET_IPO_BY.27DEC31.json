@@ -1,0 +1,90 @@
+{
+ "desk": "prediction",
+ "market_id": "POLYMARKET_IPO_BY.27DEC31",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "Spread is 10.7\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($207 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (Polymarket's official communications, including press releases, its website, and verified social media accounts) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3315,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "POLYMARKET_IPO_BY.27DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($207 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "Spread is 10.7\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($207 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (Polymarket's official communications, including press releases, its website, and verified social media accounts) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3315,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "POLYMARKET_IPO_BY.27DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($207 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "Spread is 10.7\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($207 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (Polymarket's official communications, including press releases, its website, and verified social media accounts) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3315,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "POLYMARKET_IPO_BY.27DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($207 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "Spread is 10.7\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($207 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (Polymarket's official communications, including press releases, its website, and verified social media accounts) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3315,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "POLYMARKET_IPO_BY.27DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($207 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}

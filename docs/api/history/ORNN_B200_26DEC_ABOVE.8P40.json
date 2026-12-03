@@ -1,0 +1,82 @@
+{
+ "desk": "prediction",
+ "market_id": "ORNN_B200_26DEC_ABOVE.8P40",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.825,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "ORNN_B200_26DEC_ABOVE.8P40",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.815,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "ORNN_B200_26DEC_ABOVE.8P40",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.815,
+   "fair_price_basis": "pascal_mid",
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "ORNN_B200_26DEC_ABOVE.8P40",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "ORNN_B200_26DEC_ABOVE.8P40",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}

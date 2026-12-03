@@ -1,0 +1,97 @@
+{
+ "desk": "prediction",
+ "market_id": "TOPMOVIE_2026.SPIDER_MAN_BND",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 99.8% of the listed long side ($4,185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.795).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.795,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TOPMOVIE_2026.SPIDER_MAN_BND",
+   "red_flags": [
+    "Concentrated OI: one holder is 99.8% of the listed long side ($4,185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 99.8% of the listed long side ($4,185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.795).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $1,004 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.795,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TOPMOVIE_2026.SPIDER_MAN_BND",
+   "red_flags": [
+    "Concentrated OI: one holder is 99.8% of the listed long side ($4,185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 99.8% of the listed long side ($4,185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.795).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $1,004 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.795,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TOPMOVIE_2026.SPIDER_MAN_BND",
+   "red_flags": [
+    "Concentrated OI: one holder is 99.8% of the listed long side ($4,185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 99.8% of the listed long side ($4,137 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.785).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $1,361 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.785,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TOPMOVIE_2026.SPIDER_MAN_BND",
+   "red_flags": [
+    "Concentrated OI: one holder is 99.8% of the listed long side ($4,137 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}
