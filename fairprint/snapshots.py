@@ -89,9 +89,12 @@ class SnapshotWriter:
         self.venue = venue
         self.files: dict[str, dict] = {}
 
-    def write_json(self, name: str, payload, meta: dict) -> Path:
+    def write_json(self, name: str, payload, meta: dict,
+                   compact: bool = False) -> Path:
         path = self.dir / f"{name}.json"
-        body = json.dumps(payload, indent=1, sort_keys=True)
+        body = (json.dumps(payload, separators=(",", ":"), sort_keys=True)
+                if compact else
+                json.dumps(payload, indent=1, sort_keys=True))
         path.write_text(body, encoding="utf-8")
         self.files[f"{name}.json"] = {
             **meta,
