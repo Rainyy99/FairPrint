@@ -266,7 +266,11 @@ def book_levels(book_payload) -> dict:
     Bids sorted best-first (descending price), asks best-first
     (ascending).  ``mark_price`` / ``oracle_price`` come from the book
     payload's own scaled fields, cross-checked by the audit against
-    /stats/markets."""
+    /stats/markets.  Each level also carries its source split —
+    ``vamm_size`` (the venue's own AMM curve) vs ``dlob_size``
+    (genuine resting orders): on the first snapshot the ±2% book was
+    >99.9% vAMM, so depth consumers must know which they are reading.
+    """
     def conv(levels):
         out = []
         for lv in levels or []:
@@ -274,8 +278,13 @@ def book_levels(book_payload) -> dict:
             size = parse_float(lv.get("size"))
             if price is None or size is None:
                 continue
-            out.append({"price": price / PRICE_PRECISION,
-                        "size": size / BASE_PRECISION})
+            sources = lv.get("sources") or {}
+            out.append({
+                "price": price / PRICE_PRECISION,
+                "size": size / BASE_PRECISION,
+                "vamm_size": (parse_float(sources.get("vamm")) or 0.0) / BASE_PRECISION,
+                "dlob_size": (parse_float(sources.get("dlob")) or 0.0) / BASE_PRECISION,
+            })
         return out
 
     bids = sorted(conv((book_payload or {}).get("bids")),
@@ -297,22 +306,33 @@ def book_levels(book_payload) -> dict:
 def book_depth(book: dict, pct: float) -> dict:
     """Quote depth within ±pct of the book's mark, per side.
 
-    Returns {bid_quote, ask_quote, band_covered}: band_covered is False
-    when the visible book (100 levels/side max) does not reach the band
-    edge — the depth is then a lower bound and callers must say so."""
+    Returns {bid_quote, ask_quote, band_covered, bid_vamm_share,
+    ask_vamm_share}: band_covered is False when the visible book
+    (100 levels/side max) does not reach the band edge — the depth is
+    then a lower bound and callers must say so.  The vamm shares say
+    how much of the band depth is the venue's own AMM curve rather
+    than resting orders."""
     mark = book.get("mark_price")
     if mark is None:
-        return {"bid_quote": None, "ask_quote": None, "band_covered": False}
+        return {"bid_quote": None, "ask_quote": None, "band_covered": False,
+                "bid_vamm_share": None, "ask_vamm_share": None}
     lo, hi = mark * (1 - pct), mark * (1 + pct)
-    bid_quote = sum(lv["price"] * lv["size"] for lv in book["bids"]
-                    if lv["price"] >= lo)
-    ask_quote = sum(lv["price"] * lv["size"] for lv in book["asks"]
-                    if lv["price"] <= hi)
+
+    def side(levels, in_band):
+        total = sum(lv["price"] * lv["size"] for lv in levels if in_band(lv))
+        vamm = sum(lv["price"] * lv.get("vamm_size", 0.0)
+                   for lv in levels if in_band(lv))
+        share = (vamm / total) if total > 0 else None
+        return total, share
+
+    bid_quote, bid_share = side(book["bids"], lambda lv: lv["price"] >= lo)
+    ask_quote, ask_share = side(book["asks"], lambda lv: lv["price"] <= hi)
     covered = bool(book["bids"] and book["asks"]
                    and book["bids"][-1]["price"] <= lo
                    and book["asks"][-1]["price"] >= hi)
     return {"bid_quote": bid_quote, "ask_quote": ask_quote,
-            "band_covered": covered}
+            "band_covered": covered,
+            "bid_vamm_share": bid_share, "ask_vamm_share": ask_share}
 
 
 def liquidation_records(liq_payload, index_to_symbol: dict) -> list[dict]:

@@ -129,6 +129,21 @@ class TestVelocitySnapshot(unittest.TestCase):
             self.assertGreaterEqual(d2["bid_quote"], d1["bid_quote"], symbol)
             self.assertGreaterEqual(d2["ask_quote"], d1["ask_quote"], symbol)
 
+    def test_book_source_split_is_vamm_dominated(self):
+        # Real-data property (audit, 3 Dec 2026): the visible book is
+        # the venue's own vAMM curve; resting dlob orders are ~zero.
+        # If this ever flips, the scorer's caveat wording must be
+        # revisited — the test exists to make that day loud.
+        book = velocity.book_levels(raw("book_SOL-PERP"))
+        for lv in book["bids"] + book["asks"]:
+            self.assertIn("vamm_size", lv)
+            self.assertIn("dlob_size", lv)
+            self.assertAlmostEqual(lv["vamm_size"] + lv["dlob_size"],
+                                   lv["size"], places=6)
+        d = velocity.book_depth(book, 0.02)
+        self.assertGreater(d["bid_vamm_share"], 0.9)
+        self.assertGreater(d["ask_vamm_share"], 0.9)
+
     def test_liquidations_joined_to_perp_symbols(self):
         idx = velocity.market_index_map(raw("markets"))
         rows = velocity.liquidation_records(raw("liquidations"), idx)
