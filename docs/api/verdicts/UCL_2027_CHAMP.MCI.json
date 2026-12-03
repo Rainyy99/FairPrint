@@ -1,0 +1,43 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 98.9% of the listed long side ($118 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information published by UEFA Champions League; a consensus of credible reporting may also be used) and state their settlement values.",
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.049).",
+  "Tight book: 0.6\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.050000000000000044,
+ "fair_price": 0.0485,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "UCL_2027_CHAMP.MCI",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Concentrated OI: one holder is 98.9% of the listed long side ($118 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xd961e85c58d27699749eaa069e629519e2f4af701a7c2a02a486dca77e101fdc",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "dfa35a5b7b4bea2e61e44abc3bb6630d92393bfc784d091d2d5bfae2f7d5ba3e",
+  "settlement_values_stated": true,
+  "source_name": "official information published by UEFA Champions League; a consensus of credible reporting may also be used"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

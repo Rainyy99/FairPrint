@@ -1,0 +1,22 @@
+{
+ "bear_evidence": [
+  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Tight book: 0.7\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "NFL_26DEC06_CARMIN_ML.CAR",
+ "red_flags": [],
+ "rules_screen": null,
+ "score": 87.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

@@ -1,0 +1,39 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed short side ($18 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from the Government of Spain; a consensus of credible reporting may also be used) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.974).",
+  "Tight book: 1.0\u00a2 spread.",
+  "The \u00b12% book holds $13,437 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.04999999999999449,
+ "fair_price": 0.9735,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "SPAIN_PM_2026.AFEIJOO",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "a3ab2121783f5ecdb79b953c875e4fa88f957d1fe09aedaf99cb1e012d75975c",
+  "settlement_values_stated": true,
+  "source_name": "official information from the Government of Spain; a consensus of credible reporting may also be used"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

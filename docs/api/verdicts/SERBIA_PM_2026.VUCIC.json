@@ -1,0 +1,46 @@
+{
+ "bear_evidence": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 100.0% of the listed long side ($2 listed).",
+  "Dust-priced certainty: the print is 2.4\u00a2 with resolution 59 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "bull_evidence": [
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.023).",
+  "Tight book: 1.7\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.050000000000000044,
+ "fair_price": 0.023,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNRESOLVABLE",
+ "market_id": "SERBIA_PM_2026.VUCIC",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Dust-priced certainty: the print is 2.4\u00a2 with resolution 59 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": "0x9639a6a92c4b2a434ee674c104c7f4660340663b91e418e2be1ee4377971aa32",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "fab993a0f9ea731e7e1a14976166c0b68f4bb82cc2b8334e488b1be56cf95610",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

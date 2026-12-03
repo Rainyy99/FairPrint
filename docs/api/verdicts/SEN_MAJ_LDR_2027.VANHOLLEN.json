@@ -1,0 +1,44 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 79.0% of the listed short side ($284 listed).",
+  "Dust-priced certainty: the print is 0.6\u00a2 with resolution 30 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the individual who is announced as the next Senate Majority Leader after the November 3, 2026, U) and state their settlement values.",
+  "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.003).",
+  "Tight book: 1.0\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.35000000000000003,
+ "fair_price": 0.0025,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "SEN_MAJ_LDR_2027.VANHOLLEN",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Dust-priced certainty: the print is 0.6\u00a2 with resolution 30 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x4270ac599dd53df545ec79ef9026d53e72bfed723febe3450aaf5fdaa4f67429",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "cd8bdb0e762c140d9cf61cd5e1bee23921a2d018d79add6639b0f6237b84320e",
+  "settlement_values_stated": true,
+  "source_name": "the individual who is announced as the next Senate Majority Leader after the November 3, 2026, U"
+ },
+ "score": 53.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

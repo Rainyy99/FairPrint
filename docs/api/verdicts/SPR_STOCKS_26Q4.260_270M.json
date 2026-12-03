@@ -1,0 +1,36 @@
+{
+ "bear_evidence": [
+  "Spread is 18.0\u00a2 wide.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 100.0% of the listed long side ($76 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the EIA series \u201cWeekly U) and state their settlement values."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "SPR_STOCKS_26Q4.260_270M",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": null,
+  "deviation_clause": false,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "0c6089403d838bc5df2f85546af03040baf542d68eba4797b335d13656f2c09a",
+  "settlement_values_stated": true,
+  "source_name": "the EIA series \u201cWeekly U"
+ },
+ "score": 68.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

@@ -1,0 +1,37 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed long side ($44 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.445).",
+  "Tight book: 1.4\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.0,
+ "fair_price": 0.445,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "NCAAF_26DEC04_SDSUBOIS_TT.59",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x0dea9e451d0a8090e41041d4ae1eb698cd7acf575f965eb753b4e97cea4d2d8b",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "74e44b89ca7dfb76682c7faf2c8f360a6fd23518da7bafa742e9a956997ffc7d",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

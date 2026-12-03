@@ -1,0 +1,42 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 99.6% of the listed long side ($11 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (a consensus of credible reporting) and state their settlement values.",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.048).",
+  "Tight book: 1.1\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.0475,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "LARGESTCO_26DEC31.NVDA",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "e98556152d6bf50992b3f6d2d8bf5241fbe086d4d6fac61e306d6d248ede667b",
+  "settlement_values_stated": true,
+  "source_name": "a consensus of credible reporting"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

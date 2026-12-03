@@ -1,0 +1,40 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Concentrated OI: one holder is 99.8% of the listed long side ($4,137 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www) and state their settlement values.",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.785).",
+  "Tight book: 0.8\u00a2 spread.",
+  "The \u00b12% book holds $1,361 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.785,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "TOPMOVIE_2026.SPIDER_MAN_BND",
+ "red_flags": [
+  "Concentrated OI: one holder is 99.8% of the listed long side ($4,137 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "6b1a7e4c03ea5479e26c4efa941744c7d36264c0e6cbe5894465d35ca8ff1729",
+  "settlement_values_stated": true,
+  "source_name": "the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

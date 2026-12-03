@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed long side ($15 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the TIME magazine cover or covers announcing the 2026 TIME Person of the Year; the TIME Person of the Year feature article may also be used) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.231).",
+  "Tight book: 0.5\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.0,
+ "fair_price": 0.2305,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "TIME_POTY_2026.TALARICO",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xa55aba6f5c78f51112da71f57888efba75e85840a9afafe42ab9f3dedf8fc338",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "ce91deae5c24d8cdf60e2578e5986f6565d24e413d4f2cf5cb96921b2737b666",
+  "settlement_values_stated": true,
+  "source_name": "the TIME magazine cover or covers announcing the 2026 TIME Person of the Year; the TIME Person of the Year feature article may also be used"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

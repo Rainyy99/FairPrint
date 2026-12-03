@@ -1,0 +1,42 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 93.7% of the listed short side ($82 listed).",
+  "Dust-priced certainty: the print is 98.2\u00a2 with resolution 30 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the individual who is announced as the next Senate Majority Leader after the November 3, 2026, U) and state their settlement values.",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.984).",
+  "Tight book: 0.6\u00a2 spread.",
+  "The \u00b12% book holds $92,461 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.984,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "SEN_MAJ_LDR_2027.SCHUMER",
+ "red_flags": [
+  "Dust-priced certainty: the print is 98.2\u00a2 with resolution 30 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x99dcf0abf02cdbd62e6a17a95c68f7864be5f5779d25d44cf7ea134f5d7979a9",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "79a8142662d044d19be67739f081b403fbb7746efb2e42b3d8016b4e70035b14",
+  "settlement_values_stated": true,
+  "source_name": "the individual who is announced as the next Senate Majority Leader after the November 3, 2026, U"
+ },
+ "score": 65.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "Spread is 14.1\u00a2 wide.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 100.0% of the listed long side ($109 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the EIA series \u201cWeekly U) and state their settlement values."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.3975,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "SPR_STOCKS_26Q4.250_260M",
+ "red_flags": [
+  "Concentrated OI: one holder is 100.0% of the listed long side ($109 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": null,
+  "deviation_clause": false,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "2afc4a7db6498559e07425b5eaa91774e76e3a208e95e77543ac318aad6d4fe2",
+  "settlement_values_stated": true,
+  "source_name": "the EIA series \u201cWeekly U"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

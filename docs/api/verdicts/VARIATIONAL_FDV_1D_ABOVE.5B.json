@@ -1,0 +1,44 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 100.0% of the listed long side ($2 listed).",
+  "Dust-priced certainty: the print is 1.2\u00a2 with resolution 394 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the most liquid price source available) and state their settlement values.",
+  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.010).",
+  "Tight book: 1.5\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.25000000000000006,
+ "fair_price": 0.01,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "VARIATIONAL_FDV_1D_ABOVE.5B",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Dust-priced certainty: the print is 1.2\u00a2 with resolution 394 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xf5082588e782e5437ac1bcfe4bd6d8fe7ced8c2519118f3ad25c2956da63bbd0",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "97f58193542f4f008c34e942099c4e56b383719d1b3c1dfca8d8ad917a1a253e",
+  "settlement_values_stated": true,
+  "source_name": "the most liquid price source available"
+ },
+ "score": 53.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}
