@@ -66,6 +66,7 @@ class Verdict:
     bear_evidence: list = field(default_factory=list)
     red_flags: list = field(default_factory=list)
     fair_price: Optional[float] = None
+    fair_price_basis: Optional[str] = None   # e.g. "polymarket_mirror" | "pascal_mid"
     data_timestamp: Optional[str] = None
 
     def to_dict(self) -> dict:

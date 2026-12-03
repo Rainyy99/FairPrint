@@ -32,9 +32,52 @@ def realisable_value(desk: str, print_value, depth):
 
 def verify_prediction_settlement(market_id, pascal_outcome, rules_screen,
                                  mirror_outcome):
-    """TODO: -> settlement dict {status: 'clean'|'disputed', evidence...}.
-    A 'disputed' result is published, never silently absorbed."""
-    raise NotImplementedError("Settlement verification lands 6 Dec (PLAN.md section 5)")
+    """Compare Pascal's settled outcome against the mirror's.
+
+    -> {market_id, status, pascal_outcome, mirror_outcome, evidence}
+    Statuses:
+    - "clean": both published results exist and agree.
+    - "disputed": both exist and DISAGREE — a settlement dispute
+      file, published with the rules text quoted, never absorbed.
+    - "unverifiable": the mirror outcome is unavailable (not closed
+      upstream yet, or prices not terminal).  The bureau says so
+      rather than grading its own homework — Pascal checking Pascal
+      is not verification.
+    A market whose own rules were ambiguous is annotated: even a
+    "clean" agreement settles a question that was never well-posed.
+    """
+    evidence = []
+    if pascal_outcome is None:
+        return {"market_id": market_id, "status": "unverifiable",
+                "pascal_outcome": None, "mirror_outcome": mirror_outcome,
+                "evidence": ["Pascal has not published an outcome."]}
+    if mirror_outcome is None:
+        return {"market_id": market_id, "status": "unverifiable",
+                "pascal_outcome": pascal_outcome, "mirror_outcome": None,
+                "evidence": ["The mirror's settled outcome is not "
+                             "available — Pascal's result stands "
+                             "unchecked, and the bureau says so."]}
+    if pascal_outcome == mirror_outcome:
+        status = "clean"
+        evidence.append(f"Pascal settled {pascal_outcome} and the "
+                        f"Polymarket mirror settled {mirror_outcome} — "
+                        f"the two publications agree.")
+    else:
+        status = "disputed"
+        evidence.append(f"SETTLEMENT DISPUTE: Pascal settled "
+                        f"{pascal_outcome} but the Polymarket mirror "
+                        f"settled {mirror_outcome} for the same "
+                        f"condition.")
+    if rules_screen and rules_screen.get("ambiguous"):
+        evidence.append("Note: this market's own rules screened as "
+                        "ambiguous at birth — agreement settles a "
+                        "question that was never well-posed.")
+    if rules_screen and rules_screen.get("deviation_clause"):
+        evidence.append("The rules reserved Pascal a right to resolve "
+                        "differently in exceptional circumstances.")
+    return {"market_id": market_id, "status": status,
+            "pascal_outcome": pascal_outcome,
+            "mirror_outcome": mirror_outcome, "evidence": evidence}
 
 
 def verify_liquidation_prints(prints, books):
