@@ -63,7 +63,7 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 
 body {
   margin: 0;
@@ -314,6 +314,21 @@ h1, h2, .front-mast { font-family: var(--display); }
 
 <div class="mock-bar">Mockup — Option F · Settlement — not the production site</div>
 
+<!-- ============ STICKY TOP NAVIGATION ============ -->
+<nav class="top-nav" aria-label="Sections">
+  <div class="top-nav-inner">
+    <a class="top-brand" href="#">Fair<span>Print</span></a>
+    <div class="top-menu">
+      <a href="#perps">Perps</a>
+      <a href="#prediction">Prediction</a>
+      <a href="#desk">The Desk</a>
+      <a href="#settlements">Settlements</a>
+      <a href="#calibration">Calibration</a>
+      <a href="#api">API</a>
+    </div>
+  </div>
+</nav>
+
 <!-- ============ FRONT — clean: brand + story + one button
      (+ the ledger band and the lower-fold furniture) ============ -->
 <main class="front-main">
@@ -417,25 +432,45 @@ h1, h2, .front-mast { font-family: var(--display); }
 </footer>
 
 <style>
-/* ---------- app sections (below the front) ---------- */
-.site-header { border-bottom: 2px solid var(--ink); background: var(--paper-raise); }
-.header-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; gap: 8px;
+/* ---------- sticky top navigation ---------- */
+/* One bar, always on top: wordmark + the section menu as anchor
+ * links, so the site reads as structured desks, not one long scroll.
+ * On a phone the menu strip scrolls sideways inside the bar; the
+ * wordmark never moves. Anchors land below the bar via the root
+ * scroll-padding. */
+.top-nav {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--paper-raise);
+  border-bottom: 2px solid var(--ink);
 }
-.brand { color: var(--ink); }
-.brand:hover { text-decoration: none; }
-.brand-name { font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
-.brand-name span { color: var(--verify); }
-.header-nav { display: flex; flex-wrap: wrap; }
-.header-nav a {
+.top-nav-inner {
+  display: flex; align-items: center; gap: 18px;
+  max-width: 1080px; margin: 0 auto; padding: 0 20px;
+  min-height: 50px;
+}
+.top-brand {
+  font-family: var(--display); font-weight: 700; font-size: 1.12rem;
+  color: var(--ink); white-space: nowrap; flex-shrink: 0;
+}
+.top-brand span { color: var(--verify); }
+.top-brand:hover { text-decoration: none; }
+.top-menu {
+  display: flex; gap: 4px; margin-left: auto;
+  overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.top-menu::-webkit-scrollbar { display: none; }
+.top-menu a {
   color: var(--muted); font-family: var(--mono);
   font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.09em;
-  padding: 2px 0 2px 14px; margin-left: 14px;
+  padding: 8px 10px; white-space: nowrap;
   border-left: 1px solid var(--hairline);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
-.header-nav a:first-child { border-left: none; padding-left: 0; margin-left: 0; }
-.header-nav a:hover, .header-nav a:active { color: var(--verify-dark); text-decoration: none; }
+.top-menu a:first-child { border-left: none; }
+.top-menu a:hover, .top-menu a:active { color: var(--verify-dark); text-decoration: none; }
+.top-menu a:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
 
 .docket-head { padding: 26px 0 4px; }
 .docket-head h2, .band h2 { font-family: var(--display); font-size: 1.9rem; font-weight: 700; margin: 0 0 8px; letter-spacing: -0.01em; }
@@ -636,20 +671,6 @@ h1, h2, .front-mast { font-family: var(--display); }
 </style>
 
 <!-- ============ APP SECTIONS ============ -->
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#"><span class="brand-name">Fair<span>Print</span> — The Settlement Bureau</span></a>
-    <nav class="header-nav" aria-label="Sections">
-      <a href="#perps">Perps</a>
-      <a href="#prediction">Prediction</a>
-      <a href="#desk">The Desk</a>
-      <a href="#settlements">Settlements</a>
-      <a href="#calibration">Calibration</a>
-      <a href="#api">Trust API</a>
-    </nav>
-  </div>
-</header>
-
 <main class="wrap" id="dockets">
 
   <!-- ============ PERPS DOCKET ============ -->
