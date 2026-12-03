@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "Spread is 8.2\u00a2 \u2014 the print is a range, not a point.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.062,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNRESOLVABLE",
+ "market_id": "FELONY_TOP_26DEC31.GOOGLE",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": null,
+  "deviation_clause": false,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "27b0167e8948b2a57629a0312d80fdec91ea15e26cd51e07f9aa34ad3a8b49a1",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

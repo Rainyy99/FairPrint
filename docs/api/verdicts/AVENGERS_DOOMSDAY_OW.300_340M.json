@@ -1,0 +1,42 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers page (https://www) and state their settlement values.",
+  "Tight book: 1.4\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.014,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "AVENGERS_DOOMSDAY_OW.300_340M",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xbd8f87f5a0b904443a273cd14e723461649c7f430e537235c1e38b2aff96b9f6",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "42a9e07e6cfed354c82b7d3a16dae2453970b3f2f76063bd90055d91196e4005",
+  "settlement_values_stated": true,
+  "source_name": "the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers page (https://www"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

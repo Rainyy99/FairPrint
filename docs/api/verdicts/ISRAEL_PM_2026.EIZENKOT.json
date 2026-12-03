@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Concentrated OI: one holder is 99.6% of the listed long side ($10,122 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from the Government of Israel) and state their settlement values.",
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.885).",
+  "Tight book: 0.5\u00a2 spread.",
+  "The \u00b12% book holds $7,947 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.09999999999998899,
+ "fair_price": 0.8855,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "ISRAEL_PM_2026.EIZENKOT",
+ "red_flags": [
+  "Concentrated OI: one holder is 99.6% of the listed long side ($10,122 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "1088be57576a299239cbe93618052945963f4ab178a52f8fd6fe2c6fece80736",
+  "settlement_values_stated": true,
+  "source_name": "official information from the Government of Israel"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

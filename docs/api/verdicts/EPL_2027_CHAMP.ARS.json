@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Concentrated OI: one holder is 99.1% of the listed short side ($342 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information published by English Premier League; a consensus of credible reporting may also be used) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.695).",
+  "Tight book: 1.0\u00a2 spread.",
+  "The \u00b12% book holds $1,819 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.0,
+ "fair_price": 0.695,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "EPL_2027_CHAMP.ARS",
+ "red_flags": [
+  "Concentrated OI: one holder is 99.1% of the listed short side ($342 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xf02d8d72bb96d84090d4f7d63e7837afb94f8d061e7a2cca8cf21732150e8815",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "12b13ebf5afd755fef597966caf059fd44a10071a714aa7e4910ab0df03418b4",
+  "settlement_values_stated": true,
+  "source_name": "official information published by English Premier League; a consensus of credible reporting may also be used"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

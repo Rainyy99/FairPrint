@@ -1,0 +1,43 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 94.2% of the listed long side ($1,826 listed) \u2014 a settlement-relevant share in one hand.",
+  "Interest is one-sided (99% imbalance: 57,964 long / 331 short)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.034).",
+  "Tight book: 0.7\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.0335,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "FED_DECISION_26DEC.HIKE_50PLUS",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Concentrated OI: one holder is 94.2% of the listed long side ($1,826 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "fbce12af89f00f39c214e97ca8e6724669182ce7e9cd96e32c4d417c351f1981",
+  "settlement_values_stated": true,
+  "source_name": "the FOMC statement for the Dec 8-9"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

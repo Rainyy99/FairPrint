@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "Spread is 4.9\u00a2 \u2014 the print is a range, not a point.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 51.2% of the listed short side ($767 listed)."
+ ],
+ "bull_evidence": [],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.1275,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNRESOLVABLE",
+ "market_id": "GAVLE_GOAT_BURNS_BY.26DEC31",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": null,
+  "deviation_clause": false,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "e4a460b7fac4e9e1b234f431d3b57db858a2f962d8e3a6239fac189495aaca21",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

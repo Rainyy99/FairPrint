@@ -1,0 +1,45 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 100.0% of the listed short side ($102 listed) \u2014 a settlement-relevant share in one hand.",
+  "Dust-priced certainty: the print is 2.1\u00a2 with resolution 147 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "bull_evidence": [
+  "Rules name their source (a consensus of credible reporting on the winner) and state their settlement values.",
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.019).",
+  "Tight book: 0.6\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.1499999999999998,
+ "fair_price": 0.0195,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "FRANCE_PRES_2027.PHILIPPE",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Concentrated OI: one holder is 100.0% of the listed short side ($102 listed) \u2014 a settlement-relevant share in one hand.",
+  "Dust-priced certainty: the print is 2.1\u00a2 with resolution 147 days out and no source publication yet \u2014 certainty wearing a suit."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x46f2f457e14ee9021ebd0ef4c27eacd98fdceaf7f2938b484e2551e9e3275ae8",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "6c1c47d59d6e33827795f4e08e8349963045f2ba2f1a11161963d04f73d55539",
+  "settlement_values_stated": true,
+  "source_name": "a consensus of credible reporting on the winner"
+ },
+ "score": 48.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

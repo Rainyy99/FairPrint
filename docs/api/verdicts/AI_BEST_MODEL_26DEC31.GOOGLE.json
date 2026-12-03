@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 80.4% of the listed long side ($4,614 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the company that owns the first-place model (rank 1) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.875).",
+  "Tight book: 1.0\u00a2 spread.",
+  "The \u00b12% book holds $8,935 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.0,
+ "fair_price": 0.875,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "AI_BEST_MODEL_26DEC31.GOOGLE",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "fd3aaf14f3129d537215c68f02f6b40a6f0fa4f96e448443e308fdc95431f85a",
+  "settlement_values_stated": true,
+  "source_name": "the company that owns the first-place model (rank 1"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

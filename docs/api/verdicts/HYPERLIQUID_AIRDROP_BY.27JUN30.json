@@ -1,0 +1,45 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Pascal's mid sits 5.7\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+  "Mirror divergence sustained: 5.7\u00a2 now, 7.7\u00a2 last cycle.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 100.0% of the listed short side ($138 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (on-chain information and official information from Hyperliquid; a consensus of credible reporting may also be used) and state their settlement values.",
+  "Tight book: 1.9\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 5.650000000000001,
+ "fair_price": 0.105,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "HYPERLIQUID_AIRDROP_BY.27JUN30",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Mirror divergence sustained: 5.7\u00a2 now, 7.7\u00a2 last cycle.",
+  "Concentrated OI: one holder is 100.0% of the listed short side ($138 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xd0e73ac0d00e8caf9cb7e74bcb024f94e57f34847f80ec2d4a0e3c57dbee7f19",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "679d619a3b63876dc4641e8760998f67b45b2d5843a91ada5d6fc97574359860",
+  "settlement_values_stated": true,
+  "source_name": "on-chain information and official information from Hyperliquid; a consensus of credible reporting may also be used"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

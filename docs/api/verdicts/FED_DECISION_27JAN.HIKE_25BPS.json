@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed long side ($67 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the FOMC statement for the Jan 26-27) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.585).",
+  "Tight book: 1.0\u00a2 spread.",
+  "The \u00b12% book holds $1,466 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.0,
+ "fair_price": 0.585,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "FED_DECISION_27JAN.HIKE_25BPS",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x50642b28be893e8752649e9ae6d687558fc5dcfeeecd10713cf59ef6ea0edce4",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "37c1ba06f9e7fa6bf47f44a3496884656c7da1b596c0c3991da75547a3bfc71d",
+  "settlement_values_stated": true,
+  "source_name": "the FOMC statement for the Jan 26-27"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

@@ -1,0 +1,43 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $4 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from the Israeli government, including the Ministry of Transport, the Civil Aviation Authority, and the Israel Airports Authority, and a consensus of credible reporting) and state their settlement values.",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.155).",
+  "Tight book: 0.6\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.155,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "ISR_AIRSPACE_CLSD_BY.26DEC31",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+  "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x0655a8cba573f1912fc4fb992c50b6062dc056802f933fa470cbbdfa56ae2de5",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "1ba9beb20ac07cd6faeaf0b88b3dfc36a72bf936a4a51cb10eb184be23101e1c",
+  "settlement_values_stated": true,
+  "source_name": "official information from the Israeli government, including the Ministry of Transport, the Civil Aviation Authority, and the Israel Airports Authority, and a consensus of credible reporting"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}
