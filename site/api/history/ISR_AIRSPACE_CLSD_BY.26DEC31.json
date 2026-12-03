@@ -1,0 +1,106 @@
+{
+ "desk": "prediction",
+ "market_id": "ISR_AIRSPACE_CLSD_BY.26DEC31",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $4 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the Israeli government, including the Ministry of Transport, the Civil Aviation Authority, and the Israel Airports Authority, and a consensus of credible reporting) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.155).",
+    "Tight book: 0.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.155,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ISR_AIRSPACE_CLSD_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $4 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the Israeli government, including the Ministry of Transport, the Civil Aviation Authority, and the Israel Airports Authority, and a consensus of credible reporting) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.155).",
+    "Tight book: 0.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.155,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ISR_AIRSPACE_CLSD_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $4 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the Israeli government, including the Ministry of Transport, the Civil Aviation Authority, and the Israel Airports Authority, and a consensus of credible reporting) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.155).",
+    "Tight book: 0.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.155,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ISR_AIRSPACE_CLSD_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $4 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the Israeli government, including the Ministry of Transport, the Civil Aviation Authority, and the Israel Airports Authority, and a consensus of credible reporting) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.155).",
+    "Tight book: 0.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.155,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ISR_AIRSPACE_CLSD_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $4 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 98.2% of the listed long side ($677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}

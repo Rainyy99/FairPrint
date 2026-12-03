@@ -1,0 +1,84 @@
+{
+ "desk": "prediction",
+ "market_id": "AI_MILLENNIUM_BY.27DEC31",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from eligible AI labs or their official representatives) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.934).",
+    "Tight book: 1.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.934,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "AI_MILLENNIUM_BY.27DEC31",
+   "red_flags": [],
+   "score": 100.0,
+   "snapshot_id": "20261203T153001Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from eligible AI labs or their official representatives) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.934).",
+    "Tight book: 1.8\u00a2 spread.",
+    "The \u00b12% book holds $1,361 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.934,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "AI_MILLENNIUM_BY.27DEC31",
+   "red_flags": [],
+   "score": 100.0,
+   "snapshot_id": "20261203T154012Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from eligible AI labs or their official representatives) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.934).",
+    "Tight book: 1.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.934,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "AI_MILLENNIUM_BY.27DEC31",
+   "red_flags": [],
+   "score": 100.0,
+   "snapshot_id": "20261203T154443Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from eligible AI labs or their official representatives) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.934).",
+    "Tight book: 1.6\u00a2 spread.",
+    "The \u00b12% book holds $1,664 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.934,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "AI_MILLENNIUM_BY.27DEC31",
+   "red_flags": [],
+   "score": 100.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ]
+}
