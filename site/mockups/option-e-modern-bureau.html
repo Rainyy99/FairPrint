@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- FAIRPRINT MOCKUP — OPTION E · MODERN BUREAU
+     Direction call: DARK. Justification — verdicts are signals, and signal
+     colours (amber/red/violet/green) read truest on a dark product surface;
+     it also separates this direction cleanly from Option D's light editorial.
+     The bureau lives entirely in the copy: filings, dockets, exhibits,
+     "the bureau finds…". The interface itself is plain 2026 product UI —
+     soft cards, one accent, no nostalgia devices of any kind.
+     All figures from site/api exports, snapshot 20261203T155132Z. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FairPrint — Option E · Modern Bureau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0d12; --card:#12151d; --card2:#171b25; --line:#232936; --line2:#1b2029;
+    --tx:#e8ebf1; --sub:#9aa3b2; --faint:#626b7a;
+    --accent:#2dd4bf; --amber:#f5b544; --red:#f26d6d; --violet:#b79cff; --green:#4ade80;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--tx);font-family:"Inter",-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:430px;margin:0 auto;padding:0 16px 48px}
+  .mockbar{font-size:10px;letter-spacing:.1em;color:var(--faint);text-align:center;padding:8px 0;border-bottom:1px solid var(--line2)}
+  nav{display:flex;align-items:center;gap:9px;padding:16px 0 4px}
+  .mark{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,var(--accent),#0e7490);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#06251f}
+  .brand{font-weight:700;font-size:15.5px;letter-spacing:-.01em}
+  .brand span{color:var(--accent)}
+  .live{margin-left:auto;font-size:10.5px;color:var(--sub);display:flex;align-items:center;gap:6px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green)}
+  .hero{padding:18px 0 6px}
+  .hero h1{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.18}
+  .hero p{color:var(--sub);font-size:13.5px;line-height:1.6;margin-top:9px}
+  .hero .filing{margin-top:12px;font-size:11px;color:var(--faint)}
+  h2.sec{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sub);margin:28px 0 4px;display:flex;justify-content:space-between;align-items:baseline}
+  h2.sec span{letter-spacing:.02em;text-transform:none;color:var(--faint);font-weight:400;font-size:11px}
+  .card{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:15px 16px;margin-top:10px}
+  .chead{display:flex;align-items:center;gap:9px}
+  .mkt{font-weight:700;font-size:14.5px;letter-spacing:-.01em}
+  .pill{font-size:10px;font-weight:700;letter-spacing:.06em;padding:3px 8px;border-radius:999px}
+  .pill.lean{color:var(--amber);background:rgba(245,181,68,.12)}
+  .pill.crowd{color:var(--red);background:rgba(242,109,109,.12)}
+  .pill.mis{color:var(--violet);background:rgba(183,156,255,.13)}
+  .pill.untr{color:var(--sub);background:rgba(154,163,178,.13)}
+  .score{margin-left:auto;text-align:right}
+  .score b{font-size:19px;font-weight:800;letter-spacing:-.02em}
+  .score small{display:block;color:var(--faint);font-size:9.5px;font-weight:500}
+  .finds{font-size:13px;color:var(--sub);line-height:1.6;margin-top:9px}
+  .finds b{color:var(--tx);font-weight:600}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  .col{background:var(--card2);border-radius:10px;padding:10px 11px}
+  .col h3{font-size:9.5px;font-weight:700;letter-spacing:.1em;margin-bottom:6px}
+  .col.for h3{color:var(--green)} .col.agn h3{color:var(--red)}
+  .col li{list-style:none;font-size:11.5px;line-height:1.5;color:var(--sub);margin-bottom:5px}
+  .flag{margin-top:11px;display:flex;gap:8px;align-items:flex-start;background:rgba(242,109,109,.08);border:1px solid rgba(242,109,109,.25);border-radius:10px;padding:9px 11px;font-size:12px;color:#f3b1b1;line-height:1.5}
+  .banner{margin-top:12px;background:rgba(245,181,68,.07);border:1px solid rgba(245,181,68,.22);border-radius:12px;padding:12px 14px;font-size:12.5px;line-height:1.6;color:#ecd9ac}
+  .banner b{color:var(--amber)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .stat{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:13px 15px}
+  .stat .k{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .stat .v{font-size:21px;font-weight:800;letter-spacing:-.02em;margin-top:4px}
+  .stat .s{font-size:11px;color:var(--sub);margin-top:2px;line-height:1.45}
+  .neg{color:var(--red)} .pos{color:var(--green)}
+  .posrow{display:flex;justify-content:space-between;gap:10px;padding:11px 2px;border-bottom:1px solid var(--line2);font-size:13px}
+  .posrow:last-child{border-bottom:none}
+  .posrow .who{font-weight:600}
+  .posrow .who small{display:block;font-weight:400;color:var(--sub);font-size:11.5px;margin-top:1px}
+  .posrow .amt{text-align:right;font-weight:700}
+  .posrow .amt small{display:block;font-weight:400;color:var(--sub);font-size:11.5px;margin-top:1px}
+  .body{font-size:13px;color:var(--sub);line-height:1.65}
+  .body b{color:var(--tx)}
+  footer{margin-top:34px;border-top:1px solid var(--line2);padding-top:14px;font-size:11px;color:var(--faint);line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mockbar">MOCKUP — OPTION E · MODERN BUREAU · NOT THE PRODUCTION SITE</div>
+
+  <nav>
+    <div class="mark">F</div>
+    <div class="brand">Fair<span>Print</span></div>
+    <div class="live"><span class="dot"></span>Snapshot 20261203T155132Z</div>
+  </nav>
+
+  <div class="hero">
+    <h1>The settlement bureau for Solana markets.</h1>
+    <p>FairPrint files a verdict on every perp and prediction print it can reach — argued from both sides, settled against the market's own rules, with the bureau's own paper desk trading only what passes.</p>
+    <div class="filing">Filed 3 Dec 2026 · figures exported 15:54 UTC · data age shown, never hidden</div>
+  </div>
+
+  <h2 class="sec">Perps docket — Velocity <span>5 markets under review</span></h2>
+
+  <div class="card">
+    <div class="chead"><span class="mkt">SOL-PERP</span><span class="pill lean">LEANING</span><span class="score"><b>69</b><small>BUREAU SCORE</small></span></div>
+    <p class="finds">The bureau finds a crowd forming on the short side: <b>842 long / 1,258 short</b>, mark <b>−33 bps</b> from the oracle. The venue's two funding prints disagree in sign — settled <b>−0.00006/h</b> vs a stats page claiming <b>+0.005832</b>.</p>
+    <div class="cols">
+      <div class="col for"><h3>FOR THE PRINT</h3><ul>
+        <li>Two-sided open interest (asymmetry 0.20).</li>
+        <li>Book covers 393% of the crowded side — exit at quoted prices is possible.</li>
+      </ul></div>
+      <div class="col agn"><h3>AGAINST</h3><ul>
+        <li>Exit book is 100% the venue's own vAMM curve.</li>
+        <li>One wallet is 95% of the window's flow — the tape is one hand.</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="chead"><span class="mkt">BTC-PERP</span><span class="pill lean">LEANING</span><span class="score"><b>77</b><small>BUREAU SCORE</small></span></div>
+    <p class="finds">Shorts outweigh longs (<b>0.21 / 0.54</b>) but settled funding is calm at <b>−0.00002/h</b>. Mark sits <b>−35 bps</b> from the oracle; the book covers <b>996%</b> of the crowded side.</p>
+    <div class="cols">
+      <div class="col for"><h3>FOR THE PRINT</h3><ul>
+        <li>Funding unremarkable against its own history (n=80).</li>
+      </ul></div>
+      <div class="col agn"><h3>AGAINST</h3><ul>
+        <li>Venue funding prints disagree — opposite signs, again.</li>
+        <li>Exit book is 95.5% the venue's vAMM curve.</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="chead"><span class="mkt">ETH-PERP</span><span class="pill crowd">CROWDED</span><span class="score"><b>76</b><small>BUREAU SCORE</small></span></div>
+    <p class="finds">Mark and oracle agree (<b>−13 bps</b>) and the exit is wide — <b>1,677%</b> cover. The finding is the crowd itself: shorts hold <b>13.67 of 17.36</b> total open interest.</p>
+    <div class="flag">⚠ Exhibit — one-sided crowd: OI asymmetry 0.58, past the bureau's flag line.</div>
+  </div>
+
+  <div class="card">
+    <div class="chead"><span class="mkt">HYPE-PERP</span><span class="pill crowd">CROWDED</span><span class="score"><b>72</b><small>BUREAU SCORE</small></span></div>
+    <p class="finds">Interest is two-sided (<b>57.2 / 42.9</b>) and the book covers <b>12,113%</b> of the crowded side — but one wallet is <b>63%</b> of the flow, and the mark won't hold still against the oracle.</p>
+    <div class="flag">⚠ Exhibit — mark–oracle divergence &gt;50 bps sustained over 3 straight candles.</div>
+  </div>
+
+  <div class="card">
+    <div class="chead"><span class="mkt">ZEC-PERP</span><span class="pill crowd">CROWDED</span><span class="score"><b>55</b><small>BUREAU SCORE</small></span></div>
+    <p class="finds">A tidy print that nobody is trading: <b>zero trades in 24h</b>. Funding <b>+0.00011/h</b> has not flipped sign in the entire 80-hour window on file. The bureau scores staleness, not tidiness.</p>
+    <div class="flag">⚠ Exhibit — funding extreme: 80h same-sign run, the whole backfilled window.</div>
+  </div>
+
+  <div class="banner"><b>Standing disclosure.</b> Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026). It paused 25–26 Nov 2026; deposits and new accounts remain suspended. Every figure on this page is the venue's own print — checked, not endorsed.</div>
+
+  <h2 class="sec">Prediction docket — Pascal <span>2,088 scored · 2,307 unscored</span></h2>
+
+  <div class="card">
+    <div class="chead"><span class="mkt" style="font-size:13px">Hyperliquid airdrop by Jun 2027</span><span class="pill mis">MISPRICED</span></div>
+    <p class="finds">Fair value per the mirror: <b>10.5¢</b>. Pascal's mid sits <b>5.7¢</b> from Polymarket (7.7¢ last cycle) — one of the two prints is wrong. Rules name their source; the spread is a tight <b>1.9¢</b>.</p>
+    <div class="cols">
+      <div class="col for"><h3>FOR THE PRINT</h3><ul>
+        <li>Rules name their source and state settlement values.</li>
+      </ul></div>
+      <div class="col agn"><h3>AGAINST</h3><ul>
+        <li>One holder is 100% of the listed short side ($138).</li>
+        <li>±2% book holds $0 — an appeal would not be economic.</li>
+      </ul></div>
+    </div>
+    <div class="flag">⚠ 3 exhibits filed — deviation clause + thin book · sustained divergence · concentrated OI.</div>
+  </div>
+
+  <div class="card">
+    <div class="chead"><span class="mkt" style="font-size:13px">NBA 2027 champion — Indiana</span><span class="pill mis">MISPRICED</span></div>
+    <p class="finds">Fair value per the mirror: <b>1.45¢</b>. The print is <b>1.7¢</b> with resolution <b>199 days</b> away and nothing published yet — certainty wearing a suit, priced at dust. One holder is the entire listed long side (<b>$141</b>).</p>
+    <div class="flag">⚠ 3 exhibits filed — deviation clause + thin book · concentrated OI · dust-priced certainty.</div>
+  </div>
+
+  <div class="card">
+    <div class="chead"><span class="mkt" style="font-size:13px">Venezuela leader 2026 — Delcy</span><span class="pill untr">UNTRUSTWORTHY SETTLEMENT</span></div>
+    <p class="finds">The price is fine — mid within <b>0.6¢</b> of the mirror, spread <b>0.1¢</b>, fair <b>6.5¢</b>. The ending is the problem: the exchange reserves the right to resolve differently, states no fallback, and one holder is <b>100%</b> of the short side ($157).</p>
+    <div class="flag">⚠ 2 exhibits filed — deviation clause + thin book · concentrated OI.</div>
+  </div>
+
+  <p class="body" style="margin-top:14px">The full board: <b>28 mispriced</b> · 28 priced-right · 4 trusted · <b>645 untrustworthy-settlement</b> · 89 unresolvable · 1,294 insufficient data. The desk trades only mispriced prints carrying zero exhibits. That set is currently empty — so the prediction desk holds no new risk, and says so.</p>
+
+  <h2 class="sec">The desk — its own record <span>paper · append-only · 411 entries</span></h2>
+  <div class="stats">
+    <div class="stat"><div class="k">Equity</div><div class="v neg">−$803.98</div><div class="s">from a $10,000 start</div></div>
+    <div class="stat"><div class="k">Realised PnL</div><div class="v neg">−$10,705.33</div><div class="s">127 closed · 2 open</div></div>
+    <div class="stat"><div class="k">Cash</div><div class="v neg">−$905.33</div><div class="s">under water — see the audit filing</div></div>
+    <div class="stat"><div class="k">Anomalous closes</div><div class="v">154</div><div class="s">published in the open ledger</div></div>
+  </div>
+  <div class="card">
+    <div class="posrow"><div class="who">BTC-PERP · long<small>$100 paper · opened on a LEANING verdict</small></div><div class="amt"><span class="pos">+$0.84</span><small>53,665.4 → 54,118.1</small></div></div>
+    <div class="posrow"><div class="who">Google "Year in Search" 2026 · yes<small>$100 paper · opened by the gate bug, below</small></div><div class="amt"><span class="neg">−$99.49</span><small>78.75¢ → 0.4¢</small></div></div>
+  </div>
+  <div class="banner" style="background:rgba(45,212,191,.06);border-color:rgba(45,212,191,.25);color:#bfe9e2"><b style="color:var(--accent)">Audit filing, 3 Dec.</b> The mandatory post-cycle audit found two bugs in the bureau's own desk and both were fixed the same day: the prediction gate had traded INSUFFICIENT_DATA markets (all 99 first-cycle opens), and the ledger replay re-closed positions 154 times. Corrections are new entries in an append-only ledger — the bureau does not edit its own record.</div>
+
+  <h2 class="sec">The morgue — settlements <span>this cycle</span></h2>
+  <div class="stats">
+    <div class="stat"><div class="k">Settlements checked</div><div class="v">50</div><div class="s">each against its market's own rules</div></div>
+    <div class="stat"><div class="k">Disputed</div><div class="v">0</div><div class="s">50 clean · autopsies on file: 0</div></div>
+  </div>
+
+  <h2 class="sec">Calibration board <span>the bureau, graded</span></h2>
+  <div class="card">
+    <p class="body"><b>Prediction: n = 0.</b> No verdict of ours has settled yet, so this board is empty — honestly, and on the record. <b>Perps crowding: 12 pending</b>, 0 hit, 0 miss. Paper PnL is published next to calibration, never instead of it: a bureau that is well-calibrated and slightly losing is succeeding; one that is winning and uncalibrated is lucky.</p>
+  </div>
+
+  <footer>
+    FairPrint — the Settlement Bureau. Paper only: the desk holds no keys and signs nothing.<br>
+    Figures: Velocity + Pascal snapshots 20261203T155132Z, stored raw.
+  </footer>
+</div>
+</body>
+</html>

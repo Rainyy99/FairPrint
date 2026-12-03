@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<!-- FAIRPRINT MOCKUP — OPTION C · DATA TERMINAL
+     Dark, dense, mono numerals. Verdicts as structured data rows with
+     for/against evidence columns. Colour is signal only: amber = leaning,
+     red = crowded/flagged, violet = mispriced, grey = untrusted.
+     All figures from site/api exports, snapshot 20261203T155132Z. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FairPrint — Option C · Data Terminal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0d10; --panel:#10141a; --line:#232a33; --line2:#171d24;
+    --tx:#d7dde5; --dim:#7d8794; --faint:#4b5563;
+    --amber:#e0a83c; --red:#e5534b; --violet:#a371f7; --green:#3fb950; --cyan:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--tx);font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:430px;margin:0 auto;padding:0 14px 40px}
+  .mockbar{border-bottom:1px solid var(--line);color:var(--faint);font-size:10px;letter-spacing:.08em;padding:7px 0;text-align:center}
+  header{padding:18px 0 12px;border-bottom:1px solid var(--line)}
+  .logo{font-size:21px;font-weight:700;letter-spacing:-.01em}
+  .logo span{color:var(--cyan)}
+  .pitch{color:var(--dim);font-size:11.5px;margin-top:3px}
+  .meta{display:flex;justify-content:space-between;color:var(--faint);font-size:10px;margin-top:10px}
+  .meta b{color:var(--dim);font-weight:500}
+  h2{font-size:10.5px;font-weight:700;letter-spacing:.14em;color:var(--dim);padding:16px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+  h2 .r{color:var(--faint);font-weight:400;letter-spacing:.02em}
+  .row{background:var(--panel);border:1px solid var(--line2);border-radius:6px;padding:10px 11px;margin-bottom:8px}
+  .rowhead{display:flex;align-items:baseline;gap:8px}
+  .mkt{font-weight:700;font-size:13px}
+  .chip{font-size:9.5px;font-weight:700;letter-spacing:.07em;padding:1.5px 6px;border-radius:3px;border:1px solid}
+  .chip.lean{color:var(--amber);border-color:#4d3d17;background:#1c1708}
+  .chip.crowd{color:var(--red);border-color:#55201d;background:#1d0d0c}
+  .chip.mis{color:var(--violet);border-color:#3a2a5c;background:#150f24}
+  .chip.untr{color:#9aa4b0;border-color:#333c46;background:#12161c}
+  .score{margin-left:auto;font-size:15px;font-weight:700}
+  .score small{color:var(--faint);font-size:9.5px;font-weight:400}
+  .kv{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--dim);font-size:11px;margin-top:6px}
+  .kv b{color:var(--tx);font-weight:500}
+  .ev{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;margin-top:9px;border-top:1px solid var(--line2);padding-top:8px}
+  .ev h3{font-size:9.5px;letter-spacing:.1em;font-weight:700;margin-bottom:4px}
+  .ev .for h3{color:var(--green)} .ev .agn h3{color:var(--red)}
+  .ev li{list-style:none;color:var(--dim);font-size:10.5px;line-height:1.5;margin-bottom:4px}
+  .flag{margin-top:8px;border-left:2px solid var(--red);padding:4px 8px;background:#170d0c;color:#e8a09c;font-size:10.5px}
+  .note{color:var(--faint);font-size:10.5px;line-height:1.6;border:1px solid var(--line2);border-radius:6px;padding:9px 11px;margin-top:2px}
+  .desk{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{background:var(--panel);border:1px solid var(--line2);border-radius:6px;padding:10px 11px}
+  .stat .k{color:var(--faint);font-size:9.5px;letter-spacing:.1em}
+  .stat .v{font-size:17px;font-weight:700;margin-top:2px}
+  .neg{color:var(--red)} .pos{color:var(--green)}
+  .stat .s{color:var(--dim);font-size:10px}
+  table{width:100%;border-collapse:collapse;font-size:11px;margin-top:4px}
+  td,th{padding:6px 0;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top}
+  th{color:var(--faint);font-weight:500;font-size:9.5px;letter-spacing:.1em}
+  td.n,th.n{text-align:right}
+  .cal{display:flex;gap:8px}
+  .cal .stat{flex:1}
+  footer{color:var(--faint);font-size:10px;line-height:1.7;border-top:1px solid var(--line);margin-top:20px;padding-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mockbar">MOCKUP — OPTION C · DATA TERMINAL · NOT THE PRODUCTION SITE</div>
+
+  <header>
+    <div class="logo">Fair<span>Print</span></div>
+    <div class="pitch">The settlement bureau. Every print, checked — perps and prediction markets, argued from both sides.</div>
+    <div class="meta"><span>SNAPSHOT <b>20261203T155132Z</b></span><span>EXPORT <b>2026-12-03 15:54 UTC</b></span></div>
+  </header>
+
+  <h2>PERPS DESK — VELOCITY <span class="r">5 markets · data 15:00:11Z</span></h2>
+
+  <div class="row">
+    <div class="rowhead"><span class="mkt">SOL-PERP</span><span class="chip lean">LEANING</span><span class="score">69.0<small> /100</small></span></div>
+    <div class="kv"><span>OI asym <b>0.20</b></span><span>long <b>842.18</b></span><span>short <b>1,257.60</b></span><span>mark vs oracle <b>−33 bps</b></span></div>
+    <div class="ev">
+      <div class="for"><h3>FOR THE PRINT</h3><ul>
+        <li>Open interest is two-sided (asymmetry 0.20).</li>
+        <li>Book within ±2% covers 393% of the crowded side's OI — the crowd can leave at quoted prices.</li>
+      </ul></div>
+      <div class="agn"><h3>AGAINST</h3><ul>
+        <li>Funding at its own 95th percentile (−0.00006/h); the venue's /stats print says +0.005832 — opposite sign.</li>
+        <li>Exit-side book is 100% the venue's own vAMM curve, not resting orders.</li>
+        <li>One wallet is 95% of the window's flow — the tape is substantially one hand.</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="rowhead"><span class="mkt">BTC-PERP</span><span class="chip lean">LEANING</span><span class="score">77.0<small> /100</small></span></div>
+    <div class="kv"><span>OI asym <b>0.44 short</b></span><span>funding settled <b>−0.00002/h</b></span><span>mark vs oracle <b>−35 bps</b></span></div>
+    <div class="ev">
+      <div class="for"><h3>FOR THE PRINT</h3><ul>
+        <li>Settled funding unremarkable vs its own history (11h same-sign run, n=80).</li>
+        <li>Book within ±2% covers 996% of the crowded side's OI.</li>
+      </ul></div>
+      <div class="agn"><h3>AGAINST</h3><ul>
+        <li>OI leans short: 0.21 long / 0.54 short.</li>
+        <li>Venue funding prints disagree — settled −0.00002/h vs /stats +0.002657, opposite sign.</li>
+        <li>Exit book is 95.5% the venue's vAMM curve.</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="rowhead"><span class="mkt">ETH-PERP</span><span class="chip crowd">CROWDED</span><span class="score">76.3<small> /100</small></span></div>
+    <div class="kv"><span>OI asym <b>0.58</b></span><span>short <b>13.67 / 17.36</b></span><span>mark vs oracle <b>−13 bps</b></span></div>
+    <div class="ev">
+      <div class="for"><h3>FOR THE PRINT</h3><ul>
+        <li>Mark and oracle agree (−13 bps).</li>
+        <li>Book within ±2% covers 1,677% of the crowded side's OI.</li>
+      </ul></div>
+      <div class="agn"><h3>AGAINST</h3><ul>
+        <li>One-sided crowd: shorts hold 13.67 of 17.36 total OI.</li>
+        <li>Exit-side book is 100% the venue's vAMM curve.</li>
+      </ul></div>
+    </div>
+    <div class="flag">RED FLAG — One-sided crowd: OI asymmetry 0.58.</div>
+  </div>
+
+  <div class="row">
+    <div class="rowhead"><span class="mkt">HYPE-PERP</span><span class="chip crowd">CROWDED</span><span class="score">72.0<small> /100</small></span></div>
+    <div class="kv"><span>OI asym <b>0.14</b></span><span>long <b>57.20</b></span><span>short <b>42.90</b></span><span>book cover <b>12,113%</b></span></div>
+    <div class="ev">
+      <div class="for"><h3>FOR THE PRINT</h3><ul>
+        <li>Two-sided OI; settled funding unremarkable (+0.00003/h, n=80).</li>
+      </ul></div>
+      <div class="agn"><h3>AGAINST</h3><ul>
+        <li>Mark–oracle divergence &gt;50 bps sustained over 3 straight candles.</li>
+        <li>One wallet is 63% of the window's flow.</li>
+        <li>Exit book is 100% the venue's vAMM curve.</li>
+      </ul></div>
+    </div>
+    <div class="flag">RED FLAG — Mark–oracle divergence &gt; 50 bps, 3 straight candles.</div>
+  </div>
+
+  <div class="row">
+    <div class="rowhead"><span class="mkt">ZEC-PERP</span><span class="chip crowd">CROWDED</span><span class="score">55.0<small> /100</small></span></div>
+    <div class="kv"><span>funding <b>+0.00011/h</b></span><span>same-sign run <b>80h</b></span><span>trades 24h <b>0</b></span><span>mark vs oracle <b>+29 bps</b></span></div>
+    <div class="ev">
+      <div class="for"><h3>FOR THE PRINT</h3><ul>
+        <li>Two-sided OI (asym 0.06); book covers 685% of the crowded side.</li>
+      </ul></div>
+      <div class="agn"><h3>AGAINST</h3><ul>
+        <li>Funding at its own 95th percentile; settled funding has not flipped sign in the entire backfilled window.</li>
+        <li>No trades at all in the last 24h — this print is stale, however tidy it looks.</li>
+      </ul></div>
+    </div>
+    <div class="flag">RED FLAG — Funding extreme: 80h same-sign run, the whole window.</div>
+  </div>
+
+  <div class="note">VENUE RISK — Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25–26 Nov 2026 and deposits/new accounts remain suspended. Every figure here is the venue's own print, checked — not endorsed.</div>
+
+  <h2>PREDICTION DESK — PASCAL <span class="r">2,088 scored · 2,307 unscored</span></h2>
+
+  <div class="row">
+    <div class="rowhead"><span class="mkt" style="font-size:11.5px">HYPERLIQUID_AIRDROP_BY · 27JUN30</span><span class="chip mis">MISPRICED</span></div>
+    <div class="kv"><span>fair (mirror) <b>10.5¢</b></span><span>mirror divergence <b>5.7¢</b></span><span>last cycle <b>7.7¢</b></span><span>spread <b>1.9¢</b></span></div>
+    <div class="ev">
+      <div class="for"><h3>FOR THE PRINT</h3><ul>
+        <li>Rules name their source (Hyperliquid on-chain + official information) and state settlement values.</li>
+        <li>Tight book: 1.9¢ spread.</li>
+      </ul></div>
+      <div class="agn"><h3>AGAINST</h3><ul>
+        <li>Pascal's mid sits 5.7¢ from the Polymarket mirror — one of the two prints is wrong.</li>
+        <li>One holder is 100% of the listed short side ($138).</li>
+        <li>The ±2% book holds $0 — too thin to make an appeal economic.</li>
+      </ul></div>
+    </div>
+    <div class="flag">RED FLAGS ×3 — deviation clause + thin book · sustained mirror divergence · concentrated OI.</div>
+  </div>
+
+  <div class="row">
+    <div class="rowhead"><span class="mkt" style="font-size:11.5px">NBA_2027_CHAMPION · IND</span><span class="chip mis">MISPRICED</span></div>
+    <div class="kv"><span>fair (mirror) <b>1.45¢</b></span><span>print <b>1.7¢</b></span><span>mirror gap <b>0.2¢</b></span><span>resolution <b>199 days out</b></span></div>
+    <div class="ev">
+      <div class="for"><h3>FOR THE PRINT</h3><ul>
+        <li>Rules name their source (official NBA information); mid within 0.2¢ of the mirror.</li>
+        <li>Tight book: 0.7¢ spread.</li>
+      </ul></div>
+      <div class="agn"><h3>AGAINST</h3><ul>
+        <li>Dust-priced certainty: 1.7¢ with resolution 199 days out and no source publication yet.</li>
+        <li>One holder is 100% of the listed long side ($141).</li>
+      </ul></div>
+    </div>
+    <div class="flag">RED FLAGS ×3 — deviation clause + thin book · concentrated OI · dust-priced certainty.</div>
+  </div>
+
+  <div class="row">
+    <div class="rowhead"><span class="mkt" style="font-size:11.5px">VENEZUELA_LEADER_2026 · DELCY</span><span class="chip untr">UNTRUSTWORTHY-SETTLEMENT</span></div>
+    <div class="kv"><span>fair (mirror) <b>6.5¢</b></span><span>mirror gap <b>0.6¢</b></span><span>spread <b>0.1¢</b></span><span>thin-side book <b>$2</b></span></div>
+    <div class="ev">
+      <div class="for"><h3>FOR THE PRINT</h3><ul>
+        <li>Rules name their source and state settlement values; mid within 0.6¢ of the mirror.</li>
+      </ul></div>
+      <div class="agn"><h3>AGAINST</h3><ul>
+        <li>The rules reserve the exchange a right to resolve differently in exceptional circumstances.</li>
+        <li>One holder is 100% of the listed short side ($157).</li>
+      </ul></div>
+    </div>
+    <div class="flag">RED FLAGS ×2 — deviation clause + thin book · concentrated OI.</div>
+  </div>
+
+  <div class="note">BOARD TOTALS — MISPRICED 28 · PRICED-RIGHT 28 · TRUSTED 4 · UNTRUSTWORTHY-SETTLEMENT 645 · UNRESOLVABLE 89 · INSUFFICIENT_DATA 1,294. The desk trades only MISPRICED prints with zero red flags. Right now, that set is empty — so the prediction desk holds no new risk.</div>
+
+  <h2>THE DESK — PAPER RECORD <span class="r">append-only · 411 entries</span></h2>
+  <div class="desk">
+    <div class="stat"><div class="k">EQUITY</div><div class="v neg">−$803.98</div><div class="s">started at $10,000.00</div></div>
+    <div class="stat"><div class="k">REALISED PNL</div><div class="v neg">−$10,705.33</div><div class="s">127 closed · 2 open</div></div>
+    <div class="stat"><div class="k">CASH</div><div class="v neg">−$905.33</div><div class="s">under water — see audit note</div></div>
+    <div class="stat"><div class="k">ANOMALOUS CLOSES</div><div class="v">154</div><div class="s">published, not hidden</div></div>
+  </div>
+  <table>
+    <tr><th>OPEN POSITION</th><th>SIDE</th><th class="n">ENTRY</th><th class="n">MARK</th><th class="n">U-PNL</th></tr>
+    <tr><td>BTC-PERP</td><td>long · $100</td><td class="n">53,665.4</td><td class="n">54,118.1</td><td class="n pos">+$0.84</td></tr>
+    <tr><td>GOOG_YEAR_IN_SEARCH_2026</td><td>yes · $100</td><td class="n">78.75¢</td><td class="n">0.4¢</td><td class="n neg">−$99.49</td></tr>
+  </table>
+  <div class="note" style="margin-top:8px">AUDIT NOTE (3 DEC) — Two desk bugs found by the mandatory post-cycle audit and fixed the same day: (1) the prediction open gate ignored the verdict label and traded INSUFFICIENT_DATA markets — all 99 first-cycle opens; the gate now requires MISPRICED. (2) The replay never removed closed positions and re-closed them — 154 anomalous closes, published above. The GOOG position was opened by bug (1) and is carried at its real mark. The ledger is append-only: corrections are new entries, never edits.</div>
+
+  <h2>THE MORGUE — SETTLEMENTS <span class="r">this cycle</span></h2>
+  <div class="desk">
+    <div class="stat"><div class="k">SETTLEMENTS CHECKED</div><div class="v">50</div><div class="s">against each market's own rules</div></div>
+    <div class="stat"><div class="k">CLEAN / DISPUTED</div><div class="v"><span class="pos">50</span> / 0</div><div class="s">autopsies on file: 0</div></div>
+  </div>
+
+  <h2>CALIBRATION — THE BUREAU, GRADED</h2>
+  <div class="cal">
+    <div class="stat"><div class="k">PREDICTION VERDICTS SETTLED</div><div class="v">n = 0</div><div class="s">no verdict of ours has settled yet</div></div>
+    <div class="stat"><div class="k">PERPS CROWDING</div><div class="v">12 pending</div><div class="s">0 hit · 0 miss</div></div>
+  </div>
+  <div class="note" style="margin-top:8px">Paper PnL is published next to calibration, never instead of it. A bureau that is well-calibrated and slightly losing is succeeding; one that is winning and uncalibrated is lucky.</div>
+
+  <footer>
+    FairPrint — the Settlement Bureau. Paper only: the desk holds no keys and signs nothing.<br>
+    Figures: Velocity + Pascal snapshots 20261203T155132Z, stored raw. Data age is shown, never hidden.
+  </footer>
+</div>
+</body>
+</html>
