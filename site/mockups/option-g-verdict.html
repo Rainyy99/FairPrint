@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FairPrint — The settlement bureau for Solana markets</title>
+<meta name="description" content="FairPrint files a verdict on every Solana perp and prediction print it can reach — argued from both sides, settled against the market's own rules.">
+<!--
+  MOCKUP — OPTION G · VERDICT
+  Theme: "Proof Sheet" — cool paper-white ground, blue-black printer's ink,
+  one accent (verification green, the colour of a check that passed),
+  caution amber and dispute red as status-only ramps.
+  Type: Space Grotesk (display) + Inter (UI/body), tabular figures throughout.
+  All figures: snapshot 20261203T155132Z, exported 3 Dec 2026 15:54 UTC.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* primitives */
+    --paper:#F4F6F7; --surface:#FFFFFF; --surface-2:#EBEFF1;
+    --ink:#17242F; --ink-2:#4E6170; --ink-3:#8496A2;
+    --line:#D8E0E4; --line-strong:#B9C7CE;
+    --green:#0B6B4F; --green-deep:#084C38; --green-tint:#E2F0EA;
+    --amber:#8F5B05; --amber-tint:#F8EDD8;
+    --red:#A92E24; --red-tint:#F9E7E4;
+    --blue:#3E6394; --blue-tint:#E4EBF3;
+    --grey-tint:#E9EDEF;
+    /* semantic */
+    --bg:var(--paper); --card:var(--surface);
+    --text:var(--ink); --text-2:var(--ink-2); --text-3:var(--ink-3);
+    --accent:var(--green); --accent-ink:#FFFFFF;
+    --r:14px; --r-sm:9px;
+    --shadow:0 1px 2px rgba(23,36,47,.05),0 10px 30px -18px rgba(23,36,47,.25);
+    --nav-h:57px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:calc(var(--nav-h) + 18px);scroll-behavior:smooth}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:1rem;line-height:1.55;
+    -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  }
+  .num{font-variant-numeric:tabular-nums}
+  .mono{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;overflow-wrap:break-word}
+  a{color:var(--accent);text-underline-position:from-font}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+  .wrap{max-width:1120px;margin-inline:auto;padding-inline:20px}
+
+  /* mockup bar */
+  .mockbar{background:var(--ink);color:#C7D3DA;font-size:.72rem;letter-spacing:.06em;
+    text-align:center;padding:6px 12px;font-weight:500}
+
+  /* sticky nav */
+  .nav{position:sticky;top:0;z-index:60;background:rgba(244,246,247,.88);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:20px;min-height:var(--nav-h)}
+  .brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--text);
+    font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.13rem;letter-spacing:-.01em;flex:0 0 auto}
+  .brand .mark{width:24px;height:24px;border-radius:7px;background:var(--accent);
+    display:grid;place-items:center;flex:0 0 auto}
+  .brand .mark svg{width:14px;height:14px}
+  .brand em{font-style:normal;color:var(--accent)}
+  .nav-links{display:flex;gap:2px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{color:var(--text-2);text-decoration:none;font-size:.9rem;font-weight:500;
+    padding:9px 11px;border-radius:8px;white-space:nowrap}
+  .nav-links a:hover{color:var(--text);background:var(--surface-2)}
+
+  /* hero */
+  .hero{padding:52px 0 46px}
+  .hero-grid{display:grid;gap:34px}
+  .hero h1{font-family:"Space Grotesk",sans-serif;font-weight:700;
+    font-size:clamp(2.35rem,9.2vw,4.3rem);line-height:1.04;letter-spacing:-.02em;
+    text-wrap:balance;max-width:12ch}
+  .hero .pitch{margin-top:20px;font-size:1.13rem;line-height:1.6;color:var(--text-2);
+    max-width:56ch;text-wrap:pretty}
+  .hero .pitch strong{color:var(--text);font-weight:600}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+  .btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;
+    border-radius:var(--r-sm);font-weight:600;font-size:1rem;text-decoration:none;border:1px solid transparent;
+    transition:transform .12s ease,background .12s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{background:var(--green-deep)}
+  .btn-quiet{color:var(--text);border-color:var(--line-strong);background:var(--surface)}
+  .btn-quiet:hover{background:var(--surface-2)}
+  .filed-line{margin-top:18px;font-size:.85rem;color:var(--text-3)}
+
+  /* live check panel — the bureau's own work, shown in the hero */
+  .check{background:var(--ink);color:#E8EEF1;border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+  .check h2{font-size:.95rem;font-weight:600;color:#FFFFFF}
+  .check .sub{font-size:.85rem;color:#9DB0BC;margin-top:3px}
+  .check-pair{display:grid;gap:10px;margin-top:16px}
+  .check-side{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--r-sm);padding:13px 15px}
+  .check-side .who{font-size:.8rem;color:#9DB0BC;font-weight:500}
+  .check-side .fig{font-family:"Space Grotesk",sans-serif;font-size:1.55rem;font-weight:600;
+    margin-top:2px;font-variant-numeric:tabular-nums}
+  .check-side .fig small{font-size:.85rem;color:#9DB0BC;font-weight:500}
+  .check-verdict{margin-top:16px;padding-top:15px;border-top:1px solid rgba(255,255,255,.14);
+    font-size:.95rem;line-height:1.55;color:#D5DFE5}
+  .check-verdict strong{color:#FFFFFF}
+  .chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.76rem;font-weight:600;
+    line-height:1.5;white-space:nowrap;vertical-align:2px}
+  .chip-dispute{background:var(--red);color:#fff}
+
+  /* stats strip */
+  .stats{border-block:1px solid var(--line);background:var(--surface)}
+  .stats-in{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+  .stat{padding:18px 4px 16px}
+  .stat + .stat{border-inline-start:1px solid var(--line);padding-inline-start:18px}
+  .stat .v{font-family:"Space Grotesk",sans-serif;font-size:1.7rem;font-weight:700;letter-spacing:-.01em}
+  .stat .v.neg{color:var(--red)}
+  .stat .k{font-size:.85rem;color:var(--text-2);margin-top:1px}
+
+  /* sections */
+  section{padding:54px 0 8px}
+  .sec-head{max-width:62ch}
+  .sec-head h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.55rem,5.4vw,2.15rem);
+    font-weight:700;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
+  .sec-head p{margin-top:9px;color:var(--text-2);font-size:1.02rem;text-wrap:pretty}
+  .disclosure{margin-top:14px;font-size:.88rem;color:var(--text-2);background:var(--surface);
+    border:1px solid var(--line);border-inline-start:3px solid var(--amber);
+    border-radius:var(--r-sm);padding:12px 15px;max-width:72ch}
+
+  /* verdict cards */
+  .cards{display:grid;gap:16px;margin-top:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:20px;box-shadow:var(--shadow);transition:transform .12s ease}
+  .card:hover{transform:translateY(-2px)}
+  .card-top{display:flex;align-items:flex-start;gap:14px}
+  .card-id{min-width:0}
+  .card-id h3{font-size:1.13rem;font-weight:600;line-height:1.3}
+  .card-id .mid{color:var(--text-3);margin-top:2px}
+  .score{margin-inline-start:auto;text-align:end;flex:0 0 auto}
+  .score .n{font-family:"Space Grotesk",sans-serif;font-size:2rem;font-weight:700;line-height:1}
+  .score .of{font-size:.75rem;color:var(--text-3)}
+  .labelrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+  .lbl{padding:3px 11px;border-radius:999px;font-size:.8rem;font-weight:600;white-space:nowrap}
+  .lbl-leaning{background:var(--blue-tint);color:var(--blue)}
+  .lbl-crowded{background:var(--amber-tint);color:var(--amber)}
+  .lbl-mispriced{background:var(--amber-tint);color:var(--amber)}
+  .lbl-untrust{background:var(--red-tint);color:var(--red)}
+  .lbl-note{font-size:.85rem;color:var(--text-2)}
+  .figs{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+  .figs .f .k{font-size:.78rem;color:var(--text-3)}
+  .figs .f .v{font-weight:600;font-size:1.02rem}
+  .evidence{display:grid;gap:18px;margin-top:16px}
+  .ev h4{font-size:.88rem;font-weight:600;margin-bottom:7px}
+  .ev ul{list-style:none;display:grid;gap:6px}
+  .ev li{font-size:.93rem;line-height:1.5;color:var(--text-2);padding-inline-start:17px;position:relative}
+  .ev li::before{content:"";position:absolute;inset-inline-start:0;top:.52em;width:7px;height:7px;border-radius:50%}
+  .ev-for li::before{background:var(--green)}
+  .ev-against li::before{background:var(--red)}
+  .ev li strong{color:var(--text)}
+  .flags{margin-top:16px;background:var(--red-tint);border-radius:var(--r-sm);padding:12px 15px}
+  .flags h4{font-size:.85rem;font-weight:700;color:var(--red);margin-bottom:5px}
+  .flags p{font-size:.9rem;line-height:1.5;color:#6E2A23}
+
+  /* label breakdown strip */
+  .breakdown{margin-top:22px;background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--r);padding:18px 20px}
+  .breakdown h3{font-size:.95rem;font-weight:600}
+  .breakdown .rows{display:grid;gap:7px;margin-top:12px}
+  .brow{display:flex;align-items:baseline;gap:10px;font-size:.92rem}
+  .brow .n{margin-inline-start:auto;font-weight:600}
+  .brow .d{color:var(--text-2)}
+  .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto;position:relative;top:-1px}
+
+  /* desk */
+  .desk-grid{display:grid;gap:16px;margin-top:26px}
+  .statement{background:var(--ink);color:#E8EEF1;border-radius:var(--r);padding:24px}
+  .statement .k{font-size:.88rem;color:#9DB0BC}
+  .statement .equity{font-family:"Space Grotesk",sans-serif;font-size:clamp(2.4rem,10vw,3.4rem);
+    font-weight:700;line-height:1.05;color:#FF9D8F;font-variant-numeric:tabular-nums;margin-top:4px}
+  .statement .rows{margin-top:18px;border-top:1px solid rgba(255,255,255,.14)}
+  .statement .row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;
+    border-bottom:1px solid rgba(255,255,255,.09);font-size:.95rem}
+  .statement .row .rk{color:#9DB0BC}
+  .statement .row .rv{font-weight:600;font-variant-numeric:tabular-nums}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+  .panel h3{font-size:1rem;font-weight:600}
+  .pos{display:grid;gap:5px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .pos:last-child{border-bottom:0;padding-bottom:0}
+  .pos .t{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+  .pos .t .m{font-weight:600}
+  .pos .t .pnl{margin-inline-start:auto;font-weight:600;font-variant-numeric:tabular-nums}
+  .pos .d{font-size:.88rem;color:var(--text-2)}
+  .audit-note{margin-top:16px;border:1px solid var(--line-strong);border-inline-start:3px solid var(--accent);
+    background:var(--surface);border-radius:var(--r);padding:20px}
+  .audit-note h3{font-size:1rem;font-weight:600}
+  .audit-note p{margin-top:9px;font-size:.95rem;line-height:1.6;color:var(--text-2)}
+  .audit-note p strong{color:var(--text)}
+  .audit-note .sig{margin-top:12px;font-size:.85rem;color:var(--text-3)}
+
+  /* settlements / calibration */
+  .big-check{display:flex;gap:16px;align-items:center;background:var(--green-tint);
+    border-radius:var(--r);padding:20px;margin-top:26px}
+  .big-check .n{font-family:"Space Grotesk",sans-serif;font-size:2.3rem;font-weight:700;color:var(--green-deep);
+    font-variant-numeric:tabular-nums;line-height:1}
+  .big-check p{font-size:.95rem;color:#274C3F;line-height:1.5}
+  .idlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .idlist .mono{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:5px 10px;color:var(--text-2)}
+  .calib-quote{margin-top:18px;font-size:1.05rem;line-height:1.6;max-width:58ch}
+  .calib-quote footer{margin-top:8px;font-size:.88rem;color:var(--text-2)}
+
+  /* api table */
+  .api{margin-top:26px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+  .api .row{display:grid;gap:3px;padding:14px 20px;border-bottom:1px solid var(--line)}
+  .api .row:last-child{border-bottom:0}
+  .api .ep{font-weight:600}
+  .api .ds{font-size:.92rem;color:var(--text-2)}
+
+  footer.site{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;
+    color:var(--text-2);font-size:.9rem}
+  footer.site .fb{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+  footer.site .brand{font-size:1rem}
+
+  @media (min-width:760px){
+    .hero{padding:72px 0 58px}
+    .hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:44px}
+    .stats-in{grid-template-columns:repeat(4,1fr)}
+    .stat{padding-inline:18px}
+    .stat:first-child{padding-inline-start:4px}
+    .evidence{grid-template-columns:1fr 1fr}
+    .desk-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
+    .api .row{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;align-items:baseline}
+    .breakdown .rows{grid-template-columns:1fr 1fr;gap:7px 34px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .card,.btn{transition:none}
+    .card:hover{transform:none}
+  }
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .hero-grid > *{animation:rise .55s ease both}
+  .hero-grid > *:nth-child(2){animation-delay:.12s}
+  @media (prefers-reduced-motion: reduce){.hero-grid > *{animation:none}}
+</style>
+</head>
+<body>
+<div class="mockbar">MOCKUP — OPTION G · NOT THE PRODUCTION SITE</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="FairPrint home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4.5 12.5l5 5L19.5 7" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      Fair<em>Print</em>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#perps">Perps</a>
+      <a href="#prediction">Prediction</a>
+      <a href="#desk">The Desk</a>
+      <a href="#settlements">Settlements</a>
+      <a href="#calibration">Calibration</a>
+      <a href="#api">API</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Every price is a print. We check every one.</h1>
+        <p class="pitch">FairPrint is the settlement bureau for Solana&rsquo;s perp and prediction markets. Every market we can reach gets a verdict argued from both sides and settled against its own rules — and <strong>our own paper desk trades only what passes</strong>, in public, losses included.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#perps">Explore verdicts</a>
+          <a class="btn btn-quiet" href="#desk">Read the desk&rsquo;s audit note</a>
+        </div>
+        <p class="filed-line">Snapshot <span class="mono">20261203T155132Z</span> · exported 3 Dec 2026, 15:54 UTC · data age shown, never hidden</p>
+      </div>
+      <div class="check" role="img" aria-label="Live check: SOL-PERP funding. Settled records print minus 0.00006 per hour; the venue stats page prints plus 0.005832. The two prints disagree in sign.">
+        <h2>A check, as filed</h2>
+        <p class="sub">SOL-PERP on Velocity — the venue publishes funding twice.</p>
+        <div class="check-pair">
+          <div class="check-side">
+            <div class="who">Settled funding records</div>
+            <div class="fig num">&minus;0.00006<small> /hour</small></div>
+          </div>
+          <div class="check-side">
+            <div class="who">The venue&rsquo;s own stats page</div>
+            <div class="fig num">+0.005832<small> /hour</small></div>
+          </div>
+        </div>
+        <p class="check-verdict"><span class="chip chip-dispute">Disputed print</span>&nbsp; The two prints disagree — <strong>in sign</strong>. FairPrint scores the settled record, files the disagreement as evidence, and endorses neither. Every verdict on this page is built the same way.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap stats-in">
+      <div class="stat"><div class="v num">2,093</div><div class="k">verdicts filed this snapshot</div></div>
+      <div class="stat"><div class="v num">50 / 50</div><div class="k">settlements checked, all clean</div></div>
+      <div class="stat"><div class="v num neg">&minus;$803.98</div><div class="k">paper desk equity — published as-is</div></div>
+      <div class="stat"><div class="v num">n = 0</div><div class="k">calibration grades so far, stated honestly</div></div>
+    </div>
+  </div>
+
+  <!-- PERPS -->
+  <section id="perps">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Perps — the crowding desk</h2>
+        <p>Five perpetual markets on Velocity, scored on open interest, settled funding, mark-versus-oracle and the exit book. A high score is not an endorsement: it means the print survived its own evidence.</p>
+      </div>
+      <p class="disclosure"><strong>Venue risk, standing:</strong> Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25–26 Nov 2026 and deposits and new accounts remain suspended. Every figure here is the venue&rsquo;s own print — checked, not endorsed.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-top">
+            <div class="card-id"><h3>SOL-PERP</h3><div class="mid mono">SOL-PERP · Velocity · data 3 Dec 2026, 15:00 UTC</div></div>
+            <div class="score"><div class="n num">69.0</div><div class="of">score / 100</div></div>
+          </div>
+          <div class="labelrow"><span class="lbl lbl-leaning">Leaning</span><span class="lbl-note">A crowd is forming on the short side.</span></div>
+          <div class="evidence">
+            <div class="ev ev-for"><h4>For the print</h4><ul>
+              <li>Open interest is two-sided (asymmetry 0.20: 842.18 long / 1,257.60 short).</li>
+              <li>The visible book within ±2% covers 393% of the crowded side&rsquo;s open interest in raw dollars — the crowd can leave at quoted prices.</li>
+            </ul></div>
+            <div class="ev ev-against"><h4>Against</h4><ul>
+              <li>Funding is at its own 95th percentile (&minus;0.00006/h), though the same-sign run is only 10h.</li>
+              <li>The venue&rsquo;s funding prints disagree: settled records say &minus;0.00006/h, the stats page prints +0.005832 — opposite sign.</li>
+              <li>Mark sits &minus;33 bps from the oracle.</li>
+              <li>The exit book is 100% the venue&rsquo;s own vAMM curve, not resting orders — depth that reprices as it is consumed.</li>
+              <li>One wallet is 95% of the window&rsquo;s flow — the tape is substantially one hand.</li>
+            </ul></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-id"><h3>BTC-PERP</h3><div class="mid mono">BTC-PERP · Velocity · data 3 Dec 2026, 15:00 UTC</div></div>
+            <div class="score"><div class="n num">77.0</div><div class="of">score / 100</div></div>
+          </div>
+          <div class="labelrow"><span class="lbl lbl-leaning">Leaning</span><span class="lbl-note">Shorts outweigh longs; settled funding is calm.</span></div>
+          <div class="evidence">
+            <div class="ev ev-for"><h4>For the print</h4><ul>
+              <li>Settled funding is unremarkable against its own history (&minus;0.00002/h, 11h same-sign run, n=80).</li>
+              <li>The visible book within ±2% covers 996% of the crowded side&rsquo;s open interest in raw dollars.</li>
+            </ul></div>
+            <div class="ev ev-against"><h4>Against</h4><ul>
+              <li>Open interest leans short (asymmetry 0.44: 0.21 long / 0.54 short).</li>
+              <li>The venue&rsquo;s funding prints disagree: settled &minus;0.00002/h versus a stats print of +0.002657 — opposite sign.</li>
+              <li>Mark sits &minus;35 bps from the oracle.</li>
+              <li>The exit book is 95.5% the venue&rsquo;s own vAMM curve, not resting orders.</li>
+            </ul></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-id"><h3>ETH-PERP</h3><div class="mid mono">ETH-PERP · Velocity · data 3 Dec 2026, 15:00 UTC</div></div>
+            <div class="score"><div class="n num">76.3</div><div class="of">score / 100</div></div>
+          </div>
+          <div class="labelrow"><span class="lbl lbl-crowded">Crowded</span><span class="lbl-note">One side of the door is loaded.</span></div>
+          <div class="evidence">
+            <div class="ev ev-for"><h4>For the print</h4><ul>
+              <li>Settled funding is unremarkable against its own history (&minus;0.00001/h, 3h same-sign run, n=80).</li>
+              <li>Mark and oracle agree (&minus;13 bps).</li>
+              <li>The visible book within ±2% covers 1,677% of the crowded side&rsquo;s open interest in raw dollars.</li>
+            </ul></div>
+            <div class="ev ev-against"><h4>Against</h4><ul>
+              <li>One-sided crowd: OI asymmetry 0.58 — the short side holds 13.67 of 17.36 total.</li>
+              <li>The venue&rsquo;s funding prints disagree: settled &minus;0.00001/h versus a stats print of +0.000789 — opposite sign.</li>
+              <li>The exit book is 100% the venue&rsquo;s own vAMM curve, not resting orders.</li>
+            </ul></div>
+          </div>
+          <div class="flags"><h4>Red flag</h4><p>One-sided crowd: OI asymmetry 0.58 (short side holds 13.67 of 17.36 total open interest).</p></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-id"><h3>HYPE-PERP</h3><div class="mid mono">HYPE-PERP · Velocity · data 3 Dec 2026, 15:00 UTC</div></div>
+            <div class="score"><div class="n num">72.0</div><div class="of">score / 100</div></div>
+          </div>
+          <div class="labelrow"><span class="lbl lbl-crowded">Crowded</span><span class="lbl-note">And the mark won&rsquo;t sit still against the oracle.</span></div>
+          <div class="evidence">
+            <div class="ev ev-for"><h4>For the print</h4><ul>
+              <li>Open interest is two-sided (asymmetry 0.14: 57.20 long / 42.90 short).</li>
+              <li>Settled funding is unremarkable against its own history (+0.00003/h, 5h same-sign run, n=80).</li>
+              <li>Mark and oracle agree (&minus;18 bps) at the snapshot.</li>
+              <li>The visible book within ±2% covers 12,113% of the crowded side&rsquo;s open interest in raw dollars.</li>
+            </ul></div>
+            <div class="ev ev-against"><h4>Against</h4><ul>
+              <li>The venue&rsquo;s funding prints disagree: settled +0.00003/h versus a stats print of &minus;0.001250 — opposite sign.</li>
+              <li>Mark–oracle divergence over 50 bps sustained across 3 straight candles.</li>
+              <li>The exit book is 100% the venue&rsquo;s own vAMM curve, not resting orders.</li>
+              <li>One wallet is 63% of the window&rsquo;s flow — the tape is substantially one hand.</li>
+            </ul></div>
+          </div>
+          <div class="flags"><h4>Red flag</h4><p>Mark–oracle divergence &gt; 50 bps sustained over 3 straight candles.</p></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-id"><h3>ZEC-PERP</h3><div class="mid mono">ZEC-PERP · Velocity · data 3 Dec 2026, 15:00 UTC</div></div>
+            <div class="score"><div class="n num">55.0</div><div class="of">score / 100</div></div>
+          </div>
+          <div class="labelrow"><span class="lbl lbl-crowded">Crowded</span><span class="lbl-note">A stale print wearing a tidy number.</span></div>
+          <div class="evidence">
+            <div class="ev ev-for"><h4>For the print</h4><ul>
+              <li>Open interest is two-sided (asymmetry 0.06: 13.06 long / 11.61 short).</li>
+              <li>The visible book within ±2% covers 685% of the crowded side&rsquo;s open interest in raw dollars.</li>
+            </ul></div>
+            <div class="ev ev-against"><h4>Against</h4><ul>
+              <li>Funding extreme: settled +0.00011/h is at the market&rsquo;s own 95th percentile with an 80h same-sign run — the entire backfilled window; settled funding has not flipped sign in the data the desk holds.</li>
+              <li>The venue&rsquo;s funding prints disagree: settled +0.00011/h versus a stats print of &minus;0.009527 — opposite sign.</li>
+              <li>Mark sits +29 bps from the oracle.</li>
+              <li>The exit book is 100% the venue&rsquo;s own vAMM curve, not resting orders.</li>
+              <li>No trades at all in the last 24h — this print is stale, however tidy it looks.</li>
+            </ul></div>
+          </div>
+          <div class="flags"><h4>Red flag</h4><p>Funding extreme: an 80-hour same-sign run — settled funding has not flipped sign in the entire window the desk holds.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREDICTION -->
+  <section id="prediction">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Prediction — the settlement desk</h2>
+        <p>2,088 Pascal markets scored against their own written rules and their Polymarket mirror. Most fail on settlement terms, not on price — the breakdown below is the honest shape of this universe. Another 2,307 markets are listed unscored, with their reasons, in the API.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-top">
+            <div class="card-id"><h3>Hyperliquid airdrop by 30 Jun 2027</h3><div class="mid mono">HYPERLIQUID_AIRDROP_BY.27JUN30 · Pascal</div></div>
+            <div class="score"><div class="n num">45.0</div><div class="of">score / 100</div></div>
+          </div>
+          <div class="labelrow"><span class="lbl lbl-mispriced">Mispriced</span><span class="lbl-note">Pascal&rsquo;s print and its mirror tell different stories.</span></div>
+          <div class="figs">
+            <div class="f"><div class="k">Fair price (Polymarket mirror)</div><div class="v num">10.5&cent;</div></div>
+            <div class="f"><div class="k">Mirror divergence</div><div class="v num">5.7&cent;</div></div>
+            <div class="f"><div class="k">Book spread</div><div class="v num">1.9&cent;</div></div>
+          </div>
+          <div class="evidence">
+            <div class="ev ev-for"><h4>For the print</h4><ul>
+              <li>Rules name their source — on-chain information and official information from Hyperliquid — and state their settlement values.</li>
+              <li>Tight book: 1.9&cent; spread.</li>
+            </ul></div>
+            <div class="ev ev-against"><h4>Against</h4><ul>
+              <li>Pascal&rsquo;s mid sits 5.7&cent; from the Polymarket mirror — one of the two prints is wrong. Sustained: 5.7&cent; now, 7.7&cent; last cycle.</li>
+              <li>The rules reserve the exchange a right to resolve differently in exceptional circumstances, and no fallback is stated if the source fails.</li>
+              <li>The ±2% book holds $0 on the thin side — the desk&rsquo;s own size could not exit at this print.</li>
+              <li>One holder is 100.0% of the listed short side ($138 listed) — a settlement-relevant share in one hand.</li>
+            </ul></div>
+          </div>
+          <div class="flags"><h4>Red flags</h4><p>Deviation clause over a $0 book — an appeal would not be economic. · Mirror divergence sustained across cycles. · Concentrated open interest: one holder, 100% of the listed short side.</p></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-id"><h3>NBA 2027 champion — Indiana</h3><div class="mid mono">NBA_2027_CHAMPION.IND · Pascal</div></div>
+            <div class="score"><div class="n num">48.0</div><div class="of">score / 100</div></div>
+          </div>
+          <div class="labelrow"><span class="lbl lbl-mispriced">Mispriced</span><span class="lbl-note">Certainty priced 199 days early.</span></div>
+          <div class="figs">
+            <div class="f"><div class="k">Fair price (Polymarket mirror)</div><div class="v num">1.45&cent;</div></div>
+            <div class="f"><div class="k">Pascal print</div><div class="v num">1.7&cent;</div></div>
+            <div class="f"><div class="k">Resolution</div><div class="v num">199 days out</div></div>
+          </div>
+          <div class="evidence">
+            <div class="ev ev-for"><h4>For the print</h4><ul>
+              <li>Rules name their source — official information from the NBA — and state their settlement values.</li>
+              <li>Pascal&rsquo;s mid is within 0.2&cent; of the Polymarket mirror.</li>
+              <li>Tight book: 0.7&cent; spread.</li>
+            </ul></div>
+            <div class="ev ev-against"><h4>Against</h4><ul>
+              <li>Dust-priced certainty: the print is 1.7&cent; with resolution 199 days out and no source publication yet — certainty wearing a suit.</li>
+              <li>One holder is 100.0% of the listed long side ($141 listed).</li>
+              <li>The ±2% book holds $0 on the thin side, and the rules carry a deviation clause with no stated fallback.</li>
+            </ul></div>
+          </div>
+          <div class="flags"><h4>Red flags</h4><p>Deviation clause over a thin book. · One holder is the entire listed long side. · A 1.7&cent; print on an event 199 days from resolution.</p></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-id"><h3>Venezuela leader 2026 — Delcy Rodr&iacute;guez</h3><div class="mid mono">VENEZUELA_LEADER_2026.DELCY · Pascal</div></div>
+            <div class="score"><div class="n num">45.0</div><div class="of">score / 100</div></div>
+          </div>
+          <div class="labelrow"><span class="lbl lbl-untrust">Untrustworthy settlement</span><span class="lbl-note">The price agrees with its mirror. The terms are the problem.</span></div>
+          <div class="figs">
+            <div class="f"><div class="k">Fair price (Polymarket mirror)</div><div class="v num">6.5&cent;</div></div>
+            <div class="f"><div class="k">Mirror divergence</div><div class="v num">0.6&cent;</div></div>
+            <div class="f"><div class="k">Book spread</div><div class="v num">0.1&cent;</div></div>
+          </div>
+          <div class="evidence">
+            <div class="ev ev-for"><h4>For the print</h4><ul>
+              <li>Rules name their source — official information — and state their settlement values.</li>
+              <li>Pascal&rsquo;s mid is within 0.6&cent; of the Polymarket mirror.</li>
+              <li>Tight book: 0.1&cent; spread.</li>
+            </ul></div>
+            <div class="ev ev-against"><h4>Against</h4><ul>
+              <li>The rules reserve the exchange a right to resolve differently in exceptional circumstances, with no fallback stated if the source fails.</li>
+              <li>The ±2% book holds only $2 on the thin side — too thin to make an appeal economic.</li>
+              <li>One holder is 100.0% of the listed short side ($157 listed) — a settlement-relevant share in one hand.</li>
+            </ul></div>
+          </div>
+          <div class="flags"><h4>Red flags</h4><p>Deviation clause over a $2 book. · One holder is the entire listed short side.</p></div>
+        </article>
+      </div>
+
+      <div class="breakdown">
+        <h3>All 2,088 scored prediction markets, by verdict</h3>
+        <div class="rows">
+          <div class="brow"><span class="dot" style="background:var(--green)"></span><span><strong>Trusted</strong> <span class="d">— print and terms both survive</span></span><span class="n num">4</span></div>
+          <div class="brow"><span class="dot" style="background:var(--ink-3)"></span><span><strong>Priced-right</strong> <span class="d">— agrees with its mirror</span></span><span class="n num">28</span></div>
+          <div class="brow"><span class="dot" style="background:var(--amber)"></span><span><strong>Mispriced</strong> <span class="d">— the two prints disagree</span></span><span class="n num">28</span></div>
+          <div class="brow"><span class="dot" style="background:var(--red)"></span><span><strong>Untrustworthy settlement</strong> <span class="d">— the terms fail</span></span><span class="n num">645</span></div>
+          <div class="brow"><span class="dot" style="background:var(--ink-3)"></span><span><strong>Unresolvable</strong> <span class="d">— no workable source or terms</span></span><span class="n num">89</span></div>
+          <div class="brow"><span class="dot" style="background:var(--ink-3)"></span><span><strong>Insufficient data</strong> <span class="d">— no verdict published</span></span><span class="n num">1,294</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE DESK -->
+  <section id="desk">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>The desk — our own money, on the record</h2>
+        <p>The bureau runs a paper desk on its own verdicts: $100 a position, opened only on a passing verdict, settled only at prices the book could actually pay. Its ledger is append-only and public — including the day the desk itself was the bug.</p>
+      </div>
+      <div class="desk-grid">
+        <div class="statement">
+          <div class="k">Paper desk equity · started at $10,000.00</div>
+          <div class="equity num">&minus;$803.98</div>
+          <div class="rows">
+            <div class="row"><span class="rk">Cash</span><span class="rv num">&minus;$905.33</span></div>
+            <div class="row"><span class="rk">Realised PnL (matched closes)</span><span class="rv num">&minus;$10,705.33</span></div>
+            <div class="row"><span class="rk">Positions closed</span><span class="rv num">127</span></div>
+            <div class="row"><span class="rk">Positions open</span><span class="rv num">2</span></div>
+            <div class="row"><span class="rk">Ledger entries</span><span class="rv num">411</span></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Open positions</h3>
+          <div class="pos">
+            <div class="t"><span class="m">BTC-PERP — long</span><span class="lbl lbl-leaning">Leaning</span><span class="pnl num">+$0.84</span></div>
+            <div class="d">In at <span class="num">53,665.4</span> · marked <span class="num">54,118.1</span> · notional $100 · opened on a Leaning verdict, score 82.0</div>
+          </div>
+          <div class="pos">
+            <div class="t"><span class="m">Google, top search term of 2026 — yes</span><span class="pnl num">&minus;$99.49</span></div>
+            <div class="d mono">GOOG_YEAR_IN_SEARCH_2026.26DEC03</div>
+            <div class="d">In at 78.75&cent; · marked 0.4&cent; · notional $100 · opened by the faulty gate below, before the fix — it stands in the record as evidence, not as a position the bureau chose.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="audit-note">
+        <h3>The audit note, 3 December — summarised, unedited in the ledger</h3>
+        <p>The mandatory post-cycle audit found two bugs in the desk itself, and both were fixed the same day. <strong>First:</strong> the prediction open gate ignored the verdict label and traded a raw fair-versus-print edge — all 99 first-cycle opens were markets the bureau itself had labelled Insufficient Data, and not one was Mispriced. The gate now requires the Mispriced label, and Insufficient Data verdicts no longer publish a fair price. <strong>Second:</strong> the ledger replay never removed closed positions, so later cycles re-closed them — 154 of the 281 close entries matched no open position. The replay is now matched; the unmatched closes are published as anomalies and move no money.</p>
+        <p>The duplicate entries stand in the record, unedited, as the evidence. A bureau that audits markets for a living does not get to quietly restate its own book.</p>
+        <p class="sig">Filed as ledger entry 411 · snapshot <span class="mono">20261203T155132Z</span> · full text in <span class="mono">agent.json</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SETTLEMENTS -->
+  <section id="settlements">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Settlements — checked after the fact</h2>
+        <p>Every resolved market in the cycle is re-read against its own rules: did it settle at the value its terms promised, from the source its terms named? Disputed settlements would be filed here, in the open — this cycle there are none to file.</p>
+      </div>
+      <div class="big-check">
+        <div class="n num">50/50</div>
+        <p><strong>Settlements checked this cycle: 50. Clean: 50. Disputed: 0.</strong><br>Autopsies filed: 0 — no resolved market and no unwound crowd required one this cycle.</p>
+      </div>
+      <div class="idlist" aria-label="Sample of checked settlement market IDs">
+        <span class="mono">TSLA_HIT_26NOV30.LOW420</span>
+        <span class="mono">NVDA_HIT_26NOV30.LOW148</span>
+        <span class="mono">ELON_TWEETS_26DEC04.260_279</span>
+        <span class="mono">NBA_26DEC02_MINLAC_SP.MIN_2</span>
+        <span class="mono">PGL_26DEC03_FURNAVI_ML.FUR</span>
+        <span class="mono">CLAUDE_OPUS_BY.26DEC02</span>
+        <span class="mono">MLS_2026_CHAMP.HOU</span>
+        <span class="mono">+ 43 more in autopsy.json</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALIBRATION -->
+  <section id="calibration">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Calibration — the bureau, graded</h2>
+        <p>A verdict is a promise about the future, so the bureau keeps score on itself. Prediction verdicts are graded only when their markets settle; perps crowding calls are graded on a fixed window after filing.</p>
+      </div>
+      <div class="stats" style="margin-top:26px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden">
+        <div class="stats-in">
+          <div class="stat"><div class="v num">n = 0</div><div class="k">prediction verdicts graded — none has settled yet</div></div>
+          <div class="stat"><div class="v num">12</div><div class="k">perps crowding calls pending their window</div></div>
+          <div class="stat"><div class="v num">0 / 0</div><div class="k">crowding hits / misses so far</div></div>
+          <div class="stat"><div class="v num neg">&minus;$10,705.33</div><div class="k">desk realised PnL — published next to calibration, never instead of it</div></div>
+        </div>
+      </div>
+      <blockquote class="calib-quote">
+        &ldquo;A bureau that is well-calibrated and slightly losing is succeeding; one that is winning and uncalibrated is lucky.&rdquo;
+        <footer>— the bureau&rsquo;s own calibration note, <span class="mono">calibration.json</span></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- API -->
+  <section id="api">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>The trust API</h2>
+        <p>Everything on this page is an export of the bureau&rsquo;s own records, published as static JSON. Any agent can ask the only question that matters — is this market safe to trust right now? — and get the verdict, the evidence and the flags. Free during judging; paid access is roadmap only.</p>
+      </div>
+      <div class="api">
+        <div class="row"><span class="ep mono">index.json</span><span class="ds">Snapshot stamp, counts and per-desk summaries.</span></div>
+        <div class="row"><span class="ep mono">verdicts/&lt;market_id&gt;.json</span><span class="ds">The current verdict per market, both desks: score, label, evidence for and against, red flags, standing disclosures.</span></div>
+        <div class="row"><span class="ep mono">history/&lt;market_id&gt;.json</span><span class="ds">The market&rsquo;s full verdict history, cycle by cycle.</span></div>
+        <div class="row"><span class="ep mono">agent.json</span><span class="ds">The paper desk&rsquo;s track record, derived by replaying its append-only ledger — anomalies included.</span></div>
+        <div class="row"><span class="ep mono">autopsy.json</span><span class="ds">Resolved markets and unwound crowds, with settlement verification results and dispute files.</span></div>
+        <div class="row"><span class="ep mono">calibration.json</span><span class="ds">The bureau&rsquo;s own grades: Brier table for prediction, crowding hit and miss for perps, n always stated.</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap fb">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4.5 12.5l5 5L19.5 7" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Fair<em>Print</em></a>
+    <span>The settlement bureau for Solana markets.</span>
+    <span>Data: Velocity and Pascal public APIs · <a href="https://github.com/Rainyy99/FairPrint">github.com/Rainyy99/FairPrint</a></span>
+    <span>Paper only. The desk holds no keys and signs nothing.</span>
+  </div>
+</footer>
+</body>
+</html>
