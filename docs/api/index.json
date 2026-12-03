@@ -1,0 +1,94 @@
+{
+ "autopsies": 0,
+ "calibration": {
+  "perps_crowding": {
+   "hit": 0,
+   "miss": 0,
+   "pending": 12
+  },
+  "prediction_n": 0
+ },
+ "created_at": "2026-12-03T15:54:34Z",
+ "desk": {
+  "cash": -905.3339000000005,
+  "closed": 127,
+  "equity": -803.9824191320492,
+  "open": 2,
+  "realised_pnl": -10705.333900000005
+ },
+ "desks": {
+  "perps": {
+   "labels": {
+    "CROWDED": 3,
+    "LEANING": 2
+   },
+   "markets": 5,
+   "venue_disclosure": "Venue risk: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25-26 Nov 2026 and deposits/new accounts remain suspended. Every figure on this page is the venue's own print, checked \u2014 not endorsed."
+  },
+  "prediction": {
+   "labels": {
+    "INSUFFICIENT_DATA": 1294,
+    "MISPRICED": 28,
+    "PRICED-RIGHT": 28,
+    "TRUSTED": 4,
+    "UNRESOLVABLE": 89,
+    "UNTRUSTWORTHY-SETTLEMENT": 645
+   },
+   "scored": 2088,
+   "unscored": 2307
+  }
+ },
+ "settlements_this_cycle": {
+  "AAPL_HIT_26NOV30.LOW348": "clean",
+  "AMZN_HIT_26DEC.LOW256": "clean",
+  "AMZN_HIT_26NOV30.LOW256": "clean",
+  "CLAUDE_OPUS_BY.26DEC02": "clean",
+  "ELON_TWEETS_26DEC.60_79": "clean",
+  "ELON_TWEETS_26DEC04.260_279": "clean",
+  "ELON_TWEETS_26DEC04.280_299": "clean",
+  "ELON_TWEETS_26DEC08.40_59": "clean",
+  "MLS_2026_CHAMP.HOU": "clean",
+  "MLS_2026_CHAMP.LAF": "clean",
+  "MSFT_HIT_26NOV30.LOW472P5": "clean",
+  "NBA_26DEC02_MINLAC_SP.MIN_2": "clean",
+  "NBA_26DEC02_MINLAC_SP.MIN_4": "clean",
+  "NBA_26DEC02_MINLAC_SP.MIN_5": "clean",
+  "NBA_26DEC02_MINLAC_SP.MIN_8": "clean",
+  "NVDA_HIT_26NOV30.LOW148": "clean",
+  "PGL_26DEC02_MOUZ100T_M2ML.MOUZ": "clean",
+  "PGL_26DEC02_MOUZ100T_ML.MOUZ": "clean",
+  "PGL_26DEC02_MOUZ100T_SP.MOUZ_1": "clean",
+  "PGL_26DEC02_MOUZ100T_TT.2": "clean",
+  "PGL_26DEC02_SPINEM_M2ML.SPI": "clean",
+  "PGL_26DEC02_SPINEM_ML.SPI": "clean",
+  "PGL_26DEC02_SPINEM_SP.SPI_1": "clean",
+  "PGL_26DEC02_SPINEM_TT.2": "clean",
+  "PGL_26DEC03_BBLEG_M1ML.BB": "clean",
+  "PGL_26DEC03_BBLEG_M2ML.BB": "clean",
+  "PGL_26DEC03_BBLEG_ML.BB": "clean",
+  "PGL_26DEC03_BBLEG_SP.BB_1": "clean",
+  "PGL_26DEC03_BBLEG_TT.2": "clean",
+  "PGL_26DEC03_FLCNONE_M1ML.FLCN": "clean",
+  "PGL_26DEC03_FLCNONE_M2ML.FLCN": "clean",
+  "PGL_26DEC03_FLCNONE_ML.FLCN": "clean",
+  "PGL_26DEC03_FLCNONE_SP.FLCN_1": "clean",
+  "PGL_26DEC03_FLCNONE_TT.2": "clean",
+  "PGL_26DEC03_FURNAVI_M1ML.FUR": "clean",
+  "PGL_26DEC03_FURNAVI_M2ML.FUR": "clean",
+  "PGL_26DEC03_FURNAVI_ML.FUR": "clean",
+  "PGL_26DEC03_FURNAVI_SP.FUR_1": "clean",
+  "PGL_26DEC03_FURNAVI_SP.NAVI_1": "clean",
+  "PGL_26DEC03_FURNAVI_TT.2": "clean",
+  "PGL_26DEC03_FUTG2_M1ML.FUT": "clean",
+  "PGL_26DEC03_FUTG2_M2ML.FUT": "clean",
+  "PGL_26DEC03_FUTG2_ML.FUT": "clean",
+  "PGL_26DEC03_FUTG2_SP.FUT_1": "clean",
+  "PGL_26DEC03_FUTG2_TT.2": "clean",
+  "PGL_26DEC03_VITAST_M1ML.VIT": "clean",
+  "PGL_26DEC03_VITAST_M2ML.VIT": "clean",
+  "PGL_26DEC03_VITAST_ML.VIT": "clean",
+  "PGL_26DEC03_VITAST_TT.2": "clean",
+  "TSLA_HIT_26NOV30.LOW420": "clean"
+ },
+ "snapshot_id": "20261203T155132Z"
+}

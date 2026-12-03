@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibration — FairPrint</title>
+<meta name="description" content="FairPrint — the settlement-verification bureau for Solana perpetual and prediction markets. Every verdict argued from both sides; the bureau's own paper desk, ledger and grades published in full.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="calibration">
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="wordmark" href="index.html"><span class="mark">✓</span>FairPrint</a>
+      <div class="nav-links">
+        <a href="perps.html">Perps</a>
+        <a href="prediction.html">Prediction</a>
+        <a href="desk.html">The Desk</a>
+        <a href="settlements.html">Settlements</a>
+        <a href="calibration.html" class="active" aria-current="page">Calibration</a>
+        <a href="api.html">API</a>
+      </div>
+      <span class="nav-snap" id="nav-snap">snapshot —</span>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="page-head">
+      <div class="eyebrow">The bureau, graded</div>
+      <h1>Calibration</h1>
+      <p class="lede">A verdict is a promise about the future. When the future arrives, the bureau grades the promise — and publishes the grade next to the desk's paper result, never instead of it.</p>
+    </div>
+
+    <section>
+      <div class="sec-head"><h2>Prediction verdicts</h2></div>
+      <div id="cal-pred"></div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>Perps crowding calls</h2><span class="sec-note" id="cal-counts"></span></div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Market</th><th>Call</th><th class="num">Snapshot</th><th>Outcome</th></tr></thead>
+          <tbody id="cal-perps-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h3>How to read this page</h3>
+        <p id="cal-note"></p>
+        <p><strong id="cal-desk-pnl"></strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-line">
+        <span>FairPrint is a paper operation — the desk holds no keys, signs nothing, and moves no real money.</span>
+        <span class="mono" id="f-stamp">Snapshot —</span>
+      </div>
+      <p style="margin-top:8px">Market data: Velocity and Pascal public APIs, read-only. Every figure on this site traces to a snapshot payload; the stamp is shown, never hidden.</p>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

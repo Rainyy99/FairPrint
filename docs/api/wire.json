@@ -1,0 +1,988 @@
+{
+ "perps": [
+  {
+   "bear_evidence": [
+    "Funding at its own 95th percentile (-0.00006/h) but the same-sign run is only 10h.",
+    "The venue's own funding prints disagree: settled records say -0.00006/h while /stats/markets prints +0.005832 with the opposite sign.",
+    "Mark sits -33 bps from the oracle.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "One wallet is 95% of the window's flow \u2014 the tape is substantially one hand."
+   ],
+   "bull_evidence": [
+    "Open interest is two-sided (asymmetry 0.20: 842.18 long / 1,257.60 short).",
+    "The visible book within \u00b12% covers 393% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-03T15:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "LEANING",
+   "market_id": "SOL-PERP",
+   "red_flags": [],
+   "score": 69.0,
+   "snapshot_id": "20261203T155132Z",
+   "venue_disclosure": "Venue risk: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25-26 Nov 2026 and deposits/new accounts remain suspended. Every figure on this page is the venue's own print, checked \u2014 not endorsed."
+  },
+  {
+   "bear_evidence": [
+    "Open interest leans short (asymmetry 0.44: 0.21 long / 0.54 short).",
+    "The venue's own funding prints disagree: settled records say -0.00002/h while /stats/markets prints +0.002657 with the opposite sign.",
+    "Mark sits -35 bps from the oracle.",
+    "The exit-side book is 95.5% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (-0.00002/h, 11h same-sign run, n=80).",
+    "The visible book within \u00b12% covers 996% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-03T15:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "LEANING",
+   "market_id": "BTC-PERP",
+   "red_flags": [],
+   "score": 76.97,
+   "snapshot_id": "20261203T155132Z",
+   "venue_disclosure": "Venue risk: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25-26 Nov 2026 and deposits/new accounts remain suspended. Every figure on this page is the venue's own print, checked \u2014 not endorsed."
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.58 (short side holds 13.67 of 17.36 total).",
+    "The venue's own funding prints disagree: settled records say -0.00001/h while /stats/markets prints +0.000789 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (-0.00001/h, 3h same-sign run, n=80).",
+    "Mark and oracle agree (-13 bps).",
+    "The visible book within \u00b12% covers 1677% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-03T15:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "ETH-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.58 (short side holds 13.67 of 17.36 total)."
+   ],
+   "score": 76.25,
+   "snapshot_id": "20261203T155132Z",
+   "venue_disclosure": "Venue risk: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25-26 Nov 2026 and deposits/new accounts remain suspended. Every figure on this page is the venue's own print, checked \u2014 not endorsed."
+  },
+  {
+   "bear_evidence": [
+    "The venue's own funding prints disagree: settled records say +0.00003/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 3 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "One wallet is 63% of the window's flow \u2014 the tape is substantially one hand."
+   ],
+   "bull_evidence": [
+    "Open interest is two-sided (asymmetry 0.14: 57.20 long / 42.90 short).",
+    "Settled funding is unremarkable against its own history (+0.00003/h, 5h same-sign run, n=80).",
+    "Mark and oracle agree (-18 bps).",
+    "The visible book within \u00b12% covers 12113% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-03T15:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "Mark-oracle divergence > 50 bps sustained over 3 straight candles."
+   ],
+   "score": 72.0,
+   "snapshot_id": "20261203T155132Z",
+   "venue_disclosure": "Venue risk: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25-26 Nov 2026 and deposits/new accounts remain suspended. Every figure on this page is the venue's own print, checked \u2014 not endorsed."
+  },
+  {
+   "bear_evidence": [
+    "Funding extreme: settled rate +0.00011/h is at the market's own 95th percentile with a 80h same-sign run \u2014 the entire backfilled window; this market's settled funding has not flipped sign in the data the desk holds.",
+    "The venue's own funding prints disagree: settled records say +0.00011/h while /stats/markets prints -0.009527 with the opposite sign.",
+    "Mark sits +29 bps from the oracle.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "No trades at all in the last 24h \u2014 this print is stale, however tidy it looks."
+   ],
+   "bull_evidence": [
+    "Open interest is two-sided (asymmetry 0.06: 13.06 long / 11.61 short).",
+    "The visible book within \u00b12% covers 685% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-03T15:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "ZEC-PERP",
+   "red_flags": [
+    "Funding extreme: settled rate +0.00011/h is at the market's own 95th percentile with a 80h same-sign run \u2014 the entire backfilled window; this market's settled funding has not flipped sign in the data the desk holds."
+   ],
+   "score": 55.0,
+   "snapshot_id": "20261203T155132Z",
+   "venue_disclosure": "Venue risk: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25-26 Nov 2026 and deposits/new accounts remain suspended. Every figure on this page is the venue's own print, checked \u2014 not endorsed."
+  }
+ ],
+ "prediction_highlights": [
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mid sits 5.7\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 5.7\u00a2 now, 7.7\u00a2 last cycle.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($138 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (on-chain information and official information from Hyperliquid; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Tight book: 1.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 5.650000000000001,
+   "fair_price": 0.105,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "HYPERLIQUID_AIRDROP_BY.27JUN30",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 5.7\u00a2 now, 7.7\u00a2 last cycle.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($138 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0xd0e73ac0d00e8caf9cb7e74bcb024f94e57f34847f80ec2d4a0e3c57dbee7f19",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "679d619a3b63876dc4641e8760998f67b45b2d5843a91ada5d6fc97574359860",
+    "settlement_values_stated": true,
+    "source_name": "on-chain information and official information from Hyperliquid; a consensus of credible reporting may also be used"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($141 listed) \u2014 a settlement-relevant share in one hand.",
+    "Dust-priced certainty: the print is 1.7\u00a2 with resolution 199 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the NBA; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.015).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.2,
+   "fair_price": 0.0145,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "NBA_2027_CHAMPION.IND",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($141 listed) \u2014 a settlement-relevant share in one hand.",
+    "Dust-priced certainty: the print is 1.7\u00a2 with resolution 199 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x874f82a92e635a08c1e38aaa8eecc946327dfa4a2a010afd2bed0ec33c65851b",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "b963968c7e6ad87297347f13392e5b959b108e65e239ceb1db4a46c9c1dd9684",
+    "settlement_values_stated": true,
+    "source_name": "official information from the NBA; a consensus of credible reporting may also be used"
+   },
+   "score": 48.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($102 listed) \u2014 a settlement-relevant share in one hand.",
+    "Dust-priced certainty: the print is 2.1\u00a2 with resolution 147 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "bull_evidence": [
+    "Rules name their source (a consensus of credible reporting on the winner) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.019).",
+    "Tight book: 0.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.1499999999999998,
+   "fair_price": 0.0195,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "FRANCE_PRES_2027.PHILIPPE",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($102 listed) \u2014 a settlement-relevant share in one hand.",
+    "Dust-priced certainty: the print is 2.1\u00a2 with resolution 147 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x46f2f457e14ee9021ebd0ef4c27eacd98fdceaf7f2938b484e2551e9e3275ae8",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "6c1c47d59d6e33827795f4e08e8349963045f2ba2f1a11161963d04f73d55539",
+    "settlement_values_stated": true,
+    "source_name": "a consensus of credible reporting on the winner"
+   },
+   "score": 48.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($159 listed) \u2014 a settlement-relevant share in one hand.",
+    "Dust-priced certainty: the print is 2.7\u00a2 with resolution 199 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the NBA; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.025).",
+    "Tight book: 0.5\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.10000000000000044,
+   "fair_price": 0.0255,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "NBA_2027_CHAMPION.DEN",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($159 listed) \u2014 a settlement-relevant share in one hand.",
+    "Dust-priced certainty: the print is 2.7\u00a2 with resolution 199 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x6f27ddb01fa63c7993ffa02611613ab2c1dcef7e7f9ecad74eb8ed6b5ac7a46d",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "59eaf546eb94b5f2b53a7baa7bbb27817c9ee5c41c614d545cefb7b64ceafdc4",
+    "settlement_values_stated": true,
+    "source_name": "official information from the NBA; a consensus of credible reporting may also be used"
+   },
+   "score": 48.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($2 listed).",
+    "Dust-priced certainty: the print is 2.4\u00a2 with resolution 59 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "bull_evidence": [
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.023).",
+    "Tight book: 1.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.050000000000000044,
+   "fair_price": 0.023,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNRESOLVABLE",
+   "market_id": "SERBIA_PM_2026.VUCIC",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Dust-priced certainty: the print is 2.4\u00a2 with resolution 59 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "rules_screen": {
+    "ambiguous": true,
+    "condition_id": "0x9639a6a92c4b2a434ee674c104c7f4660340663b91e418e2be1ee4377971aa32",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": false,
+    "notes": [
+     "no identifiable resolution source in the rules",
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "fab993a0f9ea731e7e1a14976166c0b68f4bb82cc2b8334e488b1be56cf95610",
+    "settlement_values_stated": true,
+    "source_name": null
+   },
+   "score": 30.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($995 listed) \u2014 a settlement-relevant share in one hand.",
+    "Dust-priced certainty: the print is 0.5\u00a2 with resolution 178 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Ligue 1; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.004).",
+    "Tight book: 0.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.04999999999999996,
+   "fair_price": 0.0045,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "LIGUE1_2027_CHAMP.TOU",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($995 listed) \u2014 a settlement-relevant share in one hand.",
+    "Dust-priced certainty: the print is 0.5\u00a2 with resolution 178 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x5eb7c052282c7c90ec3a8c119495e9587fc555d14c875043c9f6669d9dba62da",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "2a4242bcc82eed7ab69e6965a794f144cfed39214b08d1c8f72f8c1050c09a35",
+    "settlement_values_stated": true,
+    "source_name": "official information published by Ligue 1; a consensus of credible reporting may also be used"
+   },
+   "score": 48.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 95.6% of the listed short side ($321 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.125).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.0,
+   "fair_price": 0.125,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNRESOLVABLE",
+   "market_id": "RUS_ENTER_UKR_26DEC31.DRUZHKIVKA",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 95.6% of the listed short side ($321 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": true,
+    "condition_id": "0xb7d6db12a48e282585501f57871e6e482b9e2c41c68d1d5019bdbd2902209b69",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": false,
+    "notes": [
+     "no identifiable resolution source in the rules",
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "fac8e928197d0f71e05c4b1b34621eb5a49af406c93c9cae7b6aa8159aead366",
+    "settlement_values_stated": true,
+    "source_name": null
+   },
+   "score": 30.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mark (book too wide to mid) sits 23.5\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 23.5\u00a2 now, 24.0\u00a2 last cycle.",
+    "Spread is 29.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($30 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (Lighter) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 23.500000000000004,
+   "fair_price": 0.445,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "LIT_PRICE_2026.DIP_02",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 23.5\u00a2 now, 24.0\u00a2 last cycle."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x8f133c5de9d7ce0a6d117295b2958d33e9748de019da426f217b2d2a73f0942b",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "eb547da01c13cb8409f3b3e9338a63cbf7642f808fa625902fb6809150cb99bc",
+    "settlement_values_stated": true,
+    "source_name": "Lighter"
+   },
+   "score": 30.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mark (book too wide to mid) sits 11.4\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 11.4\u00a2 now, 11.4\u00a2 last cycle.",
+    "Spread is 25.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($48 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 11.45,
+   "fair_price": 0.2545,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 11.4\u00a2 now, 11.4\u00a2 last cycle."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x59ed7bafd88bb001435004c948088f3e6e332081ca1f50c8db081755cd6f4595",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": true,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "9c018010cd0889c9a371a56d9c737c805194e044777f6512bae810bcd824d775",
+    "settlement_values_stated": true,
+    "source_name": "the specified list as published by Google"
+   },
+   "score": 30.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mid sits 6.9\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 6.9\u00a2 now, 6.9\u00a2 last cycle.",
+    "Spread is 21.2\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($3 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 6.9,
+   "fair_price": 0.255,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "PAPERTRADE_FDV_1D_ABOVE.150M",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 6.9\u00a2 now, 6.9\u00a2 last cycle."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0xa926631066fd9da912c409746da37c84f9183c5272cf0d47f9befd2068d80985",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "d9a11bc1d535d0051216516219a97b2cc8179255ac4dbd28e5e2e240f8f8434e",
+    "settlement_values_stated": true,
+    "source_name": "the most liquid price source available"
+   },
+   "score": 38.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mark (book too wide to mid) sits 6.5\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 6.5\u00a2 now, 6.5\u00a2 last cycle.",
+    "Spread is 68.7\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($14 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official statistics from Serie A) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 6.45,
+   "fair_price": 0.607,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "SERIEA_2027_GLDN.DMALEN",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 6.5\u00a2 now, 6.5\u00a2 last cycle."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x6dfd459d0306dac2c0fd5166cdfde2cc913ae6ac59c04d461eaea167bada8d46",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "aa944c7e2edfde91ee4ffa4001c9feabc80990c3ecd12070c70b53798f03dcb4",
+    "settlement_values_stated": true,
+    "source_name": "official statistics from Serie A"
+   },
+   "score": 30.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.6\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($213 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (a consensus of credible reporting) and state their settlement values.",
+    "Pascal's mid is within 1.6\u00a2 of the Polymarket mirror (0.011)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 1.6000000000000003,
+   "fair_price": 0.011,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "IPOS_BEFORE_2027.CANVA",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($213 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0xfbf56eba19e9b5b07f46c08af3ac75e72556e4ce47e24267eba9ad114d966e48",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "52a0c701678abc605c009f76e1f17870b81993cbeac13e3a7c6fcc2db2eecc93",
+    "settlement_values_stated": true,
+    "source_name": "a consensus of credible reporting"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 14.7\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($329 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 1.4\u00a2 of the Polymarket mirror (0.625)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 1.4499999999999957,
+   "fair_price": 0.625,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($329 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "64ca4cb87f30032971fb1ebba10f39aa090f1b7f8501d5724d3a831d5eb65e88",
+    "settlement_values_stated": true,
+    "source_name": "NPM data published at https://fe"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 8.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($210 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 1.2\u00a2 of the Polymarket mirror (0.613)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 1.2499999999999956,
+   "fair_price": 0.613,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($210 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x95feddfb444684affe3347fbe3c5af37092a6315ba2b389dc187ad5661527d0a",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "7e6fc9283c41e74e5dcfc042fb96ef838771ce89f8bf85f683466798d447e4ba",
+    "settlement_values_stated": true,
+    "source_name": "information from Predict"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 99.8% of the listed long side ($2,301 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from eligible AI labs or their official representatives) and state their settlement values.",
+    "Pascal's mid is within 1.1\u00a2 of the Polymarket mirror (0.568)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 1.100000000000001,
+   "fair_price": 0.5675,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "AI_MILLENNIUM_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 99.8% of the listed long side ($2,301 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0xc2ea0e9bbe2da497f533cb1fecf389410c2095b1153b602fb81a7662f6ba7830",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "10ff84570eb20b098c6333c342325f35c7f1b2b87b9915d7cb3fc775d7ae3749",
+    "settlement_values_stated": true,
+    "source_name": "official information from eligible AI labs or their official representatives"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($84 listed)."
+   ],
+   "bull_evidence": [
+    "Pascal's mid is within 1.1\u00a2 of the Polymarket mirror (0.450)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 1.100000000000001,
+   "fair_price": 0.45,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNRESOLVABLE",
+   "market_id": "RUS_EU_STRIKE_BY.27DEC31",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "rules_screen": {
+    "ambiguous": true,
+    "condition_id": "0xef36219a5c150ad7b0bf37607bf3833e16e88efa42f2c3da63742cbf1a65eaf4",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": false,
+    "notes": [
+     "no identifiable resolution source in the rules",
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "baa0fe55849152bd13d50b560500eb93f85cddc7e5ca0e4fa7bd9fb5def6021a",
+    "settlement_values_stated": true,
+    "source_name": null
+   },
+   "score": 30.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 12.3\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($193 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values.",
+    "Pascal's mid is within 1.1\u00a2 of the Polymarket mirror (0.240)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 1.050000000000001,
+   "fair_price": 0.24,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PAPERTRADE_FDV_1D_ABOVE.200M",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($193 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x82aeb3c53ce0cbe9f0067a1d0d2dee26d32cb508d73d590318080fc152c48cc1",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "a57bdef3513a56c5f2feaae4f4d65e5539ab9a01b3a8eaafdd6cb6e09e14bc1b",
+    "settlement_values_stated": true,
+    "source_name": "the most liquid price source available"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.6\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($136 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official announcements from Premier League) and state their settlement values.",
+    "Pascal's mid is within 1.0\u00a2 of the Polymarket mirror (0.400)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.9500000000000008,
+   "fair_price": 0.3995,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPL_2027_RELG.MCI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($136 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0x5142be04c728f39973e57d51c32260e86b3eb88d323d3369e551f41644c92288",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "a6b47724bfb7af7224a750f99188dbd66f4efeb26122bbdc083d10f18504b273",
+    "settlement_values_stated": true,
+    "source_name": "official announcements from Premier League"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 99.2% of the listed short side ($4,133 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (on-chain information and official information from Hyperliquid; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.9\u00a2 of the Polymarket mirror (0.029).",
+    "Tight book: 1.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.8500000000000001,
+   "fair_price": 0.0295,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "HYPERLIQUID_AIRDROP_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 99.2% of the listed short side ($4,133 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0xfa88bedd0403281fac1b3c8b310755040aabed8ba12ded1b2e3205a3d05a4a28",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "ee02207d2126fd1c6d28ad8dd2fc785501542ce26efea8219fc8d9204aff3074",
+    "settlement_values_stated": true,
+    "source_name": "on-chain information and official information from Hyperliquid; a consensus of credible reporting may also be used"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $2 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $2 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($157 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.6\u00a2 of the Polymarket mirror (0.065).",
+    "Tight book: 0.1\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "divergence_cents": 0.5500000000000005,
+   "fair_price": 0.065,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.DELCY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $2 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($157 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "rules_screen": {
+    "ambiguous": false,
+    "condition_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
+    "deviation_clause": true,
+    "fallback_stated": false,
+    "half_settlement_stated": false,
+    "named_source": true,
+    "notes": [
+     "no fallback stated if the source fails",
+     "the exchange reserves the right to resolve differently in exceptional circumstances"
+    ],
+    "rules_changed_since_birth": false,
+    "rules_sha256": "bc1ed7bd098a124d21a02ce983b1d5531843a6539a33d9755be28757e6b03e97",
+    "settlement_values_stated": true,
+    "source_name": "official information from the U"
+   },
+   "score": 45.0,
+   "snapshot_id": "20261203T155132Z"
+  }
+ ],
+ "prediction_total": 2088,
+ "snapshot_id": "20261203T155132Z"
+}

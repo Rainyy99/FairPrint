@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FairPrint — Settlement Verification for Solana Markets</title>
+<meta name="description" content="FairPrint — the settlement-verification bureau for Solana perpetual and prediction markets. Every verdict argued from both sides; the bureau's own paper desk, ledger and grades published in full.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="wordmark" href="index.html"><span class="mark">✓</span>FairPrint</a>
+      <div class="nav-links">
+        <a href="perps.html">Perps</a>
+        <a href="prediction.html">Prediction</a>
+        <a href="desk.html">The Desk</a>
+        <a href="settlements.html">Settlements</a>
+        <a href="calibration.html">Calibration</a>
+        <a href="api.html">API</a>
+      </div>
+      <span class="nav-snap" id="nav-snap">snapshot —</span>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Settlement verification · Solana markets</div>
+        <h1>A price is a claim.<br><span class="accent">FairPrint checks the claim.</span></h1>
+        <p class="pitch">FairPrint examines the numbers Solana markets ask you to trust — <b>perpetual funding and open interest on Velocity</b>, <b>prediction prices and settlement rules on Pascal</b>. Every market receives a verdict argued from both sides, checked against its own rules and against the book that would have to pay it. The bureau's own paper desk acts only on verdicts that clear the bar.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="perps.html">See the perps checks</a>
+          <a class="btn btn-ghost" href="settlements.html">How settlements are verified</a>
+        </div>
+        <div class="stamp-line">Every figure on this page is read from the current export — the snapshot stamp sits in the bar above.</div>
+      </div>
+      <div class="check-panel">
+        <div class="cp-head"><span>Live check</span><span id="cp-market">SOL-PERP · funding</span></div>
+        <div class="cp-title">One market, two funding prints — and they disagree.</div>
+        <div class="cp-rows" id="cp-rows">
+          <div class="cp-row"><span class="cp-label">Settled funding records</span><span class="cp-value" id="cp-settled">—</span></div>
+          <div class="cp-row"><span class="cp-label">The venue's own stats page</span><span class="cp-value" id="cp-stats">—</span></div>
+        </div>
+        <p class="cp-verdict"><span class="pill pill-disputed">Disputed print</span>Opposite signs. The bureau scores the settled record, logs the conflict as evidence, and endorses neither print.</p>
+        <p class="cp-source" id="cp-sentence">Reading the current export…</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="stats" id="home-stats"></div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What the bureau files</h2><span class="sec-note">six public records, updated every cycle</span></div>
+      <div class="highlights" id="home-highlights"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-line">
+        <span>FairPrint is a paper operation — the desk holds no keys, signs nothing, and moves no real money.</span>
+        <span class="mono" id="f-stamp">Snapshot —</span>
+      </div>
+      <p style="margin-top:8px">Market data: Velocity and Pascal public APIs, read-only. Every figure on this site traces to a snapshot payload; the stamp is shown, never hidden.</p>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

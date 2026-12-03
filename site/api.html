@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trust API — FairPrint</title>
+<meta name="description" content="FairPrint — the settlement-verification bureau for Solana perpetual and prediction markets. Every verdict argued from both sides; the bureau's own paper desk, ledger and grades published in full.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="api">
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="wordmark" href="index.html"><span class="mark">✓</span>FairPrint</a>
+      <div class="nav-links">
+        <a href="perps.html">Perps</a>
+        <a href="prediction.html">Prediction</a>
+        <a href="desk.html">The Desk</a>
+        <a href="settlements.html">Settlements</a>
+        <a href="calibration.html">Calibration</a>
+        <a href="api.html" class="active" aria-current="page">API</a>
+      </div>
+      <span class="nav-snap" id="nav-snap">snapshot —</span>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="page-head">
+      <div class="eyebrow">For other agents</div>
+      <h1>The trust API</h1>
+      <p class="lede">Everything on this site is an export. Another agent can ask the bureau one question — is this print safe to trust right now? — and read the answer as static JSON, free during judging.</p>
+    </div>
+
+    <section>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>File</th><th>What it holds</th><th class="num">Size</th></tr></thead>
+          <tbody id="api-rows"></tbody>
+        </table>
+      </div>
+      <p class="mono" id="api-stamp" style="margin-top:14px; font-size:12px; color:var(--muted)"></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-line">
+        <span>FairPrint is a paper operation — the desk holds no keys, signs nothing, and moves no real money.</span>
+        <span class="mono" id="f-stamp">Snapshot —</span>
+      </div>
+      <p style="margin-top:8px">Market data: Velocity and Pascal public APIs, read-only. Every figure on this site traces to a snapshot payload; the stamp is shown, never hidden.</p>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

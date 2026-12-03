@@ -14,6 +14,7 @@ gate, re-derived for FairPrint's fields):
 """
 
 import json
+import re
 import unittest
 from collections import Counter
 from pathlib import Path
@@ -155,6 +156,213 @@ class TestRealDataMatrix(unittest.TestCase):
             self.assertTrue(hist.is_file(), path.name)
             payload = load(hist)
             self.assertTrue(payload["verdicts"], path.name)
+
+
+SITE = ROOT / "site"
+DOCS = ROOT / "docs"
+PROD_PAGES = ["index.html", "perps.html", "prediction.html", "desk.html",
+              "settlements.html", "calibration.html", "api.html"]
+SECTION_LINKS = ["perps.html", "prediction.html", "desk.html",
+                 "settlements.html", "calibration.html", "api.html"]
+
+
+@unittest.skipIf(not (API / "index.json").is_file(), "no export yet")
+class TestProductionSite(unittest.TestCase):
+    """The multi-page production site, guarded the way it is built:
+    every page renders from the exports through the same field
+    accesses site/assets/app.js performs; the home page carries no
+    TailScope device (wording, layout furniture, or section order);
+    docs/ is a byte-identical publish copy of the pages + assets."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.index = load(API / "index.json")
+        cls.wire = load(API / "wire.json")
+        cls.agent = load(API / "agent.json")
+        cls.calibration = load(API / "calibration.json")
+        cls.autopsy = load(API / "autopsy.json")
+        cls.unscored = load(API / "unscored.json")
+        cls.pages = {}
+        for name in PROD_PAGES:
+            path = SITE / name
+            if path.is_file():
+                cls.pages[name] = path.read_text(encoding="utf-8")
+        cls.app_js = (SITE / "assets" / "app.js").read_text(encoding="utf-8")
+
+    # ---- structure -----------------------------------------------------
+
+    def test_all_pages_exist_with_nav(self):
+        for name in PROD_PAGES:
+            self.assertIn(name, self.pages, f"{name} missing")
+            html = self.pages[name]
+            self.assertIn('class="nav"', html, name)
+            self.assertIn('href="index.html"', html, name)  # wordmark
+            for link in SECTION_LINKS:
+                self.assertIn(f'href="{link}"', html, f"{name} -> {link}")
+            self.assertIn('href="assets/style.css"', html, name)
+            self.assertIn('src="assets/app.js"', html, name)
+
+    def test_exactly_one_active_nav_state_per_section_page(self):
+        for name in PROD_PAGES:
+            currents = self.pages[name].count('aria-current="page"')
+            if name == "index.html":
+                self.assertEqual(currents, 0, name)
+            else:
+                self.assertEqual(currents, 1, name)
+                self.assertIn(f'href="{name}" class="active" '
+                              f'aria-current="page"', self.pages[name], name)
+
+    def test_no_tailscope_dna_on_production_pages(self):
+        # The owner's absolute constraint: the home page (and, by
+        # construction, every production page + the shared assets)
+        # shares nothing with TailScope — no tape/ticker band, no
+        # nameplate/dateline, no drop cap, no "Explore verdicts"
+        # ticket, no edition index, no Standing Orders.
+        forbidden = ["ticker", "tape band", "dateline", "nameplate",
+                     "drop-cap", "drop cap", "Inside this edition",
+                     "Standing Orders", "Explore verdicts",
+                     "The Wire", "The Morgue", "edition"]
+        targets = dict(self.pages)
+        targets["assets/app.js"] = self.app_js
+        targets["assets/style.css"] = (SITE / "assets" / "style.css") \
+            .read_text(encoding="utf-8")
+        for name, text in targets.items():
+            for phrase in forbidden:
+                self.assertNotIn(phrase, text, f"{phrase!r} in {name}")
+
+    def test_no_placeholders_or_scaffold_left(self):
+        for name, html in self.pages.items():
+            for junk in ("TODO", "SCAFFOLD", "Lorem", "lorem"):
+                self.assertNotIn(junk, html, f"{junk} in {name}")
+        for junk in ("TODO", "SCAFFOLD"):
+            self.assertNotIn(junk, self.app_js)
+
+    def test_docs_is_byte_identical_publish_copy(self):
+        for name in PROD_PAGES + ["assets/style.css", "assets/app.js"]:
+            site_file = SITE / name
+            docs_file = DOCS / name
+            self.assertTrue(docs_file.is_file(), f"docs/{name} missing")
+            self.assertEqual(site_file.read_bytes(), docs_file.read_bytes(),
+                             f"docs/{name} differs from site/{name}")
+        for top in ("index.json", "wire.json", "agent.json",
+                    "autopsy.json", "calibration.json", "unscored.json"):
+            self.assertEqual((API / top).read_bytes(),
+                             (DOCS / "api" / top).read_bytes(), top)
+        for sub in ("verdicts", "history"):
+            self.assertEqual(len(list((API / sub).glob("*.json"))),
+                             len(list((DOCS / "api" / sub).glob("*.json"))),
+                             sub)
+
+    # ---- per-page render matrix (mirrors app.js accesses) --------------
+
+    def test_home_matrix(self):
+        perps = self.index["desks"]["perps"]
+        pred = self.index["desks"]["prediction"]
+        total = perps["markets"] + pred["scored"]
+        self.assertGreater(total, 2000)
+        self.assertEqual(total, len(list((API / "verdicts").glob("*.json"))))
+        desk = self.index["desk"]
+        # the desk figures the home stats render must agree with agent.json
+        self.assertAlmostEqual(desk["equity"], self.agent["equity"], places=6)
+        self.assertAlmostEqual(desk["cash"], self.agent["cash"], places=6)
+        self.assertNotEqual(desk["equity"], 0)  # not zero-collapsed
+        self.assertEqual(desk["open"], len(self.agent["open_positions"]))
+        self.assertEqual(self.index["calibration"]["prediction_n"],
+                         self.calibration["prediction"]["n"])
+        # the disputed funding print the hero panel extracts
+        found = None
+        for v in self.wire["perps"]:
+            for line in v["bear_evidence"]:
+                m = re.search(r"settled records say (-?[\d.]+)/h while "
+                              r"/stats/markets prints ([+-]?[\d.]+)", line)
+                if m:
+                    found = (v["market_id"], float(m.group(1)),
+                             float(m.group(2)))
+        self.assertIsNotNone(found, "hero panel would have no disputed print")
+        _, settled, stats = found
+        self.assertLess(settled * stats, 0, "the two prints must disagree in sign")
+
+    def test_perps_matrix(self):
+        self.assertTrue(self.index["desks"]["perps"]["venue_disclosure"])
+        rendered = 0
+        for v in self.wire["perps"]:
+            text = (f"{v['market_id']} — {v['label']} · {v['score']} · "
+                    f"{v['data_timestamp']} · for {len(v['bull_evidence'])} "
+                    f"· against {len(v['bear_evidence'])} "
+                    f"· flags {len(v['red_flags'])}")
+            self.assertTrue(text)
+            rendered += 1
+        self.assertEqual(rendered, self.index["desks"]["perps"]["markets"])
+
+    def test_prediction_matrix(self):
+        pred = self.index["desks"]["prediction"]
+        self.assertEqual(sum(pred["labels"].values()), pred["scored"])
+        rendered = 0
+        for v in self.wire["prediction_highlights"]:
+            _ = (v["market_id"], v["label"], v["score"],
+                 v["bull_evidence"], v["bear_evidence"], v["red_flags"],
+                 v["fair_price"], v["fair_price_basis"],
+                 v["divergence_cents"])
+            rs = v["rules_screen"]
+            if rs is not None:
+                for key in ("named_source", "settlement_values_stated",
+                            "deviation_clause", "fallback_stated",
+                            "half_settlement_stated", "ambiguous",
+                            "rules_changed_since_birth", "notes"):
+                    self.assertIn(key, rs, v["market_id"])
+            rendered += 1
+        self.assertEqual(rendered, len(self.wire["prediction_highlights"]))
+        self.assertGreater(rendered, 0)
+        # the unscored block the page renders: every market has a reason
+        self.assertEqual(self.unscored["count"],
+                         len(self.unscored["markets"]))
+        for m in self.unscored["markets"]:
+            self.assertTrue(m["reasons"], m["symbol"])
+            self.assertTrue(m["symbol"])
+
+    def test_desk_matrix(self):
+        a = self.agent
+        self.assertEqual(a["starting_balance"], 10000.0)
+        for p in a["open_positions"]:
+            _ = (p["market_id"], p["desk"], p["side"], p["entry_price"],
+                 p["mark"], p["stake"], p["unrealised_pnl"])
+        for p in a["closed_positions"]:
+            _ = (p["market_id"], p["desk"], p["close_reason"],
+                 p["print_price"], p["exit_price"], p["stake"], p["pnl"])
+        self.assertTrue(a["notes"], "the audit note must be on the desk page")
+        self.assertTrue(any("AUDIT NOTE" in n["note"] for n in a["notes"]))
+        self.assertGreater(len(a["anomalies"]), 0)
+        self.assertTrue(a["marks_freshness"]["note"])
+
+    def test_settlements_matrix(self):
+        entries = self.index["settlements_this_cycle"]
+        self.assertGreater(len(entries), 0)
+        for market, status in entries.items():
+            self.assertTrue(market)
+            self.assertEqual(status, "clean", market)
+        self.assertEqual(self.autopsy["count"],
+                         len(self.autopsy["records"]))
+        self.assertEqual(self.index["autopsies"], self.autopsy["count"])
+
+    def test_calibration_matrix(self):
+        c = self.calibration
+        self.assertAlmostEqual(c["desk_realised_pnl"],
+                               self.agent["realised_pnl"], places=6)
+        self.assertTrue(c["note"])
+        counts = c["perps_crowding"]["counts"]
+        self.assertEqual(counts["hit"] + counts["miss"] + counts["pending"],
+                         len(c["perps_crowding"]["graded"]))
+        for g in c["perps_crowding"]["graded"]:
+            _ = (g["market_id"], g["label"], g["snapshot_id"], g["outcome"])
+
+    def test_api_page_matrix(self):
+        for top in ("index.json", "wire.json", "agent.json",
+                    "autopsy.json", "calibration.json", "unscored.json"):
+            self.assertTrue((API / top).is_file(), top)
+        total = (self.index["desks"]["perps"]["markets"]
+                 + self.index["desks"]["prediction"]["scored"])
+        self.assertEqual(len(list((API / "verdicts").glob("*.json"))), total)
+        self.assertEqual(len(list((API / "history").glob("*.json"))), total)
 
 
 if __name__ == "__main__":
