@@ -1,0 +1,6 @@
+/* FairPrint site styles — SCAFFOLD PLACEHOLDER.
+   The design track starts 4 Dec (see DESIGN-BRIEF.md): the identity
+   decision (adapt TailScope's ticker-bureau system vs a FairPrint-native
+   print-shop/proof-desk direction) is the owner's pick, then this file
+   is replaced by the chosen system. Phone-first either way. */
+body { font-family: ui-monospace, monospace; margin: 1rem; line-height: 1.45; }

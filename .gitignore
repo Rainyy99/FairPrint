@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/raw/*
+data/verdicts/*
+data/agent/*
+!data/raw/.gitkeep
+!data/verdicts/.gitkeep
+!data/agent/.gitkeep

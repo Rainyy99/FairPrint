@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FairPrint — The Settlement Bureau</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <!-- SCAFFOLD SHELL. Structure mirrors the TailScope site (front wire,
+       per-market pages, desk ledger, morgue) plus FairPrint's calibration
+       board. The design track starts 4 Dec (DESIGN-BRIEF.md): direction
+       decision first, then this shell is re-skinned and app.js renders
+       every section from site/api/ exports — real data only. -->
+  <header id="masthead">
+    <h1>FairPrint</h1>
+    <p class="bureau">The Settlement Bureau</p>
+    <p class="standing-line">Every print, checked. Data age: <span id="data-age">—</span></p>
+  </header>
+
+  <main>
+    <section id="wire">
+      <h2>The Wire — verdicts, both desks</h2>
+      <!-- TODO(design 4-5 Dec): perps crowding verdicts + prediction
+           trust verdicts, rendered from api/index.json + api/verdicts/ -->
+    </section>
+
+    <section id="desk">
+      <h2>The Desk — paper track record</h2>
+      <!-- TODO: open/closed positions, equity, ledger (api/agent.json) -->
+    </section>
+
+    <section id="morgue">
+      <h2>The Morgue — autopsies &amp; settlement disputes</h2>
+      <!-- TODO: autopsy feed (api/autopsy.json) -->
+    </section>
+
+    <section id="calibration">
+      <h2>Calibration — the bureau, graded</h2>
+      <!-- TODO: Brier table + crowding hit/miss, n stated
+           (api/calibration.json) -->
+    </section>
+  </main>
+
+  <footer>
+    <p>Paper only. The desk holds no keys and signs nothing.
+       Data: Velocity + Pascal public APIs, read-only.</p>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
