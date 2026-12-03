@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FairPrint — Palette Shortlist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:'Inter',system-ui,sans-serif;
+    background:#101013; color:#F2F2F4;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page { max-width:430px; margin:0 auto; padding:28px 16px 56px; }
+  .page-head { padding:6px 2px 26px; }
+  .page-head h1 { font-family:'Space Grotesk',sans-serif; font-size:24px; font-weight:700; line-height:1.2; letter-spacing:-0.01em; }
+  .page-head p { margin-top:8px; font-size:13.5px; line-height:1.55; color:#A7A7B0; }
+
+  .option { margin-bottom:38px; }
+  .opt-label { display:flex; align-items:baseline; gap:10px; padding:0 2px 10px; }
+  .opt-num { font-family:'Space Grotesk',sans-serif; font-size:34px; font-weight:700; line-height:1; color:#fff; }
+  .opt-name { font-family:'Space Grotesk',sans-serif; font-size:16.5px; font-weight:600; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; padding:0 2px 12px; }
+  .chip { display:inline-flex; align-items:center; gap:6px; font-size:10.5px; font-weight:600;
+          letter-spacing:.04em; color:#C9C9D1; background:#1C1C20; border:1px solid #2C2C32;
+          border-radius:999px; padding:4px 9px 4px 5px; }
+  .chip i { width:14px; height:14px; border-radius:50%; display:inline-block; border:1px solid rgba(255,255,255,.25); }
+
+  /* ---- shared hero layout (identical for all six) ---- */
+  .hero { border-radius:18px; padding:20px 20px 0; overflow:hidden; background:var(--bg); color:var(--ink);
+          border:1px solid var(--line); }
+  .wm { display:flex; align-items:center; gap:8px; font-family:'Space Grotesk',sans-serif;
+        font-size:16px; font-weight:700; letter-spacing:-0.01em; }
+  .wm .tick { width:20px; height:20px; border-radius:6px; background:var(--accent); color:var(--on-accent);
+              display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; }
+  .wm em { font-style:normal; color:var(--accent); }
+  .hero h2 { font-family:'Space Grotesk',sans-serif; font-size:27px; font-weight:700; line-height:1.13;
+             letter-spacing:-0.015em; margin-top:16px; }
+  .hero h2 .hl { color:var(--accent); }
+  .pitch { margin-top:10px; font-size:13px; line-height:1.55; color:var(--muted); max-width:34ch; }
+  .cta { display:inline-block; margin-top:16px; background:var(--accent); color:var(--on-accent);
+         font-size:13.5px; font-weight:600; padding:10px 18px; border-radius:10px; text-decoration:none; }
+  .stats { display:flex; margin-top:20px; background:var(--surface); border-top:1px solid var(--line);
+           margin-left:-20px; margin-right:-20px; padding:13px 20px 15px; }
+  .stat { flex:1; }
+  .stat + .stat { border-left:1px solid var(--line); padding-left:14px; }
+  .stat .v { font-family:'Space Grotesk',sans-serif; font-size:19px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .stat .v.bad { color:var(--status); }
+  .stat .k { font-size:10px; font-weight:500; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); margin-top:3px; }
+
+  /* ---- the six palettes ---- */
+  .p1 { --bg:#11151C; --surface:#1A2029; --line:#2A323E; --ink:#EDF1F5; --muted:#9AA7B4;
+        --accent:#F5A524; --on-accent:#1A1206; --status:#FF7A7A; }
+  .p2 { --bg:#052730; --surface:#0B3642; --line:#16424F; --ink:#EAF7FA; --muted:#93B8C2;
+        --accent:#22D3EE; --on-accent:#04202B; --status:#FB8FA5; }
+  .p3 { --bg:#171512; --surface:#221F1B; --line:#38332C; --ink:#F4F1EA; --muted:#A8A29A;
+        --accent:#A3E635; --on-accent:#1A2405; --status:#FCA5A5; }
+  .p4 { --bg:#20090C; --surface:#2C1216; --line:#472227; --ink:#F7EDE8; --muted:#C4A79E;
+        --accent:#C9A24B; --on-accent:#241A04; --status:#FF9E85; }
+  .p5 { --bg:#120A24; --surface:#1E1238; --line:#37255F; --ink:#F1ECFC; --muted:#B3A6D9;
+        --accent:#A78BFA; --on-accent:#170A30; --status:#FB8FA5; }
+  .p6 { --bg:#FAF6EE; --surface:#FFFFFF; --line:#E0D7C2; --ink:#14231B; --muted:#55614F;
+        --accent:#0B5D3B; --on-accent:#FFFFFF; --status:#B3261E; }
+  .p5 .wm .dot { color:#E879C6; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="page-head">
+    <h1>FairPrint — palette shortlist. Pick a number.</h1>
+    <p>Six palettes, one identical layout. Judge the colour only — background, ink, accent, and the red the desk&rsquo;s loss is printed in.</p>
+  </div>
+
+  <!-- 1 -->
+  <section class="option">
+    <div class="opt-label"><span class="opt-num">1</span><span class="opt-name">Slate &amp; Signal Amber</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#11151C"></i>BG #11151C</span>
+      <span class="chip"><i style="background:#1A2029"></i>SURFACE #1A2029</span>
+      <span class="chip"><i style="background:#EDF1F5"></i>INK #EDF1F5</span>
+      <span class="chip"><i style="background:#F5A524"></i>ACCENT #F5A524</span>
+      <span class="chip"><i style="background:#FF7A7A"></i>STATUS #FF7A7A</span>
+    </div>
+    <div class="hero p1">
+      <div class="wm"><span class="tick">✓</span>Fair<em>Print</em></div>
+      <h2>Every price is a print. <span class="hl">We check every one.</span></h2>
+      <p class="pitch">The settlement bureau for Solana&rsquo;s perp and prediction markets — every market gets a verdict argued from both sides.</p>
+      <a class="cta" href="#">Explore verdicts</a>
+      <div class="stats">
+        <div class="stat"><div class="v">2,093</div><div class="k">Verdicts filed</div></div>
+        <div class="stat"><div class="v">50/50</div><div class="k">Settlements clean</div></div>
+        <div class="stat"><div class="v bad">−$803.98</div><div class="k">Desk equity</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="option">
+    <div class="opt-label"><span class="opt-num">2</span><span class="opt-name">Deep Sea &amp; Cyan</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#052730"></i>BG #052730</span>
+      <span class="chip"><i style="background:#0B3642"></i>SURFACE #0B3642</span>
+      <span class="chip"><i style="background:#EAF7FA"></i>INK #EAF7FA</span>
+      <span class="chip"><i style="background:#22D3EE"></i>ACCENT #22D3EE</span>
+      <span class="chip"><i style="background:#FB8FA5"></i>STATUS #FB8FA5</span>
+    </div>
+    <div class="hero p2">
+      <div class="wm"><span class="tick">✓</span>Fair<em>Print</em></div>
+      <h2>Every price is a print. <span class="hl">We check every one.</span></h2>
+      <p class="pitch">The settlement bureau for Solana&rsquo;s perp and prediction markets — every market gets a verdict argued from both sides.</p>
+      <a class="cta" href="#">Explore verdicts</a>
+      <div class="stats">
+        <div class="stat"><div class="v">2,093</div><div class="k">Verdicts filed</div></div>
+        <div class="stat"><div class="v">50/50</div><div class="k">Settlements clean</div></div>
+        <div class="stat"><div class="v bad">−$803.98</div><div class="k">Desk equity</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="option">
+    <div class="opt-label"><span class="opt-num">3</span><span class="opt-name">Charcoal &amp; Lime</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#171512"></i>BG #171512</span>
+      <span class="chip"><i style="background:#221F1B"></i>SURFACE #221F1B</span>
+      <span class="chip"><i style="background:#F4F1EA"></i>INK #F4F1EA</span>
+      <span class="chip"><i style="background:#A3E635"></i>ACCENT #A3E635</span>
+      <span class="chip"><i style="background:#FCA5A5"></i>STATUS #FCA5A5</span>
+    </div>
+    <div class="hero p3">
+      <div class="wm"><span class="tick">✓</span>Fair<em>Print</em></div>
+      <h2>Every price is a print. <span class="hl">We check every one.</span></h2>
+      <p class="pitch">The settlement bureau for Solana&rsquo;s perp and prediction markets — every market gets a verdict argued from both sides.</p>
+      <a class="cta" href="#">Explore verdicts</a>
+      <div class="stats">
+        <div class="stat"><div class="v">2,093</div><div class="k">Verdicts filed</div></div>
+        <div class="stat"><div class="v">50/50</div><div class="k">Settlements clean</div></div>
+        <div class="stat"><div class="v bad">−$803.98</div><div class="k">Desk equity</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="option">
+    <div class="opt-label"><span class="opt-num">4</span><span class="opt-name">Oxblood &amp; Brass</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#20090C"></i>BG #20090C</span>
+      <span class="chip"><i style="background:#2C1216"></i>SURFACE #2C1216</span>
+      <span class="chip"><i style="background:#F7EDE8"></i>INK #F7EDE8</span>
+      <span class="chip"><i style="background:#C9A24B"></i>ACCENT #C9A24B</span>
+      <span class="chip"><i style="background:#FF9E85"></i>STATUS #FF9E85</span>
+    </div>
+    <div class="hero p4">
+      <div class="wm"><span class="tick">✓</span>Fair<em>Print</em></div>
+      <h2>Every price is a print. <span class="hl">We check every one.</span></h2>
+      <p class="pitch">The settlement bureau for Solana&rsquo;s perp and prediction markets — every market gets a verdict argued from both sides.</p>
+      <a class="cta" href="#">Explore verdicts</a>
+      <div class="stats">
+        <div class="stat"><div class="v">2,093</div><div class="k">Verdicts filed</div></div>
+        <div class="stat"><div class="v">50/50</div><div class="k">Settlements clean</div></div>
+        <div class="stat"><div class="v bad">−$803.98</div><div class="k">Desk equity</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="option">
+    <div class="opt-label"><span class="opt-num">5</span><span class="opt-name">Violet Night</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#120A24"></i>BG #120A24</span>
+      <span class="chip"><i style="background:#1E1238"></i>SURFACE #1E1238</span>
+      <span class="chip"><i style="background:#F1ECFC"></i>INK #F1ECFC</span>
+      <span class="chip"><i style="background:#A78BFA"></i>ACCENT #A78BFA</span>
+      <span class="chip"><i style="background:#E879C6"></i>MAGENTA #E879C6</span>
+      <span class="chip"><i style="background:#FB8FA5"></i>STATUS #FB8FA5</span>
+    </div>
+    <div class="hero p5">
+      <div class="wm"><span class="tick">✓</span>Fair<em>Print</em><span class="dot">.</span></div>
+      <h2>Every price is a print. <span class="hl">We check every one.</span></h2>
+      <p class="pitch">The settlement bureau for Solana&rsquo;s perp and prediction markets — every market gets a verdict argued from both sides.</p>
+      <a class="cta" href="#">Explore verdicts</a>
+      <div class="stats">
+        <div class="stat"><div class="v">2,093</div><div class="k">Verdicts filed</div></div>
+        <div class="stat"><div class="v">50/50</div><div class="k">Settlements clean</div></div>
+        <div class="stat"><div class="v bad">−$803.98</div><div class="k">Desk equity</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="option">
+    <div class="opt-label"><span class="opt-num">6</span><span class="opt-name">Paper &amp; Racing Green</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#FAF6EE"></i>BG #FAF6EE</span>
+      <span class="chip"><i style="background:#FFFFFF"></i>SURFACE #FFFFFF</span>
+      <span class="chip"><i style="background:#14231B"></i>INK #14231B</span>
+      <span class="chip"><i style="background:#0B5D3B"></i>ACCENT #0B5D3B</span>
+      <span class="chip"><i style="background:#B3261E"></i>STATUS #B3261E</span>
+    </div>
+    <div class="hero p6">
+      <div class="wm"><span class="tick">✓</span>Fair<em>Print</em></div>
+      <h2>Every price is a print. <span class="hl">We check every one.</span></h2>
+      <p class="pitch">The settlement bureau for Solana&rsquo;s perp and prediction markets — every market gets a verdict argued from both sides.</p>
+      <a class="cta" href="#">Explore verdicts</a>
+      <div class="stats">
+        <div class="stat"><div class="v">2,093</div><div class="k">Verdicts filed</div></div>
+        <div class="stat"><div class="v">50/50</div><div class="k">Settlements clean</div></div>
+        <div class="stat"><div class="v bad">−$803.98</div><div class="k">Desk equity</div></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
