@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOCKUP A — FairPrint, Ticker Bureau</title>
+<style>
+  /* OPTION A — the 1920s ticker bureau, adapted from TailScope's
+     design system: paper stock, mono type, rubber stamps, the wire. */
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e8dfc8; color: #1c1a14;
+         font-family: "Courier New", ui-monospace, monospace; }
+  .sheet { max-width: 430px; margin: 0 auto; background: #f6efdb;
+           padding: 18px 16px 28px; min-height: 100vh;
+           border-left: 1px solid #c9bc96; border-right: 1px solid #c9bc96; }
+  .mockflag { background: #1c1a14; color: #f6efdb; font-size: 11px;
+              letter-spacing: .12em; padding: 6px 8px; text-align: center; }
+  header { text-align: center; border-bottom: 3px double #1c1a14;
+           padding: 14px 0 10px; }
+  header h1 { margin: 0; font-family: Georgia, "Times New Roman", serif;
+              font-size: 40px; letter-spacing: .02em; }
+  header .bureau { margin: 2px 0 0; font-size: 13px; letter-spacing: .34em;
+                   text-transform: uppercase; }
+  header .line { margin: 8px 0 0; font-size: 11px; }
+  .tape { border-top: 1px solid #1c1a14; border-bottom: 1px solid #1c1a14;
+          margin: 12px -16px 0; padding: 5px 0; overflow: hidden;
+          white-space: nowrap; font-size: 12px; background: #efe6cc; }
+  h2 { font-size: 13px; letter-spacing: .22em; text-transform: uppercase;
+       border-bottom: 1px solid #1c1a14; padding-bottom: 4px; margin: 22px 0 10px; }
+  .verdict { border: 1px solid #1c1a14; padding: 10px 12px; margin: 10px 0;
+             position: relative; background: #fbf6e7; }
+  .verdict h3 { margin: 0 0 4px; font-size: 16px; }
+  .verdict .figs { font-size: 12.5px; line-height: 1.55; }
+  .stamp { position: absolute; top: 8px; right: 8px; transform: rotate(6deg);
+           border: 2.5px solid #8c2f1b; color: #8c2f1b; border-radius: 3px;
+           padding: 2px 7px; font-weight: bold; font-size: 13px;
+           letter-spacing: .14em; opacity: .88; }
+  .stamp.fair { border-color: #27541f; color: #27541f; transform: rotate(-5deg); }
+  .ev { font-size: 12px; margin-top: 6px; line-height: 1.5; }
+  .ev b { letter-spacing: .08em; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  td, th { border-bottom: 1px dotted #7a6f4f; padding: 4px 2px; text-align: left; }
+  td.n, th.n { text-align: right; }
+  .note { font-size: 11.5px; line-height: 1.55; }
+  .empty { border: 1px dashed #7a6f4f; padding: 10px 12px; font-size: 12.5px; }
+  footer { margin-top: 24px; border-top: 3px double #1c1a14; padding-top: 8px;
+           font-size: 10.5px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="mockflag">MOCKUP — OPTION A · TICKER BUREAU · FOR THE OWNER'S PICK — NOT THE PRODUCTION SITE</div>
+
+  <header>
+    <h1>FairPrint</h1>
+    <p class="bureau">The Settlement Bureau</p>
+    <p class="line">Every print, checked. · Wire of 3 Dec 2026, 14:27 UTC · Data age shown, never hidden</p>
+  </header>
+
+  <div class="tape">SOL-PERP 65.87 ···· ETH-PERP 1,559.9 ···· BTC-PERP 52,639.6 ···· HYPE-PERP 61.74 ···· ZEC-PERP 803.8 ···· 4,365 PREDICTION MARKETS UNDER WATCH ····</div>
+
+  <h2>The Wire — Perps Desk</h2>
+
+  <div class="verdict">
+    <div class="stamp">LEANING</div>
+    <h3>SOL-PERP — Velocity</h3>
+    <div class="figs">Mark 65.87 · Oracle 66.10 · OI long 842 / short 1,261 SOL<br>
+    Funding (longs pay) +0.630% · 24h volume $100,770</div>
+    <div class="ev"><b>FOR THE PRINT:</b> funding positive but moderate; book two-sided.<br>
+    <b>AGAINST:</b> shorts outweigh longs 60/40 — a crowd is forming on one side of the door.</div>
+  </div>
+
+  <div class="verdict">
+    <div class="stamp">CROWDED</div>
+    <h3>ETH-PERP — Velocity</h3>
+    <div class="figs">Mark 1,559.9 · Oracle 1,562.2 · OI long 3.69 / short 13.93 ETH<br>
+    OI asymmetry 0.58 — past the bureau's 0.50 flag line</div>
+    <div class="ev"><b>FOR THE PRINT:</b> oracle and mark agree within 15 bps.<br>
+    <b>AGAINST:</b> nearly four shorts for every long; if this crowd runs, it runs through a thin book.</div>
+  </div>
+
+  <p class="note">Venue risk, standing: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25–26 Nov 2026 and deposits remain suspended. Every figure is the venue's own print, checked — not endorsed.</p>
+
+  <h2>The Wire — Prediction Desk</h2>
+
+  <div class="verdict">
+    <div class="stamp">HELD</div>
+    <h3>Fed Decision — Hike 25bps (26 Dec)</h3>
+    <div class="figs">Pascal print 94.95¢ · Book 94.7 / 95.3 · OI 115,668 contracts<br>
+    One holder = 96.5% of the listed long side; one holder = 92.6% of the listed short side</div>
+    <div class="ev"><b>FOR THE PRINT:</b> tightest spread on the board; rules name their source; settlement terms in full.<br>
+    <b>AGAINST:</b> the "market" is substantially one pair of hands. The price is a print — whose, matters.</div>
+  </div>
+
+  <div class="verdict">
+    <div class="stamp fair">FAIR PRINT</div>
+    <h3>Netanyahu Out by 31 Dec 2026</h3>
+    <div class="figs">Pascal print 80.5¢ · Book 79.9 / 81.1 · 64 trades in 24h, $872 notional</div>
+    <div class="ev"><b>FOR THE PRINT:</b> the most-tested price on Pascal today — real flow, both sides.<br>
+    <b>AGAINST:</b> $872 a day is still a whisper, not a crowd.</div>
+  </div>
+
+  <h2>The Desk — Paper Record</h2>
+  <table>
+    <tr><th>Book</th><th class="n">Cash</th><th class="n">Open</th><th class="n">Closed</th></tr>
+    <tr><td>Paper desk (both venues)</td><td class="n">$10,000.00</td><td class="n">0</td><td class="n">0</td></tr>
+  </table>
+  <p class="note">The desk opens only on verdicts that clear the bar, and settles only at prices the book could actually pay. Its ledger is append-only and public.</p>
+
+  <h2>The Morgue</h2>
+  <p class="note">50 Pascal markets resolved in the last 24 hours — 31 settled No, 19 settled Yes. The bureau files an autopsy, with its settlement check, for every death it witnessed. Disputed settlements are front-page exhibits, never corrections in the small print.</p>
+
+  <h2>Calibration — The Bureau, Graded</h2>
+  <div class="empty">No verdict of ours has settled yet. n = 0.<br>
+  This board publishes only settled facts — when the first verdict settles, its grade appears here, next to the desk's paper result, never instead of it.</div>
+
+  <footer>
+    Figures: Velocity snapshot 20261203T142301Z · Pascal snapshot 20261203T142715Z — real payloads, stored raw.<br>
+    Paper only. The desk holds no keys and signs nothing.
+  </footer>
+</div>
+</body>
+</html>
