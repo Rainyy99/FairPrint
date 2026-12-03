@@ -1,0 +1,42 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from Recep Tayyip Erdo\u011fan and the government of T\u00fcrkiye) and state their settlement values.",
+  "Tight book: 0.9\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.014499999999999999,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "ERDOGAN_OUT_BY.26DEC31",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x14501df0ca5ec395792b0614b18133b72e702a9a2615dd0a4b3f0c6e097de081",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "bf640b41bc9aaabe0d86cac64907df5621a286ce7c96a5e0428c3750941b8724",
+  "settlement_values_stated": true,
+  "source_name": "official information from Recep Tayyip Erdo\u011fan and the government of T\u00fcrkiye"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

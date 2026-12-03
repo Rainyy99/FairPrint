@@ -1,0 +1,24 @@
+{
+ "bear_evidence": [
+  "One-sided crowd: OI asymmetry 0.58 (short side holds 13.67 of 17.36 total).",
+  "The venue's own funding prints disagree: settled records say -0.00001/h while /stats/markets prints +0.000789 with the opposite sign.",
+  "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+ ],
+ "bull_evidence": [
+  "Settled funding is unremarkable against its own history (-0.00001/h, 3h same-sign run, n=80).",
+  "Mark and oracle agree (-13 bps).",
+  "The visible book within \u00b12% covers 1677% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+ ],
+ "data_timestamp": "2026-12-03T15:00:11Z",
+ "desk": "perps",
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "CROWDED",
+ "market_id": "ETH-PERP",
+ "red_flags": [
+  "One-sided crowd: OI asymmetry 0.58 (short side holds 13.67 of 17.36 total)."
+ ],
+ "score": 76.25,
+ "snapshot_id": "20261203T155132Z",
+ "venue_disclosure": "Venue risk: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25-26 Nov 2026 and deposits/new accounts remain suspended. Every figure on this page is the venue's own print, checked \u2014 not endorsed."
+}

@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "Spread is 4.7\u00a2 \u2014 the print is a range, not a point.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.10650000000000001,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNRESOLVABLE",
+ "market_id": "AI_MILLENNIUM_BSD_BY.26DEC31",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": null,
+  "deviation_clause": false,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "d8b175fd1d48dbcd558d02d532e84ba9d84b4dfd69749e6c142a84c4d6dc1b6f",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

@@ -1,0 +1,43 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 99.7% of the listed short side ($1,165 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from the Government of Israel) and state their settlement values.",
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.085).",
+  "Tight book: 0.9\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.14999999999999875,
+ "fair_price": 0.085,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "ISRAEL_PM_2026.NETANYAHU",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Concentrated OI: one holder is 99.7% of the listed short side ($1,165 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "5efbeafd27f8eac2b1c2c692bacad111a3dac1bf83bcc683eb20110a8a9594fa",
+  "settlement_values_stated": true,
+  "source_name": "official information from the Government of Israel"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

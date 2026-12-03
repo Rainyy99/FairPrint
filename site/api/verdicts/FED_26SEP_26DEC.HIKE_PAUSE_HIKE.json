@@ -1,0 +1,39 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the FOMC\u2019s statement after its meetings:) and state their settlement values.",
+  "Tight book: 0.7\u00a2 spread.",
+  "The \u00b12% book holds $2,922 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "FED_26SEP_26DEC.HIKE_PAUSE_HIKE",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x19383006e0698d09c73ce34cd933f10a4ac4fb51555d23b220969d1590828365",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "b3d1b136ee36a606b565ac86c1262d1bbe45fb513b2c2aa1d30a57a56d4acf54",
+  "settlement_values_stated": true,
+  "source_name": "the FOMC\u2019s statement after its meetings:"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

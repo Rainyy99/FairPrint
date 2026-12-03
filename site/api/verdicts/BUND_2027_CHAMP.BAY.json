@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 76.5% of the listed short side ($398 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+  "Tight book: 1.0\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.0,
+ "fair_price": 0.705,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "BUND_2027_CHAMP.BAY",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xb31e96c9ddc423b8c07549a23d35f326796c7d1e9c1336e9686f61ff9c4124da",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "0dee7684e7b7fa9a02106aa99c7e7eec4b0854c8796819e2a13b8e2f98b032bb",
+  "settlement_values_stated": true,
+  "source_name": "official information published by Bundesliga; a consensus of credible reporting may also be used"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

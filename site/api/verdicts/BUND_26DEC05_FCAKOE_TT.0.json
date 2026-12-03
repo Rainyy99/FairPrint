@@ -1,0 +1,37 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Spread is 2.4\u00a2 \u2014 the print is a range, not a point.",
+  "One holder is 100.0% of the listed long side ($93 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.965)."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.24999999999999467,
+ "fair_price": 0.9645,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "BUND_26DEC05_FCAKOE_TT.0",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xcab8a781dcc83d688aa9403d5b30800e7d60427bfef2c5a9250c98f498957151",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "d737ea84c81f0d990236df955e434438e431985890323adb858976aaf0399ff3",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 85.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

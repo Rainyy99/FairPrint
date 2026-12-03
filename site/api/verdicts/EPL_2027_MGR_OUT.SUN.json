@@ -1,0 +1,34 @@
+{
+ "bear_evidence": [
+  "Spread is 13.1\u00a2 wide.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 100.0% of the listed long side ($85 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official announcements published by Sunderland on its official website or verified social media accounts, and official Premier League communications) and state their settlement values."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "EPL_2027_MGR_OUT.SUN",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": null,
+  "deviation_clause": false,
+  "fallback_stated": true,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "45838e069fbc4298bd58ef6870c1a59bbd0fcfb62238f6945223c0e604eb8087",
+  "settlement_values_stated": true,
+  "source_name": "official announcements published by Sunderland on its official website or verified social media accounts, and official Premier League communications"
+ },
+ "score": 68.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}

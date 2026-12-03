@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from eligible AI labs or their official representatives) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.934).",
+  "Tight book: 1.6\u00a2 spread.",
+  "The \u00b12% book holds $1,664 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 1.1102230246251565e-14,
+ "fair_price": 0.934,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "AI_MILLENNIUM_BY.27DEC31",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x3a0303adb9831302d2ebb6a0f77bfea947157ddffbf09fdebdf3ae50311e5b6e",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "f548d1ebd0d1dce9b75c8de5b06fed098808e45dd79e6470ab6513da5f85fb78",
+  "settlement_values_stated": true,
+  "source_name": "official information from eligible AI labs or their official representatives"
+ },
+ "score": 100.0,
+ "snapshot_id": "20261203T155132Z",
+ "standing_note": null
+}
