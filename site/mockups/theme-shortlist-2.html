@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FairPrint — Theme Shortlist, Round 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Outfit:wght@400;500;700;800&family=Sora:wght@400;600;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background:#131316;
+    color:#EDEDEF;
+    font-family:'Inter', system-ui, sans-serif;
+    padding:28px 16px 56px;
+  }
+  .wrap { max-width:420px; margin:0 auto; }
+  header.page-head { margin-bottom:34px; }
+  header.page-head h1 { font-size:22px; font-weight:700; line-height:1.3; letter-spacing:-0.01em; }
+  header.page-head p { margin-top:8px; font-size:13px; color:#A7A7B0; line-height:1.5; }
+
+  .theme { margin-bottom:44px; }
+  .theme-label { display:flex; align-items:baseline; gap:12px; margin-bottom:6px; }
+  .theme-num { font-family:'IBM Plex Mono', monospace; font-size:34px; font-weight:600; color:#fff; line-height:1; }
+  .theme-name { font-size:17px; font-weight:700; letter-spacing:0.01em; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 14px; }
+  .chip { display:inline-flex; align-items:center; gap:6px; font-family:'IBM Plex Mono', monospace; font-size:10.5px; color:#C9C9D1; background:#1E1E22; border:1px solid #2C2C31; border-radius:999px; padding:4px 9px 4px 5px; }
+  .chip i { width:12px; height:12px; border-radius:50%; display:inline-block; border:1px solid rgba(255,255,255,.25); }
+
+  /* ---- shared hero layout (identical for all five) ---- */
+  .hero { border-radius:18px; padding:26px 22px 0; overflow:hidden; }
+  .wordmark { display:flex; align-items:center; gap:9px; font-weight:700; font-size:16px; letter-spacing:-0.01em; }
+  .wordmark .mark { width:24px; height:24px; border-radius:7px; display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:800; flex:0 0 auto; }
+  .hero h2 { margin-top:22px; font-size:31px; line-height:1.12; letter-spacing:-0.015em; }
+  .hero .pitch { margin-top:12px; font-size:14px; line-height:1.55; }
+  .cta-row { margin-top:20px; display:flex; align-items:center; gap:14px; }
+  .cta { display:inline-block; font-size:14px; font-weight:700; padding:12px 20px; border-radius:10px; text-decoration:none; }
+  .cta-note { font-size:12px; }
+  .stats { margin:26px -22px 0; display:flex; border-top:1px solid; }
+  .stat { flex:1; padding:14px 10px 16px 14px; }
+  .stat + .stat { border-left:1px solid; }
+  .stat b { display:block; font-size:19px; font-weight:700; letter-spacing:-0.01em; }
+  .stat span { display:block; margin-top:3px; font-size:10.5px; line-height:1.4; }
+
+  /* ---- 1 · Blueprint ---- */
+  .t1 { background:#0B3D91; background-image:linear-gradient(rgba(160,210,255,.13) 1px, transparent 1px), linear-gradient(90deg, rgba(160,210,255,.13) 1px, transparent 1px); background-size:26px 26px; color:#FFFFFF; font-family:'Space Grotesk', sans-serif; }
+  .t1 .mark { background:#FFFFFF; color:#0B3D91; }
+  .t1 .pitch { color:#BFE0FF; font-family:'Inter', sans-serif; }
+  .t1 .cta { background:#FFFFFF; color:#0B3D91; }
+  .t1 .cta-note { color:#7FD4FF; font-family:'IBM Plex Mono', monospace; }
+  .t1 .stats { border-color:rgba(160,210,255,.35); }
+  .t1 .stat + .stat { border-color:rgba(160,210,255,.35); }
+  .t1 .stat b { font-family:'IBM Plex Mono', monospace; font-weight:600; }
+  .t1 .stat span { color:#BFE0FF; font-family:'Inter', sans-serif; }
+
+  /* ---- 2 · Sunset Ledger ---- */
+  .t2 { background:#1C110B; color:#FBF3E7; font-family:'Sora', sans-serif; }
+  .t2 .mark { background:linear-gradient(135deg,#FF6B4A,#FFB37E); color:#2A1408; }
+  .t2 .pitch { color:#D8C3AE; font-family:'Inter', sans-serif; }
+  .t2 .cta { background:linear-gradient(135deg,#FF6B4A,#FFB37E); color:#2A1408; }
+  .t2 .cta-note { color:#C9A98C; }
+  .t2 .stats { border-color:rgba(251,243,231,.16); }
+  .t2 .stat + .stat { border-color:rgba(251,243,231,.16); }
+  .t2 .stat b.hot { background:linear-gradient(90deg,#FF6B4A,#FFB37E); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .t2 .stat span { color:#C9A98C; font-family:'Inter', sans-serif; }
+
+  /* ---- 3 · Ink & Signal Red ---- */
+  .t3 { background:#FFFFFF; color:#0A0A0A; font-family:'Archivo', sans-serif; border:1px solid #E3E3E3; }
+  .t3 .mark { background:#0A0A0A; color:#FFFFFF; }
+  .t3 h2 { font-weight:900; text-transform:none; }
+  .t3 .pitch { color:#3D3D3D; font-weight:500; }
+  .t3 .cta { background:#D92323; color:#FFFFFF; }
+  .t3 .cta-note { color:#D92323; font-weight:700; }
+  .t3 .stats { border-color:#E3E3E3; }
+  .t3 .stat + .stat { border-color:#E3E3E3; }
+  .t3 .stat b { font-weight:900; }
+  .t3 .stat span { color:#555555; font-weight:500; }
+
+  /* ---- 4 · Solana Dusk ---- */
+  .t4 { background:#150A24; color:#F4F1FA; font-family:'Outfit', sans-serif; }
+  .t4 .mark { background:linear-gradient(135deg,#9945FF,#14F195); color:#150A24; }
+  .t4 .pitch { color:#B9AED1; }
+  .t4 .cta { background:linear-gradient(90deg,#9945FF,#14F195); color:#150A24; }
+  .t4 .cta-note { color:#B9AED1; }
+  .t4 .stats { border-color:rgba(244,241,250,.14); }
+  .t4 .stat + .stat { border-color:rgba(244,241,250,.14); }
+  .t4 .stat b { background:linear-gradient(90deg,#B18CFF,#14F195); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .t4 .stat span { color:#B9AED1; }
+
+  /* ---- 5 · Concrete & Safety Orange ---- */
+  .t5 { background:#E8E4DE; color:#141414; font-family:'Barlow', sans-serif; }
+  .t5 .mark { background:#FF5A00; color:#141414; }
+  .t5 h2 { font-family:'Barlow Condensed', sans-serif; font-weight:700; font-size:37px; letter-spacing:0.005em; text-transform:uppercase; line-height:1.04; }
+  .t5 .pitch { color:#3F3B36; font-weight:500; }
+  .t5 .cta { background:#FF5A00; color:#141414; border-radius:4px; }
+  .t5 .cta-note { color:#5A554E; font-family:'IBM Plex Mono', monospace; }
+  .t5 .stats { border-color:#CFC9C0; }
+  .t5 .stat + .stat { border-color:#CFC9C0; }
+  .t5 .stat b { font-family:'IBM Plex Mono', monospace; font-weight:600; font-size:17px; }
+  .t5 .stat span { color:#5A554E; font-weight:500; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page-head">
+    <h1>FairPrint — theme shortlist, round 2. Pick a number.</h1>
+    <p>Five new directions. Same hero, same words — only the palette, type and mood change. Every figure below is real, from the bureau's own exports.</p>
+  </header>
+
+  <!-- 1 · BLUEPRINT -->
+  <section class="theme">
+    <div class="theme-label"><span class="theme-num">1</span><span class="theme-name">Blueprint</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#0B3D91"></i>#0B3D91 ground</span>
+      <span class="chip"><i style="background:#FFFFFF"></i>#FFFFFF ink</span>
+      <span class="chip"><i style="background:#7FD4FF"></i>#7FD4FF line cyan</span>
+      <span class="chip"><i style="background:#BFE0FF"></i>#BFE0FF soft ink</span>
+    </div>
+    <div class="hero t1">
+      <div class="wordmark"><span class="mark">✓</span>FairPrint</div>
+      <h2>Every price is a print. We check every one.</h2>
+      <p class="pitch">The settlement bureau for Solana perps and prediction markets — every verdict argued from both sides, settled against the market's own rules.</p>
+      <div class="cta-row"><a class="cta" href="#">Explore verdicts</a><span class="cta-note">FIG. 01 — CHECKED</span></div>
+      <div class="stats">
+        <div class="stat"><b>2,093</b><span>verdicts filed this snapshot</span></div>
+        <div class="stat"><b>50/50</b><span>settlements checked, all clean</span></div>
+        <div class="stat"><b>−$803.98</b><span>paper desk equity, as-is</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · SUNSET LEDGER -->
+  <section class="theme">
+    <div class="theme-label"><span class="theme-num">2</span><span class="theme-name">Sunset Ledger</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#1C110B"></i>#1C110B espresso</span>
+      <span class="chip"><i style="background:#FBF3E7"></i>#FBF3E7 warm ink</span>
+      <span class="chip"><i style="background:#FF6B4A"></i>#FF6B4A coral</span>
+      <span class="chip"><i style="background:#FFB37E"></i>#FFB37E peach</span>
+    </div>
+    <div class="hero t2">
+      <div class="wordmark"><span class="mark">✓</span>FairPrint</div>
+      <h2>Every price is a print. We check every one.</h2>
+      <p class="pitch">The settlement bureau for Solana perps and prediction markets — every verdict argued from both sides, settled against the market's own rules.</p>
+      <div class="cta-row"><a class="cta" href="#">Explore verdicts</a><span class="cta-note">Books close at dusk. Errors don't.</span></div>
+      <div class="stats">
+        <div class="stat"><b>2,093</b><span>verdicts filed this snapshot</span></div>
+        <div class="stat"><b>50/50</b><span>settlements checked, all clean</span></div>
+        <div class="stat"><b class="hot">−$803.98</b><span>paper desk equity, as-is</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · INK & SIGNAL RED -->
+  <section class="theme">
+    <div class="theme-label"><span class="theme-num">3</span><span class="theme-name">Ink &amp; Signal Red</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#FFFFFF"></i>#FFFFFF ground</span>
+      <span class="chip"><i style="background:#0A0A0A"></i>#0A0A0A ink</span>
+      <span class="chip"><i style="background:#D92323"></i>#D92323 signal red</span>
+      <span class="chip"><i style="background:#555555"></i>#555555 grey</span>
+    </div>
+    <div class="hero t3">
+      <div class="wordmark"><span class="mark">✓</span>FairPrint</div>
+      <h2>Every price is a print. We check every one.</h2>
+      <p class="pitch">The settlement bureau for Solana perps and prediction markets — every verdict argued from both sides, settled against the market's own rules.</p>
+      <div class="cta-row"><a class="cta" href="#">Explore verdicts</a><span class="cta-note">No grey areas.</span></div>
+      <div class="stats">
+        <div class="stat"><b>2,093</b><span>verdicts filed this snapshot</span></div>
+        <div class="stat"><b>50/50</b><span>settlements checked, all clean</span></div>
+        <div class="stat"><b>−$803.98</b><span>paper desk equity, as-is</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · SOLANA DUSK -->
+  <section class="theme">
+    <div class="theme-label"><span class="theme-num">4</span><span class="theme-name">Solana Dusk</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#150A24"></i>#150A24 dusk</span>
+      <span class="chip"><i style="background:#F4F1FA"></i>#F4F1FA soft ink</span>
+      <span class="chip"><i style="background:#9945FF"></i>#9945FF violet</span>
+      <span class="chip"><i style="background:#14F195"></i>#14F195 green</span>
+    </div>
+    <div class="hero t4">
+      <div class="wordmark"><span class="mark">✓</span>FairPrint</div>
+      <h2>Every price is a print. We check every one.</h2>
+      <p class="pitch">The settlement bureau for Solana perps and prediction markets — every verdict argued from both sides, settled against the market's own rules.</p>
+      <div class="cta-row"><a class="cta" href="#">Explore verdicts</a><span class="cta-note">Native to the chain it audits.</span></div>
+      <div class="stats">
+        <div class="stat"><b>2,093</b><span>verdicts filed this snapshot</span></div>
+        <div class="stat"><b>50/50</b><span>settlements checked, all clean</span></div>
+        <div class="stat"><b>−$803.98</b><span>paper desk equity, as-is</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · CONCRETE & SAFETY ORANGE -->
+  <section class="theme">
+    <div class="theme-label"><span class="theme-num">5</span><span class="theme-name">Concrete &amp; Safety Orange</span></div>
+    <div class="chips">
+      <span class="chip"><i style="background:#E8E4DE"></i>#E8E4DE concrete</span>
+      <span class="chip"><i style="background:#141414"></i>#141414 ink</span>
+      <span class="chip"><i style="background:#FF5A00"></i>#FF5A00 safety orange</span>
+      <span class="chip"><i style="background:#5A554E"></i>#5A554E warm grey</span>
+    </div>
+    <div class="hero t5">
+      <div class="wordmark"><span class="mark">✓</span>FairPrint</div>
+      <h2>Every price is a print. We check every one.</h2>
+      <p class="pitch">The settlement bureau for Solana perps and prediction markets — every verdict argued from both sides, settled against the market's own rules.</p>
+      <div class="cta-row"><a class="cta" href="#">Explore verdicts</a><span class="cta-note">UNIT 05 — INSPECTED</span></div>
+      <div class="stats">
+        <div class="stat"><b>2,093</b><span>verdicts filed</span></div>
+        <div class="stat"><b>50/50</b><span>settlements clean</span></div>
+        <div class="stat"><b>−$803.98</b><span>desk equity, as-is</span></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
