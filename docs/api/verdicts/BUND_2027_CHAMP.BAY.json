@@ -6,7 +6,8 @@
  "bull_evidence": [
   "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
   "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
-  "Tight book: 1.0\u00a2 spread."
+  "Tight book: 1.0\u00a2 spread.",
+  "The \u00b12% book holds $1,043 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -33,6 +34,6 @@
   "source_name": "official information published by Bundesliga; a consensus of credible reporting may also be used"
  },
  "score": 90.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

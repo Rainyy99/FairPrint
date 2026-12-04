@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (a consensus of credible reporting) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.115).",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.125).",
   "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 1.3877787807814457e-15,
- "fair_price": 0.115,
+ "divergence_cents": 0.0,
+ "fair_price": 0.125,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "IRAN_LEADER_OUT_BY.27MAR31",
@@ -37,6 +37,6 @@
   "source_name": "a consensus of credible reporting"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

@@ -2,18 +2,18 @@
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Spread is 20.6\u00a2 wide.",
+  "Spread is 18.5\u00a2 wide.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed long side ($19 listed)."
+  "One holder is 100.0% of the listed long side ($18 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (official statistics from Premier League) and state their settlement values.",
-  "Pascal's mid is within 0.6\u00a2 of the Polymarket mirror (0.665)."
+  "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.655)."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.6000000000000005,
- "fair_price": 0.665,
+ "divergence_cents": 0.5499999999999949,
+ "fair_price": 0.655,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "EPL_2027_CLNSHTS.DRAYA",
@@ -37,6 +37,6 @@
   "source_name": "official statistics from Premier League"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

@@ -1,22 +1,42 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 52.8\u00a2 wide \u2014 there is no single price here to trust.",
+  "Spread is 55.0\u00a2 wide \u2014 there is no single price here to trust.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (the specified list as published by Google) and state their settlement values."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.276,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "GOOGLE_US_TOP1_2026.GRANDE",
- "red_flags": [],
- "rules_screen": null,
- "score": 57.0,
- "snapshot_id": "20261203T155132Z",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x7d8454ff7320075235277cd9b4815d456e61bd0b1b690c52395f4fbcfa3c21c6",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "9a908f7b38e66e5faffd44e22210c92afad9bae001c1cd03bc825e6321dd7d84",
+  "settlement_values_stated": true,
+  "source_name": "the specified list as published by Google"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

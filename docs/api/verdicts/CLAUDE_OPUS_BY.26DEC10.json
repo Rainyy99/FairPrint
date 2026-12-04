@@ -13,7 +13,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.22999999999999998,
+ "fair_price": 0.2,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "CLAUDE_OPUS_BY.26DEC10",
@@ -37,6 +37,6 @@
   "source_name": "official information from Anthropic"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

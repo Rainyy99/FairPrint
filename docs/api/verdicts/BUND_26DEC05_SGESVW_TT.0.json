@@ -1,21 +1,24 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Spread is 2.8\u00a2 \u2014 the print is a range, not a point.",
-  "One holder is 100.0% of the listed long side ($67 listed)."
+  "Concentrated OI: one holder is 100.0% of the listed long side ($107 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.963)."
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.970).",
+  "Tight book: 1.0\u00a2 spread.",
+  "The \u00b12% book holds $3,107 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.0,
- "fair_price": 0.963,
+ "fair_price": 0.97,
  "fair_price_basis": "polymarket_mirror",
- "label": "PRICED-RIGHT",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "BUND_26DEC05_SGESVW_TT.0",
- "red_flags": [],
+ "red_flags": [
+  "Concentrated OI: one holder is 100.0% of the listed long side ($107 listed) \u2014 a settlement-relevant share in one hand."
+ ],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0x3ff65df1eb24145c0ecf1e03ce549e675de9f8160adc8328f91acc2e9ab44658",
@@ -31,7 +34,7 @@
   "settlement_values_stated": true,
   "source_name": "the referenced on-chain Polygon condition itself"
  },
- "score": 85.0,
- "snapshot_id": "20261203T155132Z",
+ "score": 45.0,
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

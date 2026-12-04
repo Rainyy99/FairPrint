@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (official information from Andy Burnham and the Government of the United Kingdom) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.018).",
-  "Tight book: 0.9\u00a2 spread."
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.017).",
+  "Tight book: 0.8\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.10000000000000009,
- "fair_price": 0.0185,
+ "divergence_cents": 0.19999999999999984,
+ "fair_price": 0.017,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "BURNHAM_OUT_BY.26DEC31",
@@ -37,6 +37,6 @@
   "source_name": "official information from Andy Burnham and the Government of the United Kingdom"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

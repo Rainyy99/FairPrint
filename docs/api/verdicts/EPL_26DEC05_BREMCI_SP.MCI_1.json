@@ -13,7 +13,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.255,
+ "fair_price": 0.265,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "EPL_26DEC05_BREMCI_SP.MCI_1",
@@ -36,6 +36,6 @@
   "source_name": "the referenced on-chain Polygon condition itself"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

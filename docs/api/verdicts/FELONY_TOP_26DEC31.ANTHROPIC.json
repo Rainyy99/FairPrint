@@ -8,7 +8,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.232,
+ "fair_price": 0.188,
  "fair_price_basis": "pascal_mid",
  "label": "UNRESOLVABLE",
  "market_id": "FELONY_TOP_26DEC31.ANTHROPIC",
@@ -32,6 +32,6 @@
   "source_name": null
  },
  "score": 30.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

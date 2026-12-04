@@ -7,7 +7,7 @@
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
   "Tight book: 1.3\u00a2 spread.",
-  "The \u00b12% book holds $1,421 on the thin side \u2014 the desk's size can exit at this print."
+  "The \u00b12% book holds $1,407 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -33,6 +33,6 @@
   "source_name": "the referenced on-chain Polygon condition itself"
  },
  "score": 92.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

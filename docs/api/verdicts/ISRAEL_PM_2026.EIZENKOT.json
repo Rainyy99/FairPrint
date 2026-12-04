@@ -1,23 +1,22 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Concentrated OI: one holder is 99.6% of the listed long side ($10,122 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 99.6% of the listed long side ($9,802 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (official information from the Government of Israel) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.885).",
-  "Tight book: 0.5\u00a2 spread.",
-  "The \u00b12% book holds $7,947 on the thin side \u2014 the desk's size can exit at this print."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.856).",
+  "Tight book: 0.7\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.09999999999998899,
- "fair_price": 0.8855,
+ "divergence_cents": 0.050000000000005596,
+ "fair_price": 0.856,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "ISRAEL_PM_2026.EIZENKOT",
  "red_flags": [
-  "Concentrated OI: one holder is 99.6% of the listed long side ($10,122 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 99.6% of the listed long side ($9,802 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -36,6 +35,6 @@
   "source_name": "official information from the Government of Israel"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

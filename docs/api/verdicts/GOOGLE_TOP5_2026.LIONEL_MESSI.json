@@ -2,25 +2,23 @@
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Pascal's mark (book too wide to mid) sits 11.4\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
-  "Mirror divergence sustained: 11.4\u00a2 now, 11.4\u00a2 last cycle.",
-  "Spread is 25.1\u00a2 wide \u2014 there is no single price here to trust.",
+  "Spread is 19.2\u00a2 wide.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed long side ($48 listed)."
+  "One holder is 100.0% of the listed long side ($54 listed)."
  ],
  "bull_evidence": [
-  "Rules name their source (the specified list as published by Google) and state their settlement values."
+  "Rules name their source (the specified list as published by Google) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.284)."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 11.45,
- "fair_price": 0.2545,
+ "divergence_cents": 5.551115123125783e-15,
+ "fair_price": 0.284,
  "fair_price_basis": "polymarket_mirror",
- "label": "MISPRICED",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
  "red_flags": [
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Mirror divergence sustained: 11.4\u00a2 now, 11.4\u00a2 last cycle."
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -38,7 +36,7 @@
   "settlement_values_stated": true,
   "source_name": "the specified list as published by Google"
  },
- "score": 30.0,
- "snapshot_id": "20261203T155132Z",
+ "score": 45.0,
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from Anthropic) and state their settlement values.",
+  "Tight book: 1.4\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "CLAUDE_SONNET_5P6_BY.26DEC31",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x0049b3aa3da4286417af030c4ed4fbf6265d0cdad731a999f87cfa5e4bc7987a",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "671b10a1b7c1c388a1840962ddb9935072e1995f76ce88464db7cd8e034dea82",
+  "settlement_values_stated": true,
+  "source_name": "official information from Anthropic"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261204T024510Z",
+ "standing_note": null
+}

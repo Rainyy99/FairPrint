@@ -1,23 +1,23 @@
 {
  "bear_evidence": [
   "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Pascal's mid is within 0.9\u00a2 of the Polymarket mirror (0.011)."
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.011).",
+  "Tight book: 0.9\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.8500000000000001,
- "fair_price": 0.0115,
+ "divergence_cents": 0.2499999999999999,
+ "fair_price": 0.011,
  "fair_price_basis": "polymarket_mirror",
  "label": "PRICED-RIGHT",
  "market_id": "IPOS_BEFORE_2027.STRIPE",
  "red_flags": [],
  "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261203T155132Z",
+ "score": 77.0,
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

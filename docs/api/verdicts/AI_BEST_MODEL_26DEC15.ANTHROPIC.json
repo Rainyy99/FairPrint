@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Rules name their source (the arena) and state their settlement values.",
-  "Tight book: 2.0\u00a2 spread."
+  "Tight book: 0.6\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.08,
+ "fair_price": 0.045,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "AI_BEST_MODEL_26DEC15.ANTHROPIC",
@@ -37,6 +37,6 @@
   "source_name": "the arena"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

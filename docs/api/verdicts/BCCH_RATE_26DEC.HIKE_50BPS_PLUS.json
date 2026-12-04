@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Rules name their source (the change in basis points in the monetary policy rate resulting from the December 2026 meeting of the Central Bank of Chile (Banco Central de Chile), relative to the level it was prior to this meeting) and state their settlement values.",
-  "Tight book: 1.5\u00a2 spread."
+  "Tight book: 1.4\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.0115,
+ "fair_price": 0.012,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "BCCH_RATE_26DEC.HIKE_50BPS_PLUS",
@@ -37,6 +37,6 @@
   "source_name": "the change in basis points in the monetary policy rate resulting from the December 2026 meeting of the Central Bank of Chile (Banco Central de Chile), relative to the level it was prior to this meeting"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

@@ -8,12 +8,12 @@
  "bull_evidence": [
   "Rules name their source (official information from the Government of Israel) and state their settlement values.",
   "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.004).",
-  "Tight book: 1.0\u00a2 spread."
+  "Tight book: 0.9\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.3,
- "fair_price": 0.004,
+ "fair_price": 0.0035,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "ISRAEL_PM_2026.BENNETT",
@@ -37,6 +37,6 @@
   "source_name": "official information from the Government of Israel"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }
