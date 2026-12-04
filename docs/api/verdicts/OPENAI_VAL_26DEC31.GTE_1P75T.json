@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (NPM data published at https://fe) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.028).",
-  "Tight book: 1.4\u00a2 spread."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.027).",
+  "Tight book: 1.5\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.05000000000000039,
- "fair_price": 0.0275,
+ "fair_price": 0.027,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "OPENAI_VAL_26DEC31.GTE_1P75T",
@@ -37,6 +37,6 @@
   "source_name": "NPM data published at https://fe"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

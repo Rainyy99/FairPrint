@@ -5,13 +5,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (the TIME magazine cover or covers announcing the 2026 TIME Person of the Year; the TIME Person of the Year feature article may also be used) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.231).",
-  "Tight book: 0.5\u00a2 spread."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.230).",
+  "Tight book: 0.6\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.0,
- "fair_price": 0.2305,
+ "divergence_cents": 0.050000000000000044,
+ "fair_price": 0.2295,
  "fair_price_basis": "polymarket_mirror",
  "label": "PRICED-RIGHT",
  "market_id": "TIME_POTY_2026.TALARICO",
@@ -33,6 +33,6 @@
   "source_name": "the TIME magazine cover or covers announcing the 2026 TIME Person of the Year; the TIME Person of the Year feature article may also be used"
  },
  "score": 90.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

@@ -3,17 +3,17 @@
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 82.3% of the listed short side ($273 listed)."
+  "One holder is 82.3% of the listed short side ($275 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (the Saudi government) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.035).",
-  "Tight book: 0.8\u00a2 spread."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.030).",
+  "Tight book: 1.7\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.050000000000000044,
- "fair_price": 0.0345,
+ "fair_price": 0.03,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "SAUDI_AIRSPACE_CLSD_BY.26DEC31",
@@ -37,6 +37,6 @@
   "source_name": "the Saudi government"
  },
  "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

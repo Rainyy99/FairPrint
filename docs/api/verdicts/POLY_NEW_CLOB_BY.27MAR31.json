@@ -1,7 +1,7 @@
 {
  "bear_evidence": [
   "One holder is 78.9% of the listed short side ($8 listed).",
-  "Dust-priced certainty: the print is 98.8\u00a2 with resolution 119 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Dust-priced certainty: the print is 98.8\u00a2 with resolution 118 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "bull_evidence": [
   "Rules name their source (posts by Josh Stevens (@devjoshstevens on X) and Polymarket's official communications listed above) and state their settlement values.",
@@ -15,7 +15,7 @@
  "label": "MISPRICED",
  "market_id": "POLY_NEW_CLOB_BY.27MAR31",
  "red_flags": [
-  "Dust-priced certainty: the print is 98.8\u00a2 with resolution 119 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Dust-priced certainty: the print is 98.8\u00a2 with resolution 118 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -33,6 +33,6 @@
   "source_name": "posts by Josh Stevens (@devjoshstevens on X) and Polymarket's official communications listed above"
  },
  "score": 65.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

@@ -7,13 +7,13 @@
   "One holder is 100.0% of the listed long side ($1 listed)."
  ],
  "bull_evidence": [
-  "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.013).",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.015).",
   "Tight book: 1.2\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.45000000000000007,
- "fair_price": 0.0125,
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.015,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNRESOLVABLE",
  "market_id": "US_INVADES_CUBA_BY.26DEC31",
@@ -39,6 +39,6 @@
   "source_name": "a consensus of credible sources"
  },
  "score": 30.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

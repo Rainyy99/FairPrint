@@ -1,17 +1,17 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "One holder is 100.0% of the listed long side ($93 listed)."
+  "One holder is 100.0% of the listed long side ($90 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (the governments of Russia and Ukraine and a consensus of credible reporting) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.545).",
-  "Tight book: 0.9\u00a2 spread."
+  "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.525).",
+  "Tight book: 0.2\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.050000000000005596,
- "fair_price": 0.545,
+ "divergence_cents": 0.40000000000000036,
+ "fair_price": 0.525,
  "fair_price_basis": "polymarket_mirror",
  "label": "PRICED-RIGHT",
  "market_id": "RUS_UKR_AGREEMENT_BY.27JUN30",
@@ -33,6 +33,6 @@
   "source_name": "the governments of Russia and Ukraine and a consensus of credible reporting"
  },
  "score": 90.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

@@ -1,7 +1,7 @@
 {
  "bear_evidence": [
   "The \u00b12% book holds only $4 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed long side ($35 listed)."
+  "One holder is 63.0% of the listed long side ($95 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (the most liquid price source available for the launched token) and state their settlement values.",
@@ -31,6 +31,6 @@
   "source_name": "the most liquid price source available for the launched token"
  },
  "score": 80.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

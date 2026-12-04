@@ -1,25 +1,21 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $61 \u2014 too thin to make an appeal economic.",
-  "The \u00b12% book holds only $61 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed long side ($44 listed)."
+  "One holder is 100.0% of the listed long side ($43 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (official announcements from Serie A) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.475).",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.465).",
   "Tight book: 1.4\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.0,
- "fair_price": 0.475,
+ "divergence_cents": 5.551115123125783e-15,
+ "fair_price": 0.465,
  "fair_price_basis": "polymarket_mirror",
- "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "label": "PRICED-RIGHT",
  "market_id": "SERIEA_2027_RELG.MON",
- "red_flags": [
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $61 \u2014 too thin to make an appeal economic."
- ],
+ "red_flags": [],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0x598873b61a00acecde0b7650aa2fb1b8983e5f19a54d97f18b245d4d828aaaf2",
@@ -36,7 +32,7 @@
   "settlement_values_stated": true,
   "source_name": "official announcements from Serie A"
  },
- "score": 45.0,
- "snapshot_id": "20261203T155132Z",
+ "score": 90.0,
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

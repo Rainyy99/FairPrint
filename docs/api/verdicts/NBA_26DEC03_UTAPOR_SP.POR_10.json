@@ -1,23 +1,40 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Concentrated OI: one holder is 100.0% of the listed long side ($120 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
-  "Tight book: 0.7\u00a2 spread.",
-  "The \u00b12% book holds $2,475 on the thin side \u2014 the desk's size can exit at this print."
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.7\u00a2 of the Polymarket mirror (0.505).",
+  "Tight book: 1.3\u00a2 spread.",
+  "The \u00b12% book holds $2,525 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 0.6500000000000006,
+ "fair_price": 0.505,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "NBA_26DEC03_UTAPOR_SP.POR_10",
- "red_flags": [],
- "rules_screen": null,
- "score": 87.0,
- "snapshot_id": "20261203T155132Z",
+ "red_flags": [
+  "Concentrated OI: one holder is 100.0% of the listed long side ($120 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x5bd1443996c66b858ace4cd1dab8af8ff89919396dfb61ed0b93f46e530a51eb",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "85fa8e6d51e73399fe6c8850d124964a18dea12624950e9cc278b2bb65f902c8",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

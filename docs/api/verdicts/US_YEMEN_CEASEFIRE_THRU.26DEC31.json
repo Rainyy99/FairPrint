@@ -6,7 +6,7 @@
  ],
  "bull_evidence": [
   "Tight book: 1.0\u00a2 spread.",
-  "The \u00b12% book holds $2,076 on the thin side \u2014 the desk's size can exit at this print."
+  "The \u00b12% book holds $2,895 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -18,6 +18,6 @@
  "red_flags": [],
  "rules_screen": null,
  "score": 87.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

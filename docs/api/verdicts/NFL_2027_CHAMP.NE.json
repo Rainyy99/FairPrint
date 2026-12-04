@@ -4,23 +4,23 @@
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "One holder is 100.0% of the listed long side ($3 listed).",
-  "Dust-priced certainty: the print is 1.2\u00a2 with resolution 74 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Dust-priced certainty: the print is 1.2\u00a2 with resolution 73 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "bull_evidence": [
   "Rules name their source (official information from the NFL) and state their settlement values.",
   "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.009).",
-  "Tight book: 0.9\u00a2 spread."
+  "Tight book: 0.8\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.3000000000000001,
+ "divergence_cents": 0.25000000000000006,
  "fair_price": 0.0095,
  "fair_price_basis": "polymarket_mirror",
  "label": "MISPRICED",
  "market_id": "NFL_2027_CHAMP.NE",
  "red_flags": [
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Dust-priced certainty: the print is 1.2\u00a2 with resolution 74 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Dust-priced certainty: the print is 1.2\u00a2 with resolution 73 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -39,6 +39,6 @@
   "source_name": "official information from the NFL"
  },
  "score": 53.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

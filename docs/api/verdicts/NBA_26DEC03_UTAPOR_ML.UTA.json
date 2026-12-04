@@ -1,23 +1,37 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed long side ($12 listed)."
  ],
  "bull_evidence": [
-  "Tight book: 1.0\u00a2 spread."
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.205).",
+  "Tight book: 0.7\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 0.3500000000000003,
+ "fair_price": 0.205,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
  "market_id": "NBA_26DEC03_UTAPOR_ML.UTA",
  "red_flags": [],
- "rules_screen": null,
- "score": 77.0,
- "snapshot_id": "20261203T155132Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xdae2cd3fc95c035b1059aed061256a79d59b6f6ee188fe4f4a884a896bb81e61",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "11bee918b7d014f218e69c5928f2409247aefba28862cbc81d6f6562f2c0f23b",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

@@ -2,7 +2,7 @@
  "bear_evidence": [
   "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 6.4\u00a2 \u2014 the print is a range, not a point.",
+  "Spread is 5.4\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
@@ -17,6 +17,6 @@
  "red_flags": [],
  "rules_screen": null,
  "score": 72.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

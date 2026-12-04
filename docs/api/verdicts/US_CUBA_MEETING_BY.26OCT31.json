@@ -1,0 +1,39 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Pascal's mark (book too wide to mid) sits 6.8\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+  "Divergence flag arms if this gap survives a second cycle.",
+  "Spread is 47.8\u00a2 wide \u2014 there is no single price here to trust.",
+  "One holder is 100.0% of the listed long side ($18 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the governments of the United States and Cuba and a consensus of credible reporting) and state their settlement values."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 6.849999999999999,
+ "fair_price": 0.1755,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "US_CUBA_MEETING_BY.26OCT31",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x0f3c108b211e6b1d93ae3475a03bd9e28593f5b29b4f4732623f63f56f6a0d37",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "e23ab436300af3117fb1ec01644a42024588f1080ca6d2a498ed3cf20a0bc4d9",
+  "settlement_values_stated": true,
+  "source_name": "the governments of the United States and Cuba and a consensus of credible reporting"
+ },
+ "score": 55.0,
+ "snapshot_id": "20261204T024510Z",
+ "standing_note": null
+}

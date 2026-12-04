@@ -3,9 +3,9 @@
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Pascal's mark (book too wide to mid) sits 2.5\u00a2 from the Polymarket mirror.",
-  "Spread is 57.8\u00a2 wide \u2014 there is no single price here to trust.",
+  "Spread is 75.7\u00a2 wide \u2014 there is no single price here to trust.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed long side ($60 listed)."
+  "One holder is 100.0% of the listed long side ($78 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (official information and announcements from the United States government and the maintainer or developer of the relevant open source AI model) and state their settlement values."
@@ -37,6 +37,6 @@
   "source_name": "official information and announcements from the United States government and the maintainer or developer of the relevant open source AI model"
  },
  "score": 37.0,
- "snapshot_id": "20261203T155132Z",
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }

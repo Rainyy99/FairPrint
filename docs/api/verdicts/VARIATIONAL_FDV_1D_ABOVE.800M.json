@@ -1,21 +1,25 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "One holder is 86.6% of the listed short side ($83 listed)."
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 86.6% of the listed short side ($85 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (the most liquid price source available) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.685).",
-  "Tight book: 1.0\u00a2 spread."
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.675)."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.0,
- "fair_price": 0.685,
+ "fair_price": 0.675,
  "fair_price_basis": "polymarket_mirror",
- "label": "PRICED-RIGHT",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "VARIATIONAL_FDV_1D_ABOVE.800M",
- "red_flags": [],
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0xbd549c211a4b156b03a37401348ffaf6b8fcce0182e3bb48f58179ccd1fc4094",
@@ -32,7 +36,7 @@
   "settlement_values_stated": true,
   "source_name": "the most liquid price source available"
  },
- "score": 90.0,
- "snapshot_id": "20261203T155132Z",
+ "score": 45.0,
+ "snapshot_id": "20261204T024510Z",
  "standing_note": null
 }
