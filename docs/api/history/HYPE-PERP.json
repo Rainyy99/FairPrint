@@ -101,6 +101,29 @@
    ],
    "score": 72.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 16h same-sign run, n=80).",
+    "Mark and oracle agree (+11 bps).",
+    "The visible book within \u00b12% covers 12266% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T02:00:12Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total)."
+   ],
+   "score": 73.4,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

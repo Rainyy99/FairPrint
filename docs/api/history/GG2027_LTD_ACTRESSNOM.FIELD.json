@@ -82,6 +82,30 @@
    ],
    "score": 30.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 75.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.485,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "GG2027_LTD_ACTRESSNOM.FIELD",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

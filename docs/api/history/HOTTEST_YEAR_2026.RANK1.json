@@ -93,6 +93,27 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.947).",
+    "Tight book: 1.9\u00a2 spread.",
+    "The \u00b12% book holds $1,809 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9465,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

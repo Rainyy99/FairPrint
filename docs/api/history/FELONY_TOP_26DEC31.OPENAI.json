@@ -71,6 +71,25 @@
    ],
    "score": 30.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Spread is 8.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.8,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "FELONY_TOP_26DEC31.OPENAI",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }
