@@ -85,6 +85,27 @@
    "red_flags": [],
    "score": 90.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 80.4% of the listed long side ($4,614 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the company that owns the first-place model (rank 1) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.875).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $1,076 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.875,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "AI_BEST_MODEL_26DEC31.GOOGLE",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

@@ -97,6 +97,30 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 58.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($49 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mark (book too wide to mid) is within 0.3\u00a2 of the Polymarket mirror (0.041)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0405,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANDURIL_VAL_26DEC31.GTE_175B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }
