@@ -89,6 +89,28 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($464 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Serie A; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.545).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.545,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "SERIEA_2027_CHAMP.INT",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($464 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

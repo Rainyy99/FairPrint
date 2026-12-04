@@ -89,6 +89,28 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.2% of the listed long side ($3,234 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the United States government) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.375).",
+    "Tight book: 0.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.375,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "US_ENDS_IRAN_BLCKD_BY.27MAR31",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.2% of the listed long side ($3,234 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

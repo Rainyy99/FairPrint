@@ -104,6 +104,32 @@
    ],
    "score": 38.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mid sits 7.0\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 7.0\u00a2 now, 6.9\u00a2 last cycle.",
+    "Spread is 21.4\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($3 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the most liquid price source available) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.255,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "PAPERTRADE_FDV_1D_ABOVE.150M",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 7.0\u00a2 now, 6.9\u00a2 last cycle."
+   ],
+   "score": 38.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

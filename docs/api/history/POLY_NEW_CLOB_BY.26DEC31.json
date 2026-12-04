@@ -77,6 +77,25 @@
    "red_flags": [],
    "score": 80.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The \u00b12% book holds only $23 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 53.9% of the listed short side ($81 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (posts by Josh Stevens (@devjoshstevens on X) and Polymarket's official communications listed above) and state their settlement values.",
+    "Tight book: 2.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.938,
+   "fair_price_basis": "pascal_mid",
+   "label": "TRUSTED",
+   "market_id": "POLY_NEW_CLOB_BY.26DEC31",
+   "red_flags": [],
+   "score": 80.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }
