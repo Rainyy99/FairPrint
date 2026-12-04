@@ -81,6 +81,26 @@
    "red_flags": [],
    "score": 77.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($12 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.205).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.205,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NBA_26DEC03_UTAPOR_ML.UTA",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

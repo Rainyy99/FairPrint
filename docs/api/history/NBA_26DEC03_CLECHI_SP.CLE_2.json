@@ -79,6 +79,26 @@
    "red_flags": [],
    "score": 87.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.895)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.895,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NBA_26DEC03_CLECHI_SP.CLE_2",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }

@@ -97,6 +97,27 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 78.4% of the listed long side ($378 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.815).",
+    "Tight book: 0.3\u00a2 spread.",
+    "The \u00b12% book holds $1,421 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.815,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.26DEC31",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }
