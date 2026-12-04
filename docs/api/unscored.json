@@ -1,11 +1,17 @@
 {
- "count": 2307,
+ "count": 2515,
  "markets": [
   {
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "AAPL_HIT_26DEC.LOW344"
+   "symbol": "AAPL_HIT_26NOV30.HIGH356"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AAPL_HIT_26NOV30.HIGH360"
   },
   {
    "reasons": [
@@ -29,7 +35,19 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "AAPL_HIT_26NOV30.LOW344"
+   "symbol": "AAPL_HIT_26NOV30.LOW328"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AAPL_HIT_26NOV30.LOW332"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AAPL_HIT_26NOV30.LOW340"
   },
   {
    "reasons": [
@@ -150,6 +168,12 @@
     "no two-sided book"
    ],
    "symbol": "AI_3RD_LAB_26DEC31.THINKY"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AI_3RD_LAB_26DEC31.XIAOMI"
   },
   {
    "reasons": [
@@ -553,6 +577,12 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "AI_BEST_MATH_26DEC31.OPENAI"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "AI_BEST_MATH_26DEC31.SPACEXAI"
   },
   {
@@ -578,6 +608,12 @@
     "no two-sided book"
    ],
    "symbol": "AI_BEST_MATH_26DEC31.XIAOMI"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AI_BEST_MATH_26DEC31.ZAI"
   },
   {
    "reasons": [
@@ -1218,6 +1254,42 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "AMZN_HIT_26DEC.HIGH264"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AMZN_HIT_26DEC.LOW256_26DEC03"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AMZN_HIT_26NOV30.HIGH272"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AMZN_HIT_26NOV30.HIGH276"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AMZN_HIT_26NOV30.HIGH280"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "AMZN_HIT_26NOV30.LOW228"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "AMZN_HIT_26NOV30.LOW236"
   },
   {
@@ -1318,6 +1390,12 @@
   },
   {
    "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "BB200_26DEC12.DAUGHTER"
+  },
+  {
+   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "BCB_RATE_27JAN.CUT_25BPS"
@@ -1345,12 +1423,6 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "BCB_RATE_27JAN.NO_CHANGE"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "BCCH_RATE_26DEC.CUT_50BPS_PLUS"
   },
   {
    "reasons": [
@@ -1440,6 +1512,36 @@
    "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
+   "symbol": "BOE_DECISION_27FEB.CUT_25BPS"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOE_DECISION_27FEB.CUT_50PLUS"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOE_DECISION_27FEB.HIKE_25BPS"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOE_DECISION_27FEB.HIKE_50PLUS"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOE_DECISION_27FEB.NO_CHANGE"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
    "symbol": "BOJ_DECISION_27JAN.CUT_25BPS"
   },
   {
@@ -1495,6 +1597,36 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "BOK_RATE_27APR.NO_CHANGE"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOK_RATE_27FEB.CUT_25BPS"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOK_RATE_27FEB.CUT_50BPSPLUS"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOK_RATE_27FEB.HIKE_25BPS"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOK_RATE_27FEB.HIKE_50BPSPLUS"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "BOK_RATE_27FEB.NO_CHANGE"
   },
   {
    "reasons": [
@@ -1980,6 +2112,103 @@
    "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
+   "symbol": "CCA_BA_2027.BAILEY"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.BLUNT"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.COON"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.EFIRA"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.ELEAZAR"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.HULLER"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.JEON"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.MADELEY"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.MADISON"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.MOORE"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.NAVARRETTE"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.REEVES"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.REINSVE"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.SEYDOUX"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.WILDE"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "CCA_BA_2027.ZENDAYA"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
    "symbol": "CFP_2027_CHAMP.ALA"
   },
   {
@@ -2084,43 +2313,7 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "CHI_HOME_26DEC31.303_308K"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "CHI_HOME_26DEC31.308_313K"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "CHI_HOME_26DEC31.313_318K"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "CHI_HOME_26DEC31.318_323K"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "CHI_HOME_26DEC31.323_327K"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "CHI_HOME_26DEC31.GE327K"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "CHI_HOME_26DEC31.LT303K"
+   "symbol": "CHINA_CPI_MOM_26NOV.0P3"
   },
   {
    "reasons": [
@@ -2130,7 +2323,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "CHI_MAYOR_2027.BUCKNER"
@@ -2157,6 +2349,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "CHI_MAYOR_2027.HOLBERG"
@@ -2181,6 +2374,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "CHI_MAYOR_2027.PAPPAS"
@@ -2211,6 +2405,12 @@
   },
   {
    "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "CLAUDE_OPUS_BY.26DEC03"
+  },
+  {
+   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "CLAUDE_OPUS_BY.27JAN31"
@@ -2219,7 +2419,19 @@
    "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
+   "symbol": "CLAUDE_SONNET_5P6_BY.27JAN31"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
    "symbol": "CONGRESS_OATH_2027.BLOCKED"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "DEM2028_ODDS_26DEC04.68_70"
   },
   {
    "reasons": [
@@ -2238,6 +2450,12 @@
     "no two-sided book"
    ],
    "symbol": "DEM2028_ODDS_26DEC04.LT64"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "DEM_NOM_ODDS_26DEC31.OTHER"
   },
   {
    "reasons": [
@@ -2411,7 +2629,7 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "ELON_TWEETS_26DEC.80_99"
+   "symbol": "ELON_TWEETS_26DEC04.420_439"
   },
   {
    "reasons": [
@@ -2465,6 +2683,12 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "ELON_TWEETS_26DEC05.240PLUS"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "ELON_TWEETS_26DEC08.100_119"
   },
   {
@@ -2477,13 +2701,19 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "ELON_TWEETS_26DEC08.140_159"
+   "symbol": "ELON_TWEETS_26DEC08.460_479"
   },
   {
    "reasons": [
     "no two-sided book"
    ],
    "symbol": "ELON_TWEETS_26DEC08.480_499"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ELON_TWEETS_26DEC08.500_519"
   },
   {
    "reasons": [
@@ -2508,12 +2738,6 @@
     "no two-sided book"
    ],
    "symbol": "ELON_TWEETS_26DEC08.580PLUS"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "ELON_TWEETS_26DEC08.60_79"
   },
   {
    "reasons": [
@@ -2622,14 +2846,12 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "EPL_2027_ASSISTS.JDOKU"
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "EPL_2027_ASSISTS.JMADDISON"
@@ -2780,6 +3002,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "EPL_2027_CLNSHTS.ALISSON"
@@ -2812,6 +3035,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "EPL_2027_CLNSHTS.DPETROVIC"
@@ -3919,6 +4143,96 @@
   },
   {
    "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.HIGH156"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.HIGH158"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.HIGH160"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.HIGH164"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.HIGH166"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW118"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW122"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW126"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW134"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW142"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW146"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW148"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW150"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW152"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "EWY_HIT_26DEC.LOW154"
+  },
+  {
+   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "FABLE_5P3_RELEASE_BY.27FEB28"
@@ -4209,6 +4523,12 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "FELONY_TOP_26DEC31.GOOGLE"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "FELONY_TOP_26DEC31.META"
   },
   {
@@ -4437,6 +4757,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "FRANCE_PRES_2027.RETAILLEAU"
@@ -5228,6 +5549,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "FRPRES_R1_2027_RINER.6_8"
@@ -5464,6 +5786,12 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "GOOGLE_TOP1_2026.JUDE_BELLINGHAM"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "GOOGLE_TOP1_2026.KANYE_WEST"
   },
   {
@@ -5578,6 +5906,18 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "GOOGLE_TOP1_2026.ZENDAYA"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "GOOGLE_TOP5_2026.NATHAN_FIELDER"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "GOOGLE_US_TOP1_2026.ADEBAYO"
   },
   {
@@ -5591,12 +5931,6 @@
     "no two-sided book"
    ],
    "symbol": "GOOGLE_US_TOP1_2026.A_HUANG"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "GOOGLE_US_TOP1_2026.EL_SAYED"
   },
   {
    "reasons": [
@@ -5620,6 +5954,12 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "GOOGLE_US_TOP1_2026.LIU"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "GOOGLE_US_TOP1_2026.NAVARRETTE"
   },
   {
@@ -5633,18 +5973,6 @@
     "no two-sided book"
    ],
    "symbol": "GOOGLE_US_TOP1_2026.VONN"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "GOOGLE_US_TOP5_2026.HUANG"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "GOOG_YEAR_IN_SEARCH_2026.26DEC03"
   },
   {
    "reasons": [
@@ -5678,7 +6006,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "GOP_NOM_ODDS_27MAR31.YOUNGKIN"
@@ -5823,12 +6150,6 @@
   },
   {
    "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "HEGSETH_IMPCH_VOTES_2026.NO_VOTE"
-  },
-  {
-   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "HEGSETH_IMPEACHED_BY.27JUN30"
@@ -5903,6 +6224,30 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "HOUTHIS_ENTER_ADEN_BY.26NOV30"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "HOUTHIS_ENTER_ADEN_BY.27FEB28"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "HOUTHIS_ENTER_ADEN_BY.27JAN31"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "HOUTHIS_ENTER_ADEN_BY.27MAR31"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "HRMZ_TRFFC_NRML_BY.26DEC15"
   },
   {
@@ -5937,31 +6282,6 @@
   },
   {
    "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "HUANG_CONGRESS_BY.26DEC03"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "HUANG_CONGRESS_BY.26DEC07"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "HUANG_CONGRESS_BY.26DEC31"
-  },
-  {
-   "reasons": [
-    "no two-sided book",
-    "no OI, no 24h trades, resolution > 30d out"
-   ],
-   "symbol": "HUANG_CONGRESS_BY.27MAR31"
-  },
-  {
-   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "HUANG_OUT_AGAIN_BY.27DEC31"
@@ -5989,6 +6309,12 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "IRAN_AIRSPACE_CLOSURE_BY.27MAR31"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "IRAN_DIPLOMAT_EXPEL_BY.27MAR31"
   },
   {
    "reasons": [
@@ -6138,6 +6464,120 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "ISRAEL_2NDMAND_2026.BARKAT"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.BENNETT"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.BEN_GVIR"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.EIZENKOT"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.ELI_COHEN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.ERDAN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.FEIGLIN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.GANTZ"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.GOLAN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.HENDEL"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.KATZ"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.LAPID"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.LEVIN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.LIEBERMAN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.OHANA"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.SAAR"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.SHAKED"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.WINTER"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "ISRAEL_2NDMAND_2026.YOSSI_COHEN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "ISRAEL_FM_2026.DERMER"
   },
   {
@@ -6145,12 +6585,6 @@
     "no two-sided book"
    ],
    "symbol": "ISRAEL_FM_2026.GANTZ"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "ISRAEL_FM_2026.SAAR"
   },
   {
    "reasons": [
@@ -6258,6 +6692,12 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "ISRAEL_PM_2026.LIEBERMAN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "ISRAEL_PM_2026.OHANA"
   },
   {
@@ -6300,6 +6740,12 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "ISRAEL_STRIKES_2026.15PLUS"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "ISR_IRAN_CFR_THRU.26DEC01"
   },
   {
@@ -6312,25 +6758,7 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "JENSEN_SENATE_26DEC03.CHINA_5X"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "JENSEN_SENATE_26DEC03.IDK"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "JENSEN_SENATE_26DEC03.NATSEC"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "JENSEN_SENATE_26DEC03.SPY_AFFAIR"
+   "symbol": "ISR_IRAN_CFR_THRU.26DEC03"
   },
   {
    "reasons": [
@@ -6346,7 +6774,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "JP_CORE_CPI_2026.2P5_2P9"
@@ -6489,7 +6916,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "LALIGA_2027_ASSISTS.FLOPEZ"
@@ -6517,7 +6943,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "LALIGA_2027_ASSISTS.LMILLA"
@@ -6551,7 +6976,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "LALIGA_2027_ASSISTS.PEDRI"
@@ -7011,7 +7435,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "LALIGA_2027_RELG.MAL"
@@ -7042,6 +7465,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "LALIGA_2027_RELG.RSO"
@@ -7199,6 +7623,12 @@
   },
   {
    "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "LUTNICK_TESTIFIES_BY.26DEC17"
+  },
+  {
+   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "MALACCA_7D_26DEC31.GE180"
@@ -7229,6 +7659,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "MALACCA_7D_26DEC31.GE230"
@@ -7253,12 +7684,6 @@
   },
   {
    "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "MALACCA_7D_26NOV30.GE230"
-  },
-  {
-   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "MERZ_OUT_BY.27DEC31"
@@ -7279,7 +7704,91 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "META_HIT_26NOV30.HIGH640"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.HIGH660"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.HIGH670"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.HIGH680"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.HIGH690"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.HIGH700"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.HIGH710"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.LOW560"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.LOW580"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "META_HIT_26NOV30.LOW610"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MN_01_HOUSE_2026.DEM"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "MN_01_HOUSE_2026.REP"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MSFT_HIT_26DEC.HIGH480"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MSFT_HIT_26DEC.HIGH585"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MSFT_HIT_26DEC.LOW450"
   },
   {
    "reasons": [
@@ -7292,6 +7801,18 @@
     "no two-sided book"
    ],
    "symbol": "MSFT_HIT_26NOV30.HIGH480"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MSFT_HIT_26NOV30.HIGH487P5"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MSFT_HIT_26NOV30.HIGH495"
   },
   {
    "reasons": [
@@ -7327,13 +7848,127 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "MSFT_HIT_26NOV30.LOW435"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26DEC.HIGH1020"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "MU_HIT_26DEC.HIGH1080"
   },
   {
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "MU_HIT_26DEC.HIGH780"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26DEC.HIGH960"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26DEC.LOW240"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26DEC.LOW300"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "MU_HIT_26DEC.LOW360"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26DEC.LOW540"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26DEC.LOW660"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.HIGH840"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.HIGH900_26DEC02"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.HIGH930_26DEC03"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.LOW450"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.LOW570"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.LOW600"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.LOW630"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.LOW660_26NOV30"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.LOW690_26DEC01"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.LOW720_26DEC03"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "MU_HIT_26NOV30.LOW750_26DEC03"
   },
   {
    "reasons": [
@@ -7532,6 +8167,231 @@
   },
   {
    "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.ADAV"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.AEDW"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.AREA"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.ASEN"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.BADE"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.CCUN"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.CFLA"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.DAVD"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.DBOO"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.DMIT"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.EMOB"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.GANT"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.JBRO"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.JBRU"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.JEMB"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.JJOH"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.JMUR"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.JTAT"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.KAT"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.KDUR"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.KLEO"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.LBAL"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.LBJ"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.LDON"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.NJOK"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.PBAN"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.SBAR"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.SCUR"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.SGA"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.THAL"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.TJER"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.TMAX"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.WEMBY"
+  },
+  {
+   "reasons": [
+    "no two-sided book",
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NBA_2027_MVP.ZWIL"
+  },
+  {
+   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "NBA_2027_WEST.DAL"
@@ -7620,6 +8480,18 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "NBA_2027_WEST.UTA"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NBA_26DEC03_WASMIA_SP.MIA_11"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NBA_26DEC03_WASMIA_SP.MIA_12"
   },
   {
    "reasons": [
@@ -8449,20 +9321,180 @@
   },
   {
    "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_CBJCAR_ML.CBJ"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_CBJCAR_SP.CAR_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_CBJCAR_SP.CBJ_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_CBJCAR_TT.5"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_CBJCAR_TT.6"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_CHINSH_ML.CHI"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_CHINSH_SP.CHI_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_CHINSH_SP.NSH_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_COLDET_ML.COL"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_COLDET_SP.COL_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_COLDET_SP.DET_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_COLDET_TT.5"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_COLDET_TT.6"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_FLATOR_ML.FLA"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_FLATOR_SP.FLA_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_FLATOR_SP.TOR_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_FLATOR_TT.5"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_FLATOR_TT.6"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_NJDOTT_ML.NJD"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_NJDOTT_SP.NJD_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_NJDOTT_SP.OTT_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_NJDOTT_TT.5"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_NJDOTT_TT.6"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_SJSNYR_ML.SJS"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_SJSNYR_SP.NYR_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_SJSNYR_SP.SJS_1"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NHL_26DEC03_SJSNYR_TT.5"
+  },
+  {
+   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "NIGERIA_PRES_2027.ABUBAKAR"
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "NIGERIA_PRES_2027.AMAECHI"
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "NIGERIA_PRES_2027.KWANKWASO"
@@ -8481,14 +9513,12 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "NIGERIA_PRES_2027.ONOR"
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "NIGERIA_PRES_2027.SOWORE"
@@ -8519,6 +9549,18 @@
   },
   {
    "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "NVDA_EPS_Q4FY2027.2P94"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NVDA_HIT_26DEC.HIGH160"
+  },
+  {
+   "reasons": [
     "no two-sided book"
    ],
    "symbol": "NVDA_HIT_26DEC.LOW144"
@@ -8527,7 +9569,55 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "NVDA_HIT_26NOV30.HIGH160"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NVDA_HIT_26NOV30.HIGH164"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NVDA_HIT_26NOV30.HIGH168"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "NVDA_HIT_26NOV30.HIGH180"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NVDA_HIT_26NOV30.LOW124"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NVDA_HIT_26NOV30.LOW128"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NVDA_HIT_26NOV30.LOW132"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NVDA_HIT_26NOV30.LOW140"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "NVDA_MKTCAP_2026.6_6P5T"
   },
   {
    "reasons": [
@@ -9468,6 +10558,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "ORNN_H200_27JAN_ABOVE.4P00"
@@ -10170,6 +11261,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "OSCARS_DOC_NOM_2027.TUTU"
@@ -10194,6 +11286,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "PANAMA_7D_26DEC31.GE27"
@@ -10209,6 +11302,12 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "PANAMA_7D_26DEC31.GE29"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "PANAMA_WEEK_26NOV30.GE180"
   },
   {
    "reasons": [
@@ -10239,12 +11338,6 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "PAPERTRADE_FDV_1D_ABOVE.50M"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "PERPLEXITY_VAL_26DEC31.GTE_50B"
   },
   {
    "reasons": [
@@ -10385,37 +11478,19 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "PGL_26DEC03_AURNIP_M1ML.AUR"
+   "symbol": "PLTR_HIT_26DEC.HIGH186"
   },
   {
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "PGL_26DEC03_AURNIP_M2ML.AUR"
+   "symbol": "PLTR_HIT_26DEC.LOW138"
   },
   {
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "PGL_26DEC03_AURNIP_SP.AUR_1"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "PGL_26DEC03_AURNIP_SP.NIP_1"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "PGL_26DEC03_AURNIP_TT.2"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "PGL_26DEC03_VITAST_SP.VIT_1"
+   "symbol": "PLTR_HIT_26DEC.LOW174"
   },
   {
    "reasons": [
@@ -10542,12 +11617,6 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "PREDICTFUN_TOKEN_BY.27SEP30"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "PRES_2028_ODDS_26DEC31.RUBIO"
   },
   {
    "reasons": [
@@ -10787,7 +11856,13 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "REVOLUT_VAL_26DEC31.GTE_200B"
+   "symbol": "REVOLUT_VAL_26DEC31.GTE_175B"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "RSA_2048_FACTORED_BY.27JAN31"
   },
   {
    "reasons": [
@@ -10818,12 +11893,6 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "RUS_DOBROPILLIA_BY.27JAN31"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "RUS_ENTER_UKR_26DEC31.KHARKIV"
   },
   {
    "reasons": [
@@ -11021,12 +12090,6 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "SBE_IPO_CAP_2026.50_60B"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
    "symbol": "SBE_IPO_CAP_2026.70_80B"
   },
   {
@@ -11199,50 +12262,43 @@
   },
   {
    "reasons": [
-    "no two-sided book",
-    "no OI, no 24h trades, resolution > 30d out"
+    "no two-sided book"
    ],
    "symbol": "SEN_MAJ_LDR_2027.BARRASSO"
   },
   {
    "reasons": [
-    "no two-sided book",
-    "no OI, no 24h trades, resolution > 30d out"
+    "no two-sided book"
    ],
    "symbol": "SEN_MAJ_LDR_2027.BOOKER"
   },
   {
    "reasons": [
-    "no two-sided book",
-    "no OI, no 24h trades, resolution > 30d out"
+    "no two-sided book"
    ],
    "symbol": "SEN_MAJ_LDR_2027.COTTON"
   },
   {
    "reasons": [
-    "no two-sided book",
-    "no OI, no 24h trades, resolution > 30d out"
+    "no two-sided book"
    ],
    "symbol": "SEN_MAJ_LDR_2027.DAINES"
   },
   {
    "reasons": [
-    "no two-sided book",
-    "no OI, no 24h trades, resolution > 30d out"
+    "no two-sided book"
    ],
    "symbol": "SEN_MAJ_LDR_2027.KELLY"
   },
   {
    "reasons": [
-    "no two-sided book",
-    "no OI, no 24h trades, resolution > 30d out"
+    "no two-sided book"
    ],
    "symbol": "SEN_MAJ_LDR_2027.KLOBUCHAR"
   },
   {
    "reasons": [
-    "no two-sided book",
-    "no OI, no 24h trades, resolution > 30d out"
+    "no two-sided book"
    ],
    "symbol": "SEN_MAJ_LDR_2027.MURRAY"
   },
@@ -11752,6 +12808,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_CLNSHTS.NLEALI"
@@ -11903,7 +12960,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_GLDN.RORSOLINI"
@@ -11929,6 +12985,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_POTS.ADOVBYK"
@@ -11948,7 +13005,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_POTS.CPULISIC"
@@ -11987,7 +13043,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_POTS.KBRUYNE"
@@ -12021,7 +13076,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_POTS.MKEAN"
@@ -12041,7 +13095,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_POTS.RHOJLUND"
@@ -12067,13 +13120,13 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_POTS.SCASTRO"
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "SERIEA_2027_POTS.SGIMENEZ"
@@ -12436,19 +13489,121 @@
    "reasons": [
     "no two-sided book"
    ],
-   "symbol": "SPCX_HIT_26DEC.HIGH145"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "SPCX_HIT_26DEC.HIGH150"
+   "symbol": "SPCX_HIT_26DEC.HIGH160"
   },
   {
    "reasons": [
     "no two-sided book"
    ],
    "symbol": "SPCX_HIT_26DEC.HIGH165"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPCX_HIT_26DEC.LOW100"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPCX_HIT_26DEC.LOW105"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPCX_HIT_26DEC.LOW115"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPCX_HIT_26DEC.LOW130"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPCX_HIT_26DEC.LOW135"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPCX_HIT_26DEC.LOW90"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPCX_HIT_26DEC.LOW95"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.ADELA"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.ASHE"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.BOBBYHELMS"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.ELLALANGLEY"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.JUSTICE"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.PLAYBOICARTI"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.RODRIGO"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.TATEMCRAE"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.TRAVISSCOTT"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US1_26DEC04.WHAM"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US2_26DEC04.ADELA"
   },
   {
    "reasons": [
@@ -12467,6 +13622,18 @@
     "no two-sided book"
    ],
    "symbol": "SPOTIFY_US2_26DEC04.JUSTICE"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US2_26DEC04.PLAYBOICARTI"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "SPOTIFY_US2_26DEC04.RODRIGO"
   },
   {
    "reasons": [
@@ -12500,6 +13667,42 @@
   },
   {
    "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "SUEZ_7D_27JAN31.GE38"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "SUEZ_7D_27JAN31.GE40"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "SUEZ_7D_27JAN31.GE42"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "SUEZ_7D_27JAN31.GE44"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "SUEZ_7D_27JAN31.GE46"
+  },
+  {
+   "reasons": [
+    "no OI, no 24h trades, resolution > 30d out"
+   ],
+   "symbol": "SUEZ_7D_27JAN31.GE48"
+  },
+  {
+   "reasons": [
     "no two-sided book"
    ],
    "symbol": "TAIWAN_LOCAL_PARTY_2026.TPP"
@@ -12509,6 +13712,12 @@
     "no two-sided book"
    ],
    "symbol": "TGA_GOTY_2026.CONTROL_RESONANT"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "TIME_POTY_2026_BY.26DEC31"
   },
   {
    "reasons": [
@@ -12620,7 +13829,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "TOP_OPENING_2026.DUNE"
@@ -12630,6 +13838,12 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "TOP_OPENING_2026.SPIDERMAN"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "TRUMP_APPROVAL_26DEC04.35P0"
   },
   {
    "reasons": [
@@ -12653,6 +13867,18 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "TSLA_HIT_26NOV30.HIGH457P5"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "TSLA_HIT_26NOV30.HIGH465"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "TSLA_HIT_26NOV30.LOW352P5"
   },
   {
@@ -12665,7 +13891,25 @@
    "reasons": [
     "no two-sided book"
    ],
+   "symbol": "TSLA_HIT_26NOV30.LOW367P5"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
    "symbol": "TSLA_HIT_26NOV30.LOW375"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "TSLA_HIT_26NOV30.LOW390"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "TSLA_HIT_26NOV30.LOW420_26DEC03"
   },
   {
    "reasons": [
@@ -12977,6 +14221,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "UCL_2027_GLDN.EBOTHEIM"
@@ -13132,7 +14377,6 @@
   },
   {
    "reasons": [
-    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "UCL_2027_GLDN.LYAMAL"
@@ -13499,6 +14743,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "UCL_2027_R16.PSGERMAIN"
@@ -13517,6 +14762,7 @@
   },
   {
    "reasons": [
+    "no two-sided book",
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "UCL_2027_R16.RMADRID"
@@ -13922,6 +15168,24 @@
   },
   {
    "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "US_CPI_MOM_26NOV.0P4"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "US_CPI_MOM_26NOV.0P5"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "US_CPI_MOM_26NOV.0P6_OR_MORE"
+  },
+  {
+   "reasons": [
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "US_CPI_PEAK_2026_ABOVE.10"
@@ -13949,12 +15213,6 @@
     "no OI, no 24h trades, resolution > 30d out"
    ],
    "symbol": "US_CPI_PEAK_2026_ABOVE.8"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "US_CUBA_MEETING_BY.26OCT31"
   },
   {
    "reasons": [
@@ -14003,12 +15261,6 @@
     "no two-sided book"
    ],
    "symbol": "US_IRAN_LOC_26DEC31.KAZAKHSTAN"
-  },
-  {
-   "reasons": [
-    "no two-sided book"
-   ],
-   "symbol": "US_IRAN_LOC_26DEC31.OTHER"
   },
   {
    "reasons": [
@@ -14087,6 +15339,12 @@
     "no two-sided book"
    ],
    "symbol": "VENEZUELA_LEADER_2026.GRENELL"
+  },
+  {
+   "reasons": [
+    "no two-sided book"
+   ],
+   "symbol": "VENEZUELA_LEADER_2026.HEGSETH"
   },
   {
    "reasons": [
@@ -14331,5 +15589,5 @@
    "symbol": "WTI_ATH_BY.27MAR31"
   }
  ],
- "snapshot_id": "20261203T155132Z"
+ "snapshot_id": "20261204T024510Z"
 }

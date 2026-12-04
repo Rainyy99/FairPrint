@@ -1,11 +1,11 @@
 {
- "desk_realised_pnl": -10705.333900000005,
+ "desk_realised_pnl": -10805.079900000004,
  "note": "Paper PnL is published next to calibration, never instead of it. A bureau that is well-calibrated and slightly losing is succeeding; one that is winning and uncalibrated is lucky.",
  "perps_crowding": {
   "counts": {
    "hit": 0,
    "miss": 0,
-   "pending": 12
+   "pending": 15
   },
   "graded": [
    {
@@ -33,6 +33,12 @@
     "snapshot_id": "20261203T155132Z"
    },
    {
+    "label": "FRAGILE",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T024510Z"
+   },
+   {
     "label": "CROWDED",
     "market_id": "HYPE-PERP",
     "outcome": "pending",
@@ -58,6 +64,12 @@
    },
    {
     "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "label": "CROWDED",
     "market_id": "ZEC-PERP",
     "outcome": "pending",
     "snapshot_id": "20261203T153001Z"
@@ -79,15 +91,155 @@
     "market_id": "ZEC-PERP",
     "outcome": "pending",
     "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T024510Z"
    }
   ],
   "window_hours": 72
  },
  "prediction": {
-  "buckets": [],
-  "graded": [],
-  "mean_brier": null,
-  "n": 0
+  "buckets": [
+   {
+    "bucket": "0.0-0.1",
+    "n": 3,
+    "predicted_mean": 0.0385,
+    "realised_frequency": 0.0
+   },
+   {
+    "bucket": "0.1-0.2",
+    "n": 2,
+    "predicted_mean": 0.16,
+    "realised_frequency": 0.0
+   },
+   {
+    "bucket": "0.5-0.6",
+    "n": 1,
+    "predicted_mean": 0.545,
+    "realised_frequency": 0.0
+   },
+   {
+    "bucket": "0.7-0.8",
+    "n": 1,
+    "predicted_mean": 0.757,
+    "realised_frequency": 1.0
+   },
+   {
+    "bucket": "0.8-0.9",
+    "n": 2,
+    "predicted_mean": 0.839,
+    "realised_frequency": 1.0
+   },
+   {
+    "bucket": "0.9-1.0",
+    "n": 3,
+    "predicted_mean": 0.9580000000000001,
+    "realised_frequency": 1.0
+   }
+  ],
+  "graded": [
+   {
+    "basis": "pascal_mid",
+    "brier": 0.023716000000000008,
+    "fair_price": 0.846,
+    "market_id": "AAPL_HIT_26DEC.LOW344",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T153001Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.059049,
+    "fair_price": 0.757,
+    "market_id": "AAPL_HIT_26NOV30.LOW344",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T153001Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.038025,
+    "fair_price": 0.195,
+    "market_id": "EPL_26DEC03_TOTFUL_ML.FUL",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.29702500000000004,
+    "fair_price": 0.545,
+    "market_id": "EPL_26DEC03_TOTFUL_ML.TOT",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0042250000000000005,
+    "fair_price": 0.065,
+    "market_id": "EPL_26DEC03_TOTFUL_SP.FUL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000361,
+    "fair_price": 0.019,
+    "market_id": "EPL_26DEC03_TOTFUL_SP.FUL_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.015625,
+    "fair_price": 0.125,
+    "market_id": "EPL_26DEC03_TOTFUL_SP.TOT_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.004224999999999993,
+    "fair_price": 0.935,
+    "market_id": "EPL_26DEC03_TOTFUL_TT.0",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.028224000000000013,
+    "fair_price": 0.832,
+    "market_id": "JENSEN_SENATE_26DEC03.IDK",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0011902499999999984,
+    "fair_price": 0.9655,
+    "market_id": "PGL_26DEC03_AURNIP_M2ML.AUR",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T153001Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00099225,
+    "fair_price": 0.0315,
+    "market_id": "PGL_26DEC03_AURNIP_SP.NIP_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T153001Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0007022499999999983,
+    "fair_price": 0.9735,
+    "market_id": "PGL_26DEC03_AURNIP_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T153001Z"
+   }
+  ],
+  "mean_brier": 0.039446645833333335,
+  "n": 12
  },
- "snapshot_id": "20261203T155132Z"
+ "snapshot_id": "20261204T024510Z"
 }
