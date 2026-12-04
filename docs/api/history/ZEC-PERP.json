@@ -97,6 +97,29 @@
    ],
    "score": 55.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "Funding extreme: settled rate +0.00005/h is at the market's own 95th percentile with a 80h same-sign run \u2014 the entire backfilled window; this market's settled funding has not flipped sign in the data the desk holds.",
+    "The venue's own funding prints disagree: settled records say +0.00005/h while /stats/markets prints -0.004669 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Open interest is two-sided (asymmetry 0.18: 13.12 long / 9.16 short).",
+    "Mark and oracle agree (+18 bps).",
+    "The visible book within \u00b12% covers 871% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T02:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "ZEC-PERP",
+   "red_flags": [
+    "Funding extreme: settled rate +0.00005/h is at the market's own 95th percentile with a 80h same-sign run \u2014 the entire backfilled window; this market's settled funding has not flipped sign in the data the desk holds."
+   ],
+   "score": 70.0,
+   "snapshot_id": "20261204T024510Z"
   }
  ]
 }
