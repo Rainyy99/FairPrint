@@ -1,9 +1,11 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Pascal's mark (book too wide to mid) sits 6.8\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Pascal's mark (book too wide to mid) sits 6.7\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
   "Divergence flag arms if this gap survives a second cycle.",
-  "Spread is 47.8\u00a2 wide \u2014 there is no single price here to trust.",
+  "Spread is 47.7\u00a2 wide \u2014 there is no single price here to trust.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "One holder is 100.0% of the listed long side ($18 listed)."
  ],
  "bull_evidence": [
@@ -11,12 +13,14 @@
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 6.849999999999999,
- "fair_price": 0.1755,
+ "divergence_cents": 6.699999999999999,
+ "fair_price": 0.174,
  "fair_price_basis": "polymarket_mirror",
  "label": "MISPRICED",
  "market_id": "US_CUBA_MEETING_BY.26OCT31",
- "red_flags": [],
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0x0f3c108b211e6b1d93ae3475a03bd9e28593f5b29b4f4732623f63f56f6a0d37",
@@ -33,7 +37,7 @@
   "settlement_values_stated": true,
   "source_name": "the governments of the United States and Cuba and a consensus of credible reporting"
  },
- "score": 55.0,
- "snapshot_id": "20261204T024510Z",
+ "score": 30.0,
+ "snapshot_id": "20261206T093309Z",
  "standing_note": null
 }
