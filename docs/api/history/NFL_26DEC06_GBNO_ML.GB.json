@@ -114,6 +114,615 @@
    "red_flags": [],
    "score": 90.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.3% of the listed long side ($1,401 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $4,883 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.3% of the listed long side ($1,400 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $4,883 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.6% of the listed long side ($1,397 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $5,114 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,392 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $5,085 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 86.0% of the listed long side ($1,389 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $5,085 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,392 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $17,940 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,392 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $7,050 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $7,480 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,392 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $7,480 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $7,399 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $7,399 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,454 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,454 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,454 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,397 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,397 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,397 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,387 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,387 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,387 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,253 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,253 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $8,253 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $18,773 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $18,773 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $18,773 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $23,435 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $19,342 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 85.8% of the listed long side ($1,391 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.725).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $13,957 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NFL_26DEC06_GBNO_ML.GB",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
