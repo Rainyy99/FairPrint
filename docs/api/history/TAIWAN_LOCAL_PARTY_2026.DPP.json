@@ -121,6 +121,702 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($143 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.7\u00a2 of the Polymarket mirror (0.064).",
+    "Tight book: 1.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0635,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.5\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($143 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.9\u00a2 of the Polymarket mirror (0.062)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.062,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($143 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.071).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0715,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($143 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.070).",
+    "Tight book: 1.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($143 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.072)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($140 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.091).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0915,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.082)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0815,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($143 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.070)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0695,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.8\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.079)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.079,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.076)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.076,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($144 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.065).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.065,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($144 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.065).",
+    "Tight book: 0.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0645,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.081)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.081,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.076)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0765,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.079)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0785,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.079)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.079,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.6\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.077)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0775,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.076)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0765,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.077)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0775,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.077)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.077,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.078)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.078,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.076)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0765,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.9\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.079)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0785,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.077)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0775,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.077)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0775,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.3\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.081)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0805,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.9\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($142 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.081)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0805,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($143 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.070).",
+    "Tight book: 0.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0695,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 87.0% of the listed short side ($143 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan\u2019s major special municipalities, counties, and cities during these elections) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.070).",
+    "Tight book: 0.5\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0695,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "TAIWAN_LOCAL_PARTY_2026.DPP",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }

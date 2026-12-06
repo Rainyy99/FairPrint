@@ -1,0 +1,613 @@
+{
+ "desk": "prediction",
+ "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $4,664 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $4,607 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $4,911 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $4,586 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $4,586 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 87.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,607 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,631 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,333 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,333 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,333 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,686 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $4,853 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,073 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,958 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $6,794 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $6,794 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $5,724 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $4,637 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $2,903 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $3,239 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $4,319 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $5,061 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $1,063 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $9,415 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "INSUFFICIENT_DATA",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 92.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($23 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.505).",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $9,012 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.505,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($23 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.505).",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $6,989 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.505,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($23 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.505).",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $11,747 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.505,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 62.9% of the listed long side ($62 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.6\u00a2 of the Polymarket mirror (0.505).",
+    "Tight book: 0.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.505,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($422 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.155)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.155,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "SERIEA_26DEC06_LAZATA_ML.LAZ",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed short side ($422 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
+  }
+ ]
+}
