@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Rules name their source (the specified list as published by Google) and state their settlement values.",
-  "Tight book: 0.8\u00a2 spread."
+  "Tight book: 1.6\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.01,
+ "fair_price": 0.015,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "GOOGLE_TOP1_2026.LIONEL_MESSI",
@@ -37,6 +37,6 @@
   "source_name": "the specified list as published by Google"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

@@ -6,7 +6,8 @@
  ],
  "bull_evidence": [
   "Rules name their source (official information from the Federal Reserve (https://www) and state their settlement values.",
-  "Tight book: 0.7\u00a2 spread."
+  "Tight book: 1.2\u00a2 spread.",
+  "The \u00b12% book holds $1,061 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -33,6 +34,6 @@
   "source_name": "official information from the Federal Reserve (https://www"
  },
  "score": 92.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

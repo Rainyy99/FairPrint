@@ -1,17 +1,17 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Spread is 3.1\u00a2 \u2014 the print is a range, not a point.",
-  "One holder is 100.0% of the listed long side ($95 listed)."
+  "One holder is 100.0% of the listed long side ($91 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (PredictionMarketOdds) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.785)."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.755).",
+  "Tight book: 1.1\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.050000000000005596,
- "fair_price": 0.785,
+ "fair_price": 0.755,
  "fair_price_basis": "polymarket_mirror",
  "label": "PRICED-RIGHT",
  "market_id": "FED_ODDS_27JAN_26DEC10.HIKE25BPS",
@@ -32,7 +32,7 @@
   "settlement_values_stated": true,
   "source_name": "PredictionMarketOdds"
  },
- "score": 85.0,
- "snapshot_id": "20261204T024510Z",
+ "score": 90.0,
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Rules name their source (the FOMC\u2019s statement after its meetings:) and state their settlement values.",
-  "Tight book: 0.8\u00a2 spread."
+  "Tight book: 1.5\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.011,
+ "fair_price": 0.0155,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "FED_26SEP_26DEC.HIKE_PAUSE_PAUSE",
@@ -37,6 +37,6 @@
   "source_name": "the FOMC\u2019s statement after its meetings:"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

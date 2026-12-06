@@ -1,21 +1,25 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "Spread is 4.2\u00a2 \u2014 the print is a range, not a point.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Rules name their source (the listed candidate who wins the 2026 Gambian presidential election) and state their settlement values.",
-  "Tight book: 1.1\u00a2 spread."
+  "Rules name their source (the listed candidate who wins the 2026 Gambian presidential election) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.971,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "GAMBIA_PRES_2026.BARROW",
- "red_flags": [],
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0x6f626526b2d0b10ea3e89425d6a044565a2ae4e9944331c84f1ca9e6fc1b9c5d",
@@ -32,7 +36,7 @@
   "settlement_values_stated": true,
   "source_name": "the listed candidate who wins the 2026 Gambian presidential election"
  },
- "score": 92.0,
- "snapshot_id": "20261204T024510Z",
+ "score": 45.0,
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

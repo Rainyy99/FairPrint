@@ -1,18 +1,18 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "One holder is 100.0% of the listed short side ($63 listed)."
+  "One holder is 100.0% of the listed short side ($71 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (a consensus of credible reporting on the winner) and state their settlement values.",
-  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.477).",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.411).",
   "Tight book: 0.8\u00a2 spread.",
-  "The \u00b12% book holds $15,681 on the thin side \u2014 the desk's size can exit at this print."
+  "The \u00b12% book holds $5,035 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.15000000000000013,
- "fair_price": 0.4775,
+ "fair_price": 0.4115,
  "fair_price_basis": "polymarket_mirror",
  "label": "PRICED-RIGHT",
  "market_id": "FRANCE_PRES_2027.LEPEN",
@@ -34,6 +34,6 @@
   "source_name": "a consensus of credible reporting on the winner"
  },
  "score": 90.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }
