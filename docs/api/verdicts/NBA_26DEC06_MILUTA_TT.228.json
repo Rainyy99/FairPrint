@@ -6,7 +6,7 @@
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Tight book: 1.0\u00a2 spread."
+  "Tight book: 1.6\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -32,6 +32,6 @@
   "source_name": "the referenced on-chain Polygon condition itself"
  },
  "score": 92.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

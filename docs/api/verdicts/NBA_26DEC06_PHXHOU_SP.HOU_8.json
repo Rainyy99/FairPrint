@@ -1,0 +1,37 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Tight book: 1.6\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "NBA_26DEC06_PHXHOU_SP.HOU_8",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xc3d66c94d79c9540bbcb7f0644717d3639adf3eb1c03c6fe0acc664d1d0a0745",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "c32ff1081f37f6052a0960e6fca1626ccfe2b16d36a052afd4195c6830ea5ad9",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

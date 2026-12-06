@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (official information from Benjamin Netanyahu and the government of Israel; however) and state their settlement values.",
-  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.008).",
-  "Tight book: 1.4\u00a2 spread."
+  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.011).",
+  "Tight book: 1.9\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.29999999999999993,
- "fair_price": 0.008,
+ "fair_price": 0.0105,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "NETANYAHU_OUT_BY.26DEC06",
@@ -37,6 +37,6 @@
   "source_name": "official information from Benjamin Netanyahu and the government of Israel; however"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

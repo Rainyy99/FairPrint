@@ -13,7 +13,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.07,
+ "fair_price": 0.1,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "NEXT_LEADER_OUT_2026.NONE",
@@ -37,6 +37,6 @@
   "source_name": "a consensus of credible reporting"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

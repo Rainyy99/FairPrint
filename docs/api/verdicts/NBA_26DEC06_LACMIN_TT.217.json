@@ -1,9 +1,7 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $61 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "The \u00b12% book holds only $61 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
@@ -13,13 +11,11 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.495,
- "fair_price_basis": "pascal_mid",
- "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
  "market_id": "NBA_26DEC06_LACMIN_TT.217",
- "red_flags": [
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $61 \u2014 too thin to make an appeal economic."
- ],
+ "red_flags": [],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8",
@@ -35,7 +31,7 @@
   "settlement_values_stated": true,
   "source_name": "the referenced on-chain Polygon condition itself"
  },
- "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "score": 92.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

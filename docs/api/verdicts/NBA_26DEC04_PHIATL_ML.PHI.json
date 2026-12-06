@@ -1,18 +1,18 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "One holder is 100.0% of the listed long side ($9 listed)."
+  "One holder is 84.1% of the listed long side ($79 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.505).",
-  "Tight book: 0.7\u00a2 spread.",
-  "The \u00b12% book holds $2,525 on the thin side \u2014 the desk's size can exit at this print."
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.695).",
+  "Tight book: 1.0\u00a2 spread.",
+  "The \u00b12% book holds $2,943 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.34999999999999476,
- "fair_price": 0.505,
+ "divergence_cents": 0.0,
+ "fair_price": 0.695,
  "fair_price_basis": "polymarket_mirror",
  "label": "PRICED-RIGHT",
  "market_id": "NBA_26DEC04_PHIATL_ML.PHI",
@@ -33,6 +33,6 @@
   "source_name": "the referenced on-chain Polygon condition itself"
  },
  "score": 90.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261205T013305Z",
  "standing_note": null
 }

@@ -1,12 +1,13 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 2.4\u00a2 \u2014 the print is a range, not a point.",
-  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Tight book: 1.0\u00a2 spread."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
@@ -15,8 +16,22 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "NBA_26DEC04_SASDAL_SP.SAS_9",
  "red_flags": [],
- "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x65e7fdd22c3abcf8a8369564b1fc5197f7e0d08d0630be860223be8eafa1591f",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "f5d6d497d32b54c5a4ef6294a6c51a09e4e86fc64a99d139fe4e26223bafe2f8",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261205T033313Z",
  "standing_note": null
 }

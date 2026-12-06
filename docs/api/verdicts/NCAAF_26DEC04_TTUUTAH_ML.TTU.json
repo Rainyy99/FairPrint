@@ -1,22 +1,37 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Pascal's mid sits 3.5\u00a2 from the Polymarket mirror.",
+  "Spread is 3.4\u00a2 \u2014 the print is a range, not a point.",
+  "One holder is 100.0% of the listed long side ($1 listed)."
  ],
  "bull_evidence": [
-  "Tight book: 1.4\u00a2 spread."
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 3.500000000000003,
+ "fair_price": 0.695,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
  "market_id": "NCAAF_26DEC04_TTUUTAH_ML.TTU",
  "red_flags": [],
- "rules_screen": null,
- "score": 87.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x2375119fb994685c52db8574c2a3fc2031132260016183812335f3b44e57ff32",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "e20e2e3826c6098752f9869ecdde7572309cbeb01deadc70418f95088238dbce",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 77.0,
+ "snapshot_id": "20261205T033313Z",
  "standing_note": null
 }

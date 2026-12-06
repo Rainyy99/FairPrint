@@ -1,23 +1,37 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "The \u00b12% book holds only $90 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed long side ($35 listed)."
  ],
  "bull_evidence": [
-  "Tight book: 1.4\u00a2 spread."
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.545).",
+  "Tight book: 1.9\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 0.45000000000000595,
+ "fair_price": 0.545,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
  "market_id": "NBA_26DEC04_SASDAL_SP.SAS_10",
  "red_flags": [],
- "rules_screen": null,
- "score": 77.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xd9d96328eb699199c8d71a87ce955de27d98bb99db4e3df172c9120871a6a4a9",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "124cdbe587effe053248ff41381115916860ee1167f95c30eb9eba2c0e29eeb4",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261205T033313Z",
  "standing_note": null
 }

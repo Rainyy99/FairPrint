@@ -1,25 +1,21 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $19 \u2014 too thin to make an appeal economic.",
-  "The \u00b12% book holds only $19 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 78.2% of the listed long side ($164 listed)."
+  "One holder is 78.2% of the listed long side ($165 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.605).",
-  "Tight book: 1.0\u00a2 spread."
+  "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.605).",
+  "Tight book: 0.5\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.20000000000000018,
+ "divergence_cents": 0.44999999999999485,
  "fair_price": 0.605,
  "fair_price_basis": "polymarket_mirror",
- "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "label": "PRICED-RIGHT",
  "market_id": "NBA_26DEC07_GSWNOP_ML.GSW",
- "red_flags": [
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $19 \u2014 too thin to make an appeal economic."
- ],
+ "red_flags": [],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0x8ab6b2b677fd2370d0110aa326d02abb27d30962dd344ff2004f058d2219f827",
@@ -35,7 +31,7 @@
   "settlement_values_stated": true,
   "source_name": "the referenced on-chain Polygon condition itself"
  },
- "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "score": 90.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

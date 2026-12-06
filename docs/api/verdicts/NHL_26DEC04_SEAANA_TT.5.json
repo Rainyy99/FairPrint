@@ -1,12 +1,14 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 3.4\u00a2 \u2014 the print is a range, not a point.",
-  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Spread is 5.0\u00a2 \u2014 the print is a range, not a point.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "The \u00b12% book holds $1,517 on the thin side \u2014 the desk's size can exit at this print."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
@@ -15,8 +17,22 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "NHL_26DEC04_SEAANA_TT.5",
  "red_flags": [],
- "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x6abc5f05331db953f336d30f72c3c34f0f1be0b772b0e05f754935b270f02d0d",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "8ff0737560af8fcbfe1220a1ffa7f3f64a9447340fd33f8b11d3e20fba8e6c20",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 87.0,
+ "snapshot_id": "20261205T033313Z",
  "standing_note": null
 }
