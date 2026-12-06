@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.09,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "LIGUE1_26DEC05_STRLOR_SP.STR_2",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xd43fd32612a06b712756da2a6bfa2a9d6b37d443072e3016402c295b854375fc",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "3600ddebbff00a0826d9ba10efd9a8f86955035846b8decb8fd65ef33fba9e6f",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261205T193308Z",
+ "standing_note": null
+}

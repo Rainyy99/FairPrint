@@ -1,22 +1,22 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Concentrated OI: one holder is 100.0% of the listed short side ($121 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 100.0% of the listed short side ($123 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (official information published by LaLiga; a consensus of credible reporting may also be used) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.785).",
-  "Tight book: 1.0\u00a2 spread."
+  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.785).",
+  "Tight book: 1.6\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.0,
+ "divergence_cents": 0.30000000000000027,
  "fair_price": 0.785,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "LALIGA_2027_CHAMP.BAR",
  "red_flags": [
-  "Concentrated OI: one holder is 100.0% of the listed short side ($121 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 100.0% of the listed short side ($123 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -35,6 +35,6 @@
   "source_name": "official information published by LaLiga; a consensus of credible reporting may also be used"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

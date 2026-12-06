@@ -1,12 +1,13 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "Spread is 4.9\u00a2 \u2014 the print is a range, not a point.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 1.4\u00a2 spread.",
-  "The \u00b12% book holds $1,425 on the thin side \u2014 the desk's size can exit at this print."
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "The \u00b12% book holds $5,303 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -16,8 +17,22 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "LALIGA_26DEC05_BARCEL_SP.BAR_1",
  "red_flags": [],
- "rules_screen": null,
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x8d4c3778f81240bf3c060b32ae2b870b0a31379d068f3e7d43a443ff7e4ac383",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "0b087ae43da8fd57d1a0ab84bc695cbb8232b23a49e4e0db03c35f202eb2495d",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
  "score": 87.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261205T213300Z",
  "standing_note": null
 }

@@ -6,8 +6,7 @@
  ],
  "bull_evidence": [
   "Rules name their source (official information from the governments and militaries of Israel and Iran and credible reporting) and state their settlement values.",
-  "Tight book: 1.0\u00a2 spread.",
-  "The \u00b12% book holds $4,539 on the thin side \u2014 the desk's size can exit at this print."
+  "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -34,6 +33,6 @@
   "source_name": "official information from the governments and militaries of Israel and Iran and credible reporting"
  },
  "score": 92.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

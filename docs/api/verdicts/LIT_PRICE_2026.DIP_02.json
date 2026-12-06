@@ -2,25 +2,25 @@
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Pascal's mark (book too wide to mid) sits 29.0\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
-  "Mirror divergence sustained: 29.0\u00a2 now, 23.5\u00a2 last cycle.",
-  "Spread is 50.2\u00a2 wide \u2014 there is no single price here to trust.",
+  "Pascal's mark (book too wide to mid) sits 25.0\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+  "Mirror divergence sustained: 25.0\u00a2 now, 25.5\u00a2 last cycle.",
+  "Spread is 32.0\u00a2 wide \u2014 there is no single price here to trust.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed long side ($36 listed)."
+  "One holder is 100.0% of the listed long side ($29 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (Lighter) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 29.000000000000004,
- "fair_price": 0.39,
+ "divergence_cents": 25.000000000000007,
+ "fair_price": 0.43,
  "fair_price_basis": "polymarket_mirror",
  "label": "MISPRICED",
  "market_id": "LIT_PRICE_2026.DIP_02",
  "red_flags": [
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Mirror divergence sustained: 29.0\u00a2 now, 23.5\u00a2 last cycle."
+  "Mirror divergence sustained: 25.0\u00a2 now, 25.5\u00a2 last cycle."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -39,6 +39,6 @@
   "source_name": "Lighter"
  },
  "score": 30.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261204T213313Z",
  "standing_note": null
 }

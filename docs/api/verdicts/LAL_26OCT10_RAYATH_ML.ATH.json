@@ -12,7 +12,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.48,
+ "fair_price": 0.47,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "LAL_26OCT10_RAYATH_ML.ATH",
@@ -35,6 +35,6 @@
   "source_name": "the official statistics of the event as recognized by the governing body or event organizers"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

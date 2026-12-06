@@ -1,21 +1,41 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 54.8\u00a2 wide \u2014 there is no single price here to trust.",
+  "Spread is 49.0\u00a2 wide \u2014 there is no single price here to trust.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (Pyth \u2014 specifically) and state their settlement values."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.646,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "MSFT_HIT_26NOV30.LOW457P5",
- "red_flags": [],
- "rules_screen": null,
- "score": 67.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xcde6e493faebf54cfb6a90f0d03ecc83e7afbd5522725b77e96b05f48228b57f",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "cc32436830af1d60551e1951c990d65f480fc348fcb15047c7eca67e421293e4",
+  "settlement_values_stated": true,
+  "source_name": "Pyth \u2014 specifically"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261204T093305Z",
  "standing_note": null
 }

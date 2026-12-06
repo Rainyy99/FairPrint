@@ -1,0 +1,37 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (IMF PortWatch) and state their settlement values.",
+  "Tight book: 0.5\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "MALACCA_7D_26DEC31.GE180",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x45d0e11b3126aa6384f53cba7f36a4dda545eb273ad13ef3519d4184c6d67bf9",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "f4fe18d848682c5217e5cc5b2eb8ae57d9a99976375611fed102f549682492cf",
+  "settlement_values_stated": true,
+  "source_name": "IMF PortWatch"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

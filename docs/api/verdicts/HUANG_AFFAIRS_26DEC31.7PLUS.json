@@ -13,7 +13,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.025,
+ "fair_price": 0.024,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "HUANG_AFFAIRS_26DEC31.7PLUS",
@@ -37,6 +37,6 @@
   "source_name": "reporting from the qualifying outlets; for acknowledgments"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

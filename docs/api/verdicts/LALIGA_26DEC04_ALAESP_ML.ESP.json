@@ -1,23 +1,42 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Pascal's mid sits 6.0\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+  "Divergence flag arms if this gap survives a second cycle.",
+  "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "One holder is 100.0% of the listed long side ($4 listed)."
  ],
  "bull_evidence": [
-  "Tight book: 1.0\u00a2 spread."
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 6.0,
+ "fair_price": 0.175,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
  "market_id": "LALIGA_26DEC04_ALAESP_ML.ESP",
- "red_flags": [],
- "rules_screen": null,
- "score": 77.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x25feafb660a732fbc35aa69a910de98a8a939cfe81cdb680ccaa79ede74df7ad",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "80accccf9850aeeef98c626238a4337c27c1ead5b1191f8e8f8bd9a569dfa5f2",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261204T213313Z",
  "standing_note": null
 }

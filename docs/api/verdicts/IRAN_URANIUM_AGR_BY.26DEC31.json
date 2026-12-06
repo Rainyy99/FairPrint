@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (a consensus of credible reporting) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.021).",
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.020).",
   "Tight book: 1.4\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.050000000000000044,
- "fair_price": 0.0205,
+ "divergence_cents": 0.10000000000000009,
+ "fair_price": 0.02,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "IRAN_URANIUM_AGR_BY.26DEC31",
@@ -37,6 +37,6 @@
   "source_name": "a consensus of credible reporting"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

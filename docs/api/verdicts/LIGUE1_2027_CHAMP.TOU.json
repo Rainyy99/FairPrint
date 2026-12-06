@@ -4,24 +4,24 @@
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "Concentrated OI: one holder is 100.0% of the listed short side ($995 listed) \u2014 a settlement-relevant share in one hand.",
-  "Dust-priced certainty: the print is 0.5\u00a2 with resolution 178 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Dust-priced certainty: the print is 0.5\u00a2 with resolution 177 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "bull_evidence": [
   "Rules name their source (official information published by Ligue 1; a consensus of credible reporting may also be used) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.004).",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.005).",
   "Tight book: 0.8\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.04999999999999996,
- "fair_price": 0.0045,
+ "divergence_cents": 8.673617379884035e-17,
+ "fair_price": 0.005,
  "fair_price_basis": "polymarket_mirror",
  "label": "MISPRICED",
  "market_id": "LIGUE1_2027_CHAMP.TOU",
  "red_flags": [
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Concentrated OI: one holder is 100.0% of the listed short side ($995 listed) \u2014 a settlement-relevant share in one hand.",
-  "Dust-priced certainty: the print is 0.5\u00a2 with resolution 178 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Dust-priced certainty: the print is 0.5\u00a2 with resolution 177 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -40,6 +40,6 @@
   "source_name": "official information published by Ligue 1; a consensus of credible reporting may also be used"
  },
  "score": 48.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261205T053307Z",
  "standing_note": null
 }

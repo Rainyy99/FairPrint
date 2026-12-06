@@ -2,18 +2,18 @@
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Spread is 2.9\u00a2 \u2014 the print is a range, not a point.",
+  "Spread is 2.7\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "Concentrated OI: one holder is 100.0% of the listed short side ($215 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (a consensus of credible reporting) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.018)."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.017)."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.05000000000000039,
- "fair_price": 0.018,
+ "divergence_cents": 0.050000000000000044,
+ "fair_price": 0.017,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "IPOS_BEFORE_2027.CANVA",
@@ -38,6 +38,6 @@
   "source_name": "a consensus of credible reporting"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }
