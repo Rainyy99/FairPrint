@@ -1,8 +1,10 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 4.8\u00a2 \u2014 the print is a range, not a point.",
+  "Spread is 4.1\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
@@ -10,13 +12,32 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.0735,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNRESOLVABLE",
  "market_id": "US_LAWS_2026.DEFIANCE",
- "red_flags": [],
- "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": "0x8d7b8e6341406de4021802ba1bd445b62bafb226130c38c5f08f2346e4815883",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "de9a862ddb396f8c675a75da7badbfd35ae8ede5b90c6fe26f170a48cdcbeeb5",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

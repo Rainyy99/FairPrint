@@ -1,22 +1,42 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+  "Spread is 3.1\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (the BLS Consumer Price Index report released for November 2026 (https://www) and state their settlement values."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.2455,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "US_CPI_MOM_26NOV.NEG0P2",
- "red_flags": [],
- "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x2e8547217f1febf99c7d086b5d520d00bea07ac4c43a854e99f0d16df36ba9fd",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "69dbf1eb5fa979a7944a25ed0fcd569d1a0fdda100dbc1d64d8a4972e1f4b771",
+  "settlement_values_stated": true,
+  "source_name": "the BLS Consumer Price Index report released for November 2026 (https://www"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.011).",
-  "Tight book: 0.6\u00a2 spread."
+  "Tight book: 0.8\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.25000000000000006,
- "fair_price": 0.0105,
+ "divergence_cents": 0.29999999999999993,
+ "fair_price": 0.011,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNRESOLVABLE",
  "market_id": "UKR_RETAKE_CRIMEA_BY.26DEC31",
@@ -39,6 +39,6 @@
   "source_name": null
  },
  "score": 30.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

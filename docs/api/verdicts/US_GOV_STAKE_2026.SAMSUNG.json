@@ -1,6 +1,8 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
   "Spread is 4.6\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
@@ -10,13 +12,32 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.027000000000000003,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNRESOLVABLE",
  "market_id": "US_GOV_STAKE_2026.SAMSUNG",
- "red_flags": [],
- "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": "0xbabf4d97e342229baf65bfb0d7127c09a5bec0d76a7beb49bc47b1d9cf5c4091",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "4ca43c08ae8485f8e3af23923707e3d760e4553da1707fa01beba99dacf31fae",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

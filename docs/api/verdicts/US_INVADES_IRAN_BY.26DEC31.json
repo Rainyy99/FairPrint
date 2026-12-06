@@ -3,23 +3,23 @@
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "Concentrated OI: one holder is 100.0% of the listed short side ($232 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 100.0% of the listed short side ($205 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (a consensus of credible sources) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.032).",
-  "Tight book: 0.6\u00a2 spread."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.045).",
+  "Tight book: 0.8\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.050000000000000044,
- "fair_price": 0.0315,
+ "fair_price": 0.0455,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "US_INVADES_IRAN_BY.26DEC31",
  "red_flags": [
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Concentrated OI: one holder is 100.0% of the listed short side ($232 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 100.0% of the listed short side ($205 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -38,6 +38,6 @@
   "source_name": "a consensus of credible sources"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

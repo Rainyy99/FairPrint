@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (official information from the United States government and military, including the U) and state their settlement values.",
+  "Tight book: 0.5\u00a2 spread.",
+  "The \u00b12% book holds $5,121 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "US_CVN_CENTCOM_26DEC31.2",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xbbe96ea0ff8ee7913e9e07af353f1868805994765b86bee132fb4fcacb736659",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "7e761e114d6a0a3bff48ce9cc62dbe38deaa904156a5348bb5ed9d5e8719b637",
+  "settlement_values_stated": true,
+  "source_name": "official information from the United States government and military, including the U"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

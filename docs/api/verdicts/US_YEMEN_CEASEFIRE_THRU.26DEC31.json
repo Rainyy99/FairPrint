@@ -1,12 +1,13 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 1.0\u00a2 spread.",
-  "The \u00b12% book holds $2,895 on the thin side \u2014 the desk's size can exit at this print."
+  "Rules name their source (official information from the governments and militaries of the United States and Yemen and a consensus of credible reporting) and state their settlement values.",
+  "Tight book: 1.2\u00a2 spread.",
+  "The \u00b12% book holds $4,938 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -16,8 +17,23 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "US_YEMEN_CEASEFIRE_THRU.26DEC31",
  "red_flags": [],
- "rules_screen": null,
- "score": 87.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xd54082ec1ec87277e6053579dc864010cab2dad72a465fd81b8354393c0d54ae",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "376f83a347d31f9beffcbdfe6d12b9342e4e30c3c00298d0dec9b5358eb33128",
+  "settlement_values_stated": true,
+  "source_name": "official information from the governments and militaries of the United States and Yemen and a consensus of credible reporting"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

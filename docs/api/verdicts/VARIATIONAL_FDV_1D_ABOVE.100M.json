@@ -1,25 +1,24 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Concentrated OI: one holder is 93.0% of the listed long side ($2,331 listed) \u2014 a settlement-relevant share in one hand.",
-  "Dust-priced certainty: the print is 97.4\u00a2 with resolution 393 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Concentrated OI: one holder is 93.0% of the listed long side ($2,336 listed) \u2014 a settlement-relevant share in one hand.",
+  "Dust-priced certainty: the print is 97.6\u00a2 with resolution 391 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "bull_evidence": [
   "Rules name their source (the most liquid price source available) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.975).",
-  "Tight book: 1.7\u00a2 spread.",
-  "The \u00b12% book holds $2,136 on the thin side \u2014 the desk's size can exit at this print."
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.976).",
+  "Tight book: 1.7\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.050000000000005596,
- "fair_price": 0.975,
+ "divergence_cents": 0.04999999999999449,
+ "fair_price": 0.976,
  "fair_price_basis": "polymarket_mirror",
  "label": "MISPRICED",
  "market_id": "VARIATIONAL_FDV_1D_ABOVE.100M",
  "red_flags": [
-  "Concentrated OI: one holder is 93.0% of the listed long side ($2,331 listed) \u2014 a settlement-relevant share in one hand.",
-  "Dust-priced certainty: the print is 97.4\u00a2 with resolution 393 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Concentrated OI: one holder is 93.0% of the listed long side ($2,336 listed) \u2014 a settlement-relevant share in one hand.",
+  "Dust-priced certainty: the print is 97.6\u00a2 with resolution 391 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -38,6 +37,6 @@
   "source_name": "the most liquid price source available"
  },
  "score": 65.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }
