@@ -1,21 +1,23 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+  "Concentrated OI: one holder is 100.0% of the listed short side ($235 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Tight book: 1.0\u00a2 spread."
+  "Pascal's mid is within 1.0\u00a2 of the Polymarket mirror (0.775)."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 1.0000000000000009,
+ "fair_price": 0.775,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "EPL_26DEC05_BREMCI_ML.MCI",
- "red_flags": [],
+ "red_flags": [
+  "Concentrated OI: one holder is 100.0% of the listed short side ($235 listed) \u2014 a settlement-relevant share in one hand."
+ ],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0x5c8415149fef705a2c884d7e40ab73a1933c8f554fa30fccb22719b76f538899",
@@ -31,7 +33,7 @@
   "settlement_values_stated": true,
   "source_name": "the referenced on-chain Polygon condition itself"
  },
- "score": 92.0,
- "snapshot_id": "20261204T024510Z",
+ "score": 45.0,
+ "snapshot_id": "20261205T213300Z",
  "standing_note": null
 }

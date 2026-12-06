@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Tight book: 0.9\u00a2 spread."
+  "Tight book: 1.5\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.014499999999999999,
+ "fair_price": 0.0355,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "EPL_26DEC06_NEWSUN_SP.SUN_2",
@@ -36,6 +36,6 @@
   "source_name": "the referenced on-chain Polygon condition itself"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

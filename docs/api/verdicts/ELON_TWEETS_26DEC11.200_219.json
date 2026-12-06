@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Rules name their source (the 'Post Counter' figure for posts found at https://xtracker) and state their settlement values.",
-  "Tight book: 1.3\u00a2 spread."
+  "Tight book: 0.9\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.0115,
+ "fair_price": 0.010499999999999999,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "ELON_TWEETS_26DEC11.200_219",
@@ -37,6 +37,6 @@
   "source_name": "the 'Post Counter' figure for posts found at https://xtracker"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

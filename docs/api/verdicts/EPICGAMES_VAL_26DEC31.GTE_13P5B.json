@@ -13,7 +13,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.2575,
+ "fair_price": 0.2725,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
@@ -37,6 +37,6 @@
   "source_name": "NPM data published at https://fe"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

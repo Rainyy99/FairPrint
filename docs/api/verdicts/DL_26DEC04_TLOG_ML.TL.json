@@ -1,0 +1,43 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Pascal's mid sits 8.4\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+  "Divergence flag arms if this gap survives a second cycle.",
+  "Spread is 3.8\u00a2 \u2014 the print is a range, not a point.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 100.0% of the listed long side ($419 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 8.400000000000002,
+ "fair_price": 0.335,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "MISPRICED",
+ "market_id": "DL_26DEC04_TLOG_ML.TL",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Concentrated OI: one holder is 100.0% of the listed long side ($419 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x016e676cf13746d5612e086eb1aa25dfe5000000000000000000000000000000",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "f826bf7a321ed41755d1021c9e1faa3bdc8b9c4073b6a86e8f6e169d982e54a4",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 40.0,
+ "snapshot_id": "20261204T173350Z",
+ "standing_note": null
+}

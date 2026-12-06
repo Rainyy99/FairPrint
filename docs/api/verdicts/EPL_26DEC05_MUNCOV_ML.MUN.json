@@ -1,20 +1,20 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "One holder is 100.0% of the listed long side ($74 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Tight book: 1.0\u00a2 spread.",
-  "The \u00b12% book holds $3,420 on the thin side \u2014 the desk's size can exit at this print."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.987).",
+  "Tight book: 0.9\u00a2 spread.",
+  "The \u00b12% book holds $9,773 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 0.14999999999999458,
+ "fair_price": 0.987,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
  "market_id": "EPL_26DEC05_MUNCOV_ML.MUN",
  "red_flags": [],
  "rules_screen": {
@@ -32,7 +32,7 @@
   "settlement_values_stated": true,
   "source_name": "the referenced on-chain Polygon condition itself"
  },
- "score": 92.0,
- "snapshot_id": "20261204T024510Z",
+ "score": 90.0,
+ "snapshot_id": "20261205T173307Z",
  "standing_note": null
 }

@@ -6,8 +6,8 @@
  ],
  "bull_evidence": [
   "Rules name their source (the FOMC\u2019s statement after its meetings:) and state their settlement values.",
-  "Tight book: 1.2\u00a2 spread.",
-  "The \u00b12% book holds $15,125 on the thin side \u2014 the desk's size can exit at this print."
+  "Tight book: 1.1\u00a2 spread.",
+  "The \u00b12% book holds $13,452 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -34,6 +34,6 @@
   "source_name": "the FOMC\u2019s statement after its meetings:"
  },
  "score": 92.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

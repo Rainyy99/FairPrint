@@ -13,8 +13,8 @@
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.0499999999999997,
- "fair_price": 0.0275,
+ "divergence_cents": 3.469446951953614e-16,
+ "fair_price": 0.028,
  "fair_price_basis": "polymarket_mirror",
  "label": "MISPRICED",
  "market_id": "EPL_2027_CHAMP.BHA",
@@ -40,6 +40,6 @@
   "source_name": "official information published by English Premier League; a consensus of credible reporting may also be used"
  },
  "score": 48.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

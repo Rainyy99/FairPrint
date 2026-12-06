@@ -1,10 +1,8 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 2.4\u00a2 \u2014 the print is a range, not a point.",
-  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
@@ -13,13 +11,11 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.58,
- "fair_price_basis": "pascal_mid",
- "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
  "market_id": "EPL_26DEC05_BOUHUL_TT.2",
- "red_flags": [
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
- ],
+ "red_flags": [],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0x6c3b8364f98a50fcf8380697e851a6e4db587133d0f53473baa23e08c03f4187",
@@ -35,7 +31,7 @@
   "settlement_values_stated": true,
   "source_name": "the referenced on-chain Polygon condition itself"
  },
- "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "score": 87.0,
+ "snapshot_id": "20261205T153323Z",
  "standing_note": null
 }

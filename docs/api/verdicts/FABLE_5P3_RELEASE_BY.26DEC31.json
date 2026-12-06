@@ -13,7 +13,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.11499999999999999,
+ "fair_price": 0.10500000000000001,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "FABLE_5P3_RELEASE_BY.26DEC31",
@@ -37,6 +37,6 @@
   "source_name": "official information from Anthropic"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

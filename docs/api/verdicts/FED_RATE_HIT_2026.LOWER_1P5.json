@@ -1,9 +1,7 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
@@ -13,13 +11,11 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.006500000000000001,
- "fair_price_basis": "pascal_mid",
- "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
  "market_id": "FED_RATE_HIT_2026.LOWER_1P5",
- "red_flags": [
-  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
- ],
+ "red_flags": [],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0xe8a621e745e7f05a582102109b45bb0fb23ce5d90848d977f75172eca041d448",
@@ -36,7 +32,7 @@
   "settlement_values_stated": true,
   "source_name": "the official website of the Federal Reserve at:"
  },
- "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "score": 92.0,
+ "snapshot_id": "20261205T033313Z",
  "standing_note": null
 }
