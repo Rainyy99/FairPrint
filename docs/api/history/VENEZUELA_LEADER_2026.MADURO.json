@@ -116,6 +116,673 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 90.5% of the listed long side ($324 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.931).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $2,579 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9315,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 90.5% of the listed long side ($324 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 90.5% of the listed long side ($324 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.930).",
+    "Tight book: 0.4\u00a2 spread.",
+    "The \u00b12% book holds $5,012 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9305,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 90.5% of the listed long side ($324 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 90.5% of the listed long side ($322 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.926).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $17,355 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9265,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 90.5% of the listed long side ($322 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 90.5% of the listed long side ($323 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.929).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $10,364 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9295,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 90.5% of the listed long side ($323 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 90.5% of the listed long side ($321 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.923).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $12,749 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9235,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 90.5% of the listed long side ($321 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 90.5% of the listed long side ($323 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.929).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $11,472 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9295,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 90.5% of the listed long side ($323 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 90.5% of the listed long side ($325 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.933).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $15,084 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9335,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 90.5% of the listed long side ($325 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 90.5% of the listed long side ($325 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.934).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $17,438 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9345,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 90.5% of the listed long side ($325 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($350 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.939).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $27,928 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.939,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($350 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($351 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.941).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $20,259 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.941,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($351 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($350 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.937).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $21,370 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.937,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($350 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.946).",
+    "Tight book: 0.3\u00a2 spread.",
+    "The \u00b12% book holds $13,524 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9455,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.945).",
+    "Tight book: 0.4\u00a2 spread.",
+    "The \u00b12% book holds $16,638 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.945,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.946).",
+    "Tight book: 0.3\u00a2 spread.",
+    "The \u00b12% book holds $14,339 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9455,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.945).",
+    "Tight book: 0.4\u00a2 spread.",
+    "The \u00b12% book holds $9,101 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.945,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.946).",
+    "Tight book: 0.3\u00a2 spread.",
+    "The \u00b12% book holds $7,229 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.946,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.946).",
+    "Tight book: 0.2\u00a2 spread.",
+    "The \u00b12% book holds $7,211 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9455,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($351 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.939).",
+    "Tight book: 1.1\u00a2 spread.",
+    "The \u00b12% book holds $4,291 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9385,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($351 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($350 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.938).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $4,919 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9375,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($350 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($351 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.942).",
+    "Tight book: 0.3\u00a2 spread.",
+    "The \u00b12% book holds $6,708 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9415,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($351 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($353 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.949).",
+    "Tight book: 0.1\u00a2 spread.",
+    "The \u00b12% book holds $3,386 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.949,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($353 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.946).",
+    "Tight book: 0.4\u00a2 spread.",
+    "The \u00b12% book holds $10,199 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.946,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.948).",
+    "Tight book: 0.2\u00a2 spread.",
+    "The \u00b12% book holds $8,421 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9475,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.2% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.950).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $11,830 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9495,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.951).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $14,754 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9505,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.950).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $10,423 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.95,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.7% of the listed long side ($379 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.949).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $12,569 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9485,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.7% of the listed long side ($379 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.948).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $12,812 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.948,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from the U) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.948).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $9,947 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.948,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "VENEZUELA_LEADER_2026.MADURO",
+   "red_flags": [
+    "Concentrated OI: one holder is 91.7% of the listed long side ($378 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
