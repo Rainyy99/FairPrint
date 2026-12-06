@@ -116,6 +116,650 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($109,017 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.943).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $72,339 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9425,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($109,017 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($108,554 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.939).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $50,312 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9385,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($108,554 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($108,554 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.939).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $96,062 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9385,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($108,554 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.962).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $56,360 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9615,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.967).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $143,588 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9665,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.962).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $64,465 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9615,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.962).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $103,970 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9615,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,446 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.964).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $155,154 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9635,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,446 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,562 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.965).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $193,598 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9645,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,562 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,562 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.965).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $140,816 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9645,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,562 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,851 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.968).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $144,155 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9675,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,851 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,851 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.968).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $126,082 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9675,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,851 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.967).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $145,459 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9665,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.966).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $164,325 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9655,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,620 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.965).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $144,624 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.965,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,620 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.966).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $123,770 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9655,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.966).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $144,137 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9655,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.966).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $140,518 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9655,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.966).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $106,353 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9655,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,677 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.967).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $163,884 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9665,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.967).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $149,817 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9665,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.967).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $147,067 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9665,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,735 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,851 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.968).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $193,394 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9675,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($111,851 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,140 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.971).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $192,918 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,140 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,198 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.971).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $187,809 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,198 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,024 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.969).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $159,247 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.969,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,024 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,198 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.971).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $173,003 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,198 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,256 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the FOMC statement for the Dec 8-9) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.971).",
+    "Tight book: 0.5\u00a2 spread.",
+    "The \u00b12% book holds $160,830 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.971,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "FED_DECISION_26DEC.HIKE_25BPS",
+   "red_flags": [
+    "Concentrated OI: one holder is 96.5% of the listed long side ($112,256 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }

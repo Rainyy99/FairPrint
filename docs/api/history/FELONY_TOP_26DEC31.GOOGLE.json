@@ -75,6 +75,126 @@
    ],
    "score": 30.0,
    "snapshot_id": "20261203T155132Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Spread is 8.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.053,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "FELONY_TOP_26DEC31.GOOGLE",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Spread is 7.5\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0385,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "FELONY_TOP_26DEC31.GOOGLE",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Spread is 7.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.037,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "FELONY_TOP_26DEC31.GOOGLE",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Spread is 7.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.037,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "FELONY_TOP_26DEC31.GOOGLE",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Spread is 7.3\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0375,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "FELONY_TOP_26DEC31.GOOGLE",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Spread is 7.3\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0375,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "FELONY_TOP_26DEC31.GOOGLE",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }

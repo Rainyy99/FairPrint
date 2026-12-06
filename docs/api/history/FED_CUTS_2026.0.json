@@ -106,6 +106,614 @@
    "red_flags": [],
    "score": 90.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($55 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.995).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $1,820 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9945,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($55 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.995).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $22,565 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.995,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($55 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.992).",
+    "Tight book: 1.2\u00a2 spread.",
+    "The \u00b12% book holds $44,877 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.992,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.994).",
+    "Tight book: 0.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.994,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.993).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $50,030 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9925,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.993).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $41,553 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9925,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.992).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $41,984 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.992,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.992).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $43,293 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9915,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.991).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $32,095 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.991,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.991).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $39,353 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.991,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.991).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $38,076 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.991,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.991).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $37,364 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.991,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.991).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $38,540 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.991,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.991).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $41,549 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.991,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.991).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $41,270 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9905,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.990).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $20,030 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.99,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.990).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $29,214 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.99,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.989).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $12,028 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9885,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.988).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $27,632 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9875,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.988).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $50,859 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9875,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.987).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $29,287 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.987,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.987).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $43,080 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9865,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.988).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $29,194 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9875,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.990).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $30,828 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.99,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.990).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $15,479 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9895,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.990).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $25,017 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9895,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.991).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $30,596 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.991,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.989).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $32,779 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.989,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 63.6% of the listed long side ($54 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (FOMC statements for the meetings on the official FOMC calendar (https://www) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.990).",
+    "Tight book: 1.1\u00a2 spread.",
+    "The \u00b12% book holds $26,155 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9895,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "FED_CUTS_2026.0",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
