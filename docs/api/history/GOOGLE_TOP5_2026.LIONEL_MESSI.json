@@ -128,6 +128,709 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 24.2\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($58 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.309)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.309,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 24.2\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($58 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.309)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.309,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 19.7\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($48 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.253)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 8.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($41 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.215)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2155,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 6.4\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($39 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.203)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.203,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 7.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($38 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.204)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.204,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 9.8\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($28 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.148)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1485,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 12.6\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($26 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.136)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1355,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 6.8\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($34 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.183)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.183,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 10.9\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($27 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.142)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.142,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mark (book too wide to mid) sits 16.9\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Divergence flag arms if this gap survives a second cycle.",
+    "Spread is 80.9\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($94 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3735,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mark (book too wide to mid) sits 11.2\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 11.2\u00a2 now, 16.9\u00a2 last cycle.",
+    "Spread is 38.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($58 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3165,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 11.2\u00a2 now, 16.9\u00a2 last cycle."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mark (book too wide to mid) sits 12.4\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 12.4\u00a2 now, 11.2\u00a2 last cycle.",
+    "Spread is 35.4\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($53 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3285,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 12.4\u00a2 now, 11.2\u00a2 last cycle."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mark (book too wide to mid) sits 13.3\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+    "Mirror divergence sustained: 13.3\u00a2 now, 12.4\u00a2 last cycle.",
+    "Spread is 79.3\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($94 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.337,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Mirror divergence sustained: 13.3\u00a2 now, 12.4\u00a2 last cycle."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 21.4\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($58 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.306)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.306,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 21.5\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($58 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.304)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3045,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 23.3\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($60 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.315)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.315,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 22.7\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($59 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.311)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.311,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mid sits 3.2\u00a2 from the Polymarket mirror.",
+    "Spread is 13.7\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($47 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2805,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 9.6\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($43 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 1.9\u00a2 of the Polymarket mirror (0.248)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.248,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 10.6\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($44 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.234)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2345,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 11.4\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($47 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.248)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2485,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 11.2\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($46 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.239)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2395,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 5.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($47 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.255)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2545,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 6.8\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($48 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.255)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2545,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 6.8\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($48 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.254)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.254,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 8.6\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($44 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 1.5\u00a2 of the Polymarket mirror (0.246)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2465,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 5.9\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($47 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.250)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.25,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 10.2\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($31 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the specified list as published by Google) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.164)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1635,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "GOOGLE_TOP5_2026.LIONEL_MESSI",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
