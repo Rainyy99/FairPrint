@@ -1,23 +1,41 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "The \u00b12% book holds only $11 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 100.0% of the listed long side ($25 listed)."
  ],
  "bull_evidence": [
-  "Tight book: 0.4\u00a2 spread."
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.205).",
+  "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 2.7755575615628914e-15,
+ "fair_price": 0.205,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "NBA_26DEC06_PHXHOU_ML.PHX",
- "red_flags": [],
- "rules_screen": null,
- "score": 77.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xbfde1c6e8070e5afb87fcb42abbceee32461619f8bee4a186f1a6fd1f7ddeab8",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "109fb5f7456a3e55e05a69a62fa6d156141fcc65e123d15422d0c1869c6053e3",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

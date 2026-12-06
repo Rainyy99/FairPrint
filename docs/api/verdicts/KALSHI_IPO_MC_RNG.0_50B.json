@@ -3,7 +3,7 @@
   "Unresolvable as written: no identifiable resolution source in the rules.",
   "Spread is 2.1\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $7 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "Concentrated OI: one holder is 98.9% of the listed long side ($690 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 94.9% of the listed short side ($526 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [],
  "data_timestamp": null,
@@ -15,7 +15,7 @@
  "market_id": "KALSHI_IPO_MC_RNG.0_50B",
  "red_flags": [
   "Unresolvable as written: no identifiable resolution source in the rules.",
-  "Concentrated OI: one holder is 98.9% of the listed long side ($690 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 94.9% of the listed short side ($526 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": true,
@@ -33,6 +33,6 @@
   "source_name": null
  },
  "score": 30.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

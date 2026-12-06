@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (Lighter) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.014).",
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.018).",
   "Tight book: 2.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.10000000000000009,
- "fair_price": 0.014,
+ "divergence_cents": 0.050000000000000044,
+ "fair_price": 0.0175,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "LIT_PRICE_2026.REACH_10",
@@ -37,6 +37,6 @@
   "source_name": "Lighter"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (a consensus of credible reporting) and state their settlement values.",
-  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.011).",
-  "Tight book: 0.9\u00a2 spread."
+  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.010).",
+  "Tight book: 1.3\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.2499999999999999,
- "fair_price": 0.011,
+ "divergence_cents": 0.25000000000000006,
+ "fair_price": 0.01,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "IPOS_BEFORE_2027.OPENAI",
@@ -37,6 +37,6 @@
   "source_name": "a consensus of credible reporting"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

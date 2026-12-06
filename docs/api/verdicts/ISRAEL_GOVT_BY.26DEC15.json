@@ -1,12 +1,13 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 2.9\u00a2 \u2014 the print is a range, not a point.",
-  "The \u00b12% book holds only $67 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (official information from the Government of Israel or the Knesset; however) and state their settlement values.",
+  "Tight book: 1.9\u00a2 spread."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
@@ -15,8 +16,23 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "ISRAEL_GOVT_BY.26DEC15",
  "red_flags": [],
- "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "c6b6dbc23beacc9cb2ace9b6630190ab729f6cf38d50b9e5726c8dd6a802e79b",
+  "settlement_values_stated": true,
+  "source_name": "official information from the Government of Israel or the Knesset; however"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

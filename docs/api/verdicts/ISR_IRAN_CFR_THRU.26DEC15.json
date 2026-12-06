@@ -1,12 +1,13 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
+  "Rules name their source (the governments and militaries of Israel and Iran and credible reporting) and state their settlement values.",
   "Tight book: 1.0\u00a2 spread.",
-  "The \u00b12% book holds $51,701 on the thin side \u2014 the desk's size can exit at this print."
+  "The \u00b12% book holds $2,371 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -16,8 +17,23 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "ISR_IRAN_CFR_THRU.26DEC15",
  "red_flags": [],
- "rules_screen": null,
- "score": 87.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "dc7bc119e00aa2567f42c33b92e80c64678a7cdeab3558ac3a8971fabaed76ea",
+  "settlement_values_stated": true,
+  "source_name": "the governments and militaries of Israel and Iran and credible reporting"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

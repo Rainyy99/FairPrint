@@ -1,11 +1,12 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "Spread is 11.7\u00a2 wide.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 1.4\u00a2 spread."
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -15,8 +16,22 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "LALIGA_26DEC06_OSAELC_TT.1",
  "red_flags": [],
- "rules_screen": null,
- "score": 87.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xae0ed7bde3c2482b7e75cc56c14644e2067d5136ddd8fd3d002f9a7842d2596e",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "1d56a564f1cd583c294863575df3fa5a665209658d556f3484ce67591e9df689",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 80.0,
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

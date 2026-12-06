@@ -1,22 +1,38 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 2.3\u00a2 \u2014 the print is a range, not a point.",
-  "The \u00b12% book holds only $99 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed long side ($3 listed)."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.855).",
+  "Tight book: 1.0\u00a2 spread.",
+  "The \u00b12% book holds $3,240 on the thin side \u2014 the desk's size can exit at this print."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 0.0,
+ "fair_price": 0.855,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
  "market_id": "LALIGA_26DEC06_ATHRMA_TT.1",
  "red_flags": [],
- "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xfb1c943d3d64f63c22ecd520fe579f309adf3b9ff17f803a27495ad5340cbf9b",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "43799f2ad7bcafabc078e9ee7c5574033e97ad77848389e01b3bcb3fc04ae7ab",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

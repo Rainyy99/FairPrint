@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (NPM data published at https://fe) and state their settlement values.",
-  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.009).",
-  "Tight book: 1.6\u00a2 spread."
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.008).",
+  "Tight book: 1.5\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.2499999999999999,
- "fair_price": 0.0085,
+ "fair_price": 0.008,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "KRAKEN_VAL_26DEC31.GTE_20B",
@@ -37,6 +37,6 @@
   "source_name": "NPM data published at https://fe"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

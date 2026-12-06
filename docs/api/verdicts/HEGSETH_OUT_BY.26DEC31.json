@@ -3,23 +3,23 @@
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "Concentrated OI: one holder is 100.0% of the listed short side ($2,014 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 100.0% of the listed short side ($1,991 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (official information from Pete Hegseth and the U) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.105).",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.115).",
   "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 1.3877787807814457e-15,
- "fair_price": 0.105,
+ "fair_price": 0.115,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "HEGSETH_OUT_BY.26DEC31",
  "red_flags": [
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Concentrated OI: one holder is 100.0% of the listed short side ($2,014 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 100.0% of the listed short side ($1,991 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -38,6 +38,6 @@
   "source_name": "official information from Pete Hegseth and the U"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

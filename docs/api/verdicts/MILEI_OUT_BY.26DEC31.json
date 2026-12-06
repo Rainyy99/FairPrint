@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (official information from the government of Argentina) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.013).",
-  "Tight book: 1.8\u00a2 spread."
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.017).",
+  "Tight book: 1.3\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.14999999999999997,
- "fair_price": 0.0135,
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.0165,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "MILEI_OUT_BY.26DEC31",
@@ -37,6 +37,6 @@
   "source_name": "official information from the government of Argentina"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }
