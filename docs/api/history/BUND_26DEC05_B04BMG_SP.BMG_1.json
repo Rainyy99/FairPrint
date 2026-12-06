@@ -121,6 +121,414 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($6 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.030).",
+    "Tight book: 1.1\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0305,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($6 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.030).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0305,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($6 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.032).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.032,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.033).",
+    "Tight book: 0.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.033,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.035).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0345,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.034).",
+    "Tight book: 0.5\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0335,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.036).",
+    "Tight book: 0.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.036,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.036).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.036,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.036).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0365,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.037).",
+    "Tight book: 0.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.037,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.037).",
+    "Tight book: 0.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.037,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.036).",
+    "Tight book: 0.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.036,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.035).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0355,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.036).",
+    "Tight book: 0.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0365,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($7 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.037).",
+    "Tight book: 0.5\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0375,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($8 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.040).",
+    "Tight book: 0.5\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.0395,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($25 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+    "Pascal's mid is within 0.7\u00a2 of the Polymarket mirror (0.117).",
+    "Tight book: 1.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1175,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_26DEC05_B04BMG_SP.BMG_1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
   }
  ]
 }
