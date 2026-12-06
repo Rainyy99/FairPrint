@@ -8,12 +8,12 @@
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 0.8\u00a2 spread."
+  "Tight book: 0.7\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.035,
+ "fair_price": 0.0335,
  "fair_price_basis": "pascal_mid",
  "label": "UNRESOLVABLE",
  "market_id": "GG_TVACTRESSDRNOM_2027.BATES",
@@ -39,6 +39,6 @@
   "source_name": null
  },
  "score": 30.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

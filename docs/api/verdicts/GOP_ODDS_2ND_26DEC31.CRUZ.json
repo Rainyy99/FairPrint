@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Rules name their source (PredictionMarketOdds) and state their settlement values.",
-  "Tight book: 1.2\u00a2 spread."
+  "Tight book: 1.4\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.015,
+ "fair_price": 0.009000000000000001,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "GOP_ODDS_2ND_26DEC31.CRUZ",
@@ -37,6 +37,6 @@
   "source_name": "PredictionMarketOdds"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }
