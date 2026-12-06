@@ -126,6 +126,716 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($225 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.641)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.641,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($225 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $63 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $63 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($224 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.639).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.639,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $63 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($224 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($213 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.609)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.6085,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($213 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.4\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.610)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.61,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.8\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.6\u00a2 of the Polymarket mirror (0.609)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.6085,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($215 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($220 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.629).",
+    "Tight book: 0.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.6295,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($220 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($216 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.616)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.616,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($216 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.5\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($218 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.619)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.6185,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($218 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 5.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($184 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.7\u00a2 of the Polymarket mirror (0.520)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.52,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($184 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.4\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($191 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.544)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.544,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($191 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $57 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $57 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($199 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.568).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5675,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $57 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($199 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $100 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $100 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.527).",
+    "Tight book: 1.3\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5275,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $100 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $45 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $45 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.527).",
+    "Tight book: 1.4\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5275,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $45 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.9\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($182 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.518)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5185,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($182 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($184 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.525)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5255,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($184 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $24 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $24 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($180 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.513).",
+    "Tight book: 1.3\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5135,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $24 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($180 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $24 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $24 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($180 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.513).",
+    "Tight book: 1.3\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.513,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $24 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($180 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.5\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($184 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.526)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.526,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($184 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.528)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.528,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($183 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.523)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.523,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($183 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($182 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.520)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5205,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($182 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $22 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $22 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($183 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.522).",
+    "Tight book: 1.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.522,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $22 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($183 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($190 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.541).",
+    "Tight book: 0.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.541,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($190 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 5.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($199 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 1.3\u00a2 of the Polymarket mirror (0.581)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.581,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($199 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.9\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($184 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.526)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5265,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($184 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($183 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.522).",
+    "Tight book: 1.3\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5225,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($183 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($183 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.522).",
+    "Tight book: 1.1\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5225,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Concentrated OI: one holder is 100.0% of the listed long side ($183 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.6\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($186 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.530)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5305,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($186 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $87 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $87 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (information from Predict) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.528).",
+    "Tight book: 1.7\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.5285,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "PREDICTFUN_TOKEN_BY.26DEC31",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $87 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 100.0% of the listed long side ($185 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
