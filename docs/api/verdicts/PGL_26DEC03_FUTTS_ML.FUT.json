@@ -1,0 +1,39 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Concentrated OI: one holder is 100.0% of the listed long side ($299 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 1.5\u00a2 of the Polymarket mirror (0.410).",
+  "Tight book: 1.0\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 1.5000000000000013,
+ "fair_price": 0.41,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "PGL_26DEC03_FUTTS_ML.FUT",
+ "red_flags": [
+  "Concentrated OI: one holder is 100.0% of the listed long side ($299 listed) \u2014 a settlement-relevant share in one hand."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x015ed6914ab675f71f9a42482ec1e9c011000000000000000000000000000000",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "b238c1f4ece781284a4e7a230513f4de41dfca9136e4d3b7d2c79e4b661abac0",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261204T133320Z",
+ "standing_note": null
+}
