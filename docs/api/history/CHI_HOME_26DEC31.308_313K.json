@@ -25,6 +25,702 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 5.8\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.144,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 4.9\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1485,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 37.5\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2755,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 3.5\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2025,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 32.9\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2535,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 20.1\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2685,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values.",
+    "Tight book: 1.1\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1735,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 20.8\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.17700000000000002,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 35.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.262,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 32.2\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.26,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 28.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2395,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 27.9\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2385,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 5.7\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1525,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 28.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.243,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 28.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.243,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 25.3\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.22549999999999998,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 31.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.214,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 24.0\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.185,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 18.3\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1665,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 13.5\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1505,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 28.3\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.1585,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 15.4\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.09499999999999999,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 27.4\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.236,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 25.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.22799999999999998,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 26.5\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.23149999999999998,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 48.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.33899999999999997,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 33.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.268,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 32.7\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2625,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 28.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the median home value for all property types in Chicago Metro, IL on December 31, 2026) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.239,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "CHI_HOME_26DEC31.308_313K",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
