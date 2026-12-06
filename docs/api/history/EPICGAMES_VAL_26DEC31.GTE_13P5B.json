@@ -111,6 +111,558 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 51.5\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2585,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.257,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.9\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2615,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.7\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2575,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.3\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2665,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.4\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.272,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 49.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2725,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 51.2\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.26,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 51.7\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2695,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.3\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2665,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.4\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.269,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 71.4\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.358,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 52.3\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2645,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 51.2\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.259,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.9\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2565,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 52.3\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2625,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 72.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.366,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.4\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.254,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 69.3\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.3495,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 51.2\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.259,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 50.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.271,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 51.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2575,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 51.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.2725,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "EPICGAMES_VAL_26DEC31.GTE_13P5B",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
