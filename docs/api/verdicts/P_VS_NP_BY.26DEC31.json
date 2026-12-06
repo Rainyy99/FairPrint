@@ -1,0 +1,44 @@
+{
+ "bear_evidence": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Tight book: 0.7\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.037500000000000006,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNRESOLVABLE",
+ "market_id": "P_VS_NP_BY.26DEC31",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": "0xf5edffee42205f4983d8a82498fe486dab047748c7033992f63c82f36c35ea80",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "96de18ff0a536a3779b48602dae22ac7128d35482376bf1b67bc1851a23ac036",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

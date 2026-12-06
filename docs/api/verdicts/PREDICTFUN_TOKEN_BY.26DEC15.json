@@ -1,22 +1,42 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 15.0\u00a2 wide.",
+  "Spread is 13.0\u00a2 wide.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (information from predict) and state their settlement values."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.255,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "PREDICTFUN_TOKEN_BY.26DEC15",
- "red_flags": [],
- "rules_screen": null,
- "score": 65.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x279c8472a512c8d5d9ab037b98087da7b12ad14625b378332442d66f44bd921f",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "9aba988c7a4da86cc3911ebde3c0bfc4f6ac8bb2591b808752099fbf0aec274b",
+  "settlement_values_stated": true,
+  "source_name": "information from predict"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

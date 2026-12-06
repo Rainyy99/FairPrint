@@ -2,7 +2,7 @@
  "bear_evidence": [
   "Unresolvable as written: no identifiable resolution source in the rules.",
   "The \u00b12% book holds only $8 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "Concentrated OI: one holder is 90.3% of the listed short side ($566 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 90.3% of the listed short side ($572 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Tight book: 0.1\u00a2 spread."
@@ -10,13 +10,13 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.3185,
+ "fair_price": 0.3115,
  "fair_price_basis": "pascal_mid",
  "label": "UNRESOLVABLE",
  "market_id": "POLYMARKET_IPO_MC_RNG.0_50B",
  "red_flags": [
   "Unresolvable as written: no identifiable resolution source in the rules.",
-  "Concentrated OI: one holder is 90.3% of the listed short side ($566 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 90.3% of the listed short side ($572 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": true,
@@ -34,6 +34,6 @@
   "source_name": null
  },
  "score": 30.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

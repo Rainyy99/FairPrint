@@ -1,12 +1,12 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 1.0\u00a2 spread.",
-  "The \u00b12% book holds $4,021 on the thin side \u2014 the desk's size can exit at this print."
+  "Rules name their source (Ornn (data) and state their settlement values.",
+  "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -16,8 +16,23 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "ORNN_H200_26DEC_ABOVE.5P75",
  "red_flags": [],
- "rules_screen": null,
- "score": 87.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x8694235adcf706af211f03fe0a07ea5563436994e72508e920d0b74cdc3e91b9",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "372be0ced14b6e23e709a469a15e43a94b9c6bad628394f6fc34bf3dd388f282",
+  "settlement_values_stated": true,
+  "source_name": "Ornn (data"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

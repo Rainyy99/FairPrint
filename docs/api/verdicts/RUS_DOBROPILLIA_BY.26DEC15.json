@@ -1,23 +1,41 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "Spread is 41.5\u00a2 wide \u2014 there is no single price here to trust.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 1.8\u00a2 spread."
+  "Rules name their source (the ISW Ukraine map) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.4375,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "RUS_DOBROPILLIA_BY.26DEC15",
- "red_flags": [],
- "rules_screen": null,
- "score": 77.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x72d2b0f4fe171ed96b11e1d93bc7e3952b1e0bf9a6f242fadd0a3081c68642e9",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "9ab42f87de47cde4fb14d2a28c716647c68553ad1ff33926dda831fe4bf2a1a9",
+  "settlement_values_stated": true,
+  "source_name": "the ISW Ukraine map"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

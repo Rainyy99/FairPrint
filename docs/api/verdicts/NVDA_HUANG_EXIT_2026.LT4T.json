@@ -1,12 +1,13 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "Spread is 3.5\u00a2 \u2014 the print is a range, not a point.",
-  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
- "bull_evidence": [],
+ "bull_evidence": [
+  "Rules name their source (the combined outcome of (1) whether Jensen Huang\u2019s departure through resignation or removal as CEO of NVIDIA is officially announced by December 31, 2026, 11:59 PM ET and (2) whether Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026 is above $4 trillion) and state their settlement values.",
+  "Tight book: 1.0\u00a2 spread."
+ ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
@@ -15,8 +16,23 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "NVDA_HUANG_EXIT_2026.LT4T",
  "red_flags": [],
- "rules_screen": null,
- "score": 72.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xcbf48139a468c6ce0822022ad5e7547f27d281820bf68d37f236462201f75432",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "80f7ae783b4e885dbe75d66e5263a523a65da0b36133543e255578fcdd479354",
+  "settlement_values_stated": true,
+  "source_name": "the combined outcome of (1) whether Jensen Huang\u2019s departure through resignation or removal as CEO of NVIDIA is officially announced by December 31, 2026, 11:59 PM ET and (2) whether Nvidia's public market capitalization at the close of regular trading on the final trading day of 2026 is above $4 trillion"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

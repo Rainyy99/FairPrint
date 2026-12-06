@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (the individual who is announced as the next Senate Majority Leader after the November 3, 2026, U) and state their settlement values.",
-  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.004).",
-  "Tight book: 0.9\u00a2 spread."
+  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.003).",
+  "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.3,
- "fair_price": 0.0035,
+ "fair_price": 0.003,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "SEN_MAJ_LDR_2027.VANHOLLEN",
@@ -37,6 +37,6 @@
   "source_name": "the individual who is announced as the next Senate Majority Leader after the November 3, 2026, U"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

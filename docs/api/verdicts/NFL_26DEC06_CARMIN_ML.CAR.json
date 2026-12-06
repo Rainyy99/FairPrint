@@ -1,23 +1,38 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
-  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed long side ($1 listed)."
  ],
  "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.265).",
   "Tight book: 1.0\u00a2 spread.",
   "The \u00b12% book holds $1,300 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "divergence_cents": 0.0,
+ "fair_price": 0.265,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
  "market_id": "NFL_26DEC06_CARMIN_ML.CAR",
  "red_flags": [],
- "rules_screen": null,
- "score": 87.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xdb67800572eb87e409a3aed6111625a7e5498be2517720d62e5cd6d33c9f9fd5",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "64a9689e39b2df3e0ea2d9730f3aa932cebbac0a6388236609535ca5e3b4a8b0",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

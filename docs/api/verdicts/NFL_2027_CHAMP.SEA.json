@@ -3,24 +3,24 @@
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed long side ($3 listed).",
-  "Dust-priced certainty: the print is 2.6\u00a2 with resolution 73 days out and no source publication yet \u2014 certainty wearing a suit."
+  "One holder is 100.0% of the listed long side ($4 listed).",
+  "Dust-priced certainty: the print is 2.9\u00a2 with resolution 71 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "bull_evidence": [
   "Rules name their source (official information from the NFL) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.025).",
-  "Tight book: 0.5\u00a2 spread."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.029).",
+  "Tight book: 0.8\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.10000000000000009,
- "fair_price": 0.0245,
+ "divergence_cents": 0.050000000000000044,
+ "fair_price": 0.0285,
  "fair_price_basis": "polymarket_mirror",
  "label": "MISPRICED",
  "market_id": "NFL_2027_CHAMP.SEA",
  "red_flags": [
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Dust-priced certainty: the print is 2.6\u00a2 with resolution 73 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Dust-priced certainty: the print is 2.9\u00a2 with resolution 71 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -39,6 +39,6 @@
   "source_name": "official information from the NFL"
  },
  "score": 53.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

@@ -1,8 +1,8 @@
 {
  "bear_evidence": [
   "Unresolvable as written: no identifiable resolution source in the rules.",
-  "The \u00b12% book holds only $8 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed short side ($63 listed)."
+  "The \u00b12% book holds only $10 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 100.0% of the listed short side ($66 listed)."
  ],
  "bull_evidence": [
   "Tight book: 1.0\u00a2 spread."
@@ -10,7 +10,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.455,
+ "fair_price": 0.425,
  "fair_price_basis": "pascal_mid",
  "label": "UNRESOLVABLE",
  "market_id": "OPENAI_IPO_MC_27DEC31_RNG.1_1P5T",
@@ -33,6 +33,6 @@
   "source_name": null
  },
  "score": 30.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

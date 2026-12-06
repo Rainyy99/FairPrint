@@ -7,13 +7,13 @@
   "One holder is 100.0% of the listed long side ($4 listed)."
  ],
  "bull_evidence": [
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.022).",
-  "Tight book: 0.7\u00a2 spread."
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.025).",
+  "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.10000000000000009,
- "fair_price": 0.0225,
+ "fair_price": 0.025,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNRESOLVABLE",
  "market_id": "RUS_ENTER_UKR_26DEC31.KRAMATORSK",
@@ -39,6 +39,6 @@
   "source_name": null
  },
  "score": 30.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

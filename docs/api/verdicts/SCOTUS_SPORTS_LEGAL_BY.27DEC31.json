@@ -2,7 +2,7 @@
  "bear_evidence": [
   "Spread is 7.6\u00a2 \u2014 the print is a range, not a point.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "Concentrated OI: one holder is 97.4% of the listed long side ($131 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 97.4% of the listed long side ($132 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (the Supreme Court's official opinions,\norders lists, and dockets) and state their settlement values."
@@ -10,12 +10,12 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.16999999999999998,
+ "fair_price": 0.172,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "SCOTUS_SPORTS_LEGAL_BY.27DEC31",
  "red_flags": [
-  "Concentrated OI: one holder is 97.4% of the listed long side ($131 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 97.4% of the listed long side ($132 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -33,6 +33,6 @@
   "source_name": "the Supreme Court's official opinions,\norders lists, and dockets"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

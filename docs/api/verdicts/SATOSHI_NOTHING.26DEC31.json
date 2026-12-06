@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "Spread is 2.1\u00a2 \u2014 the print is a range, not a point.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (Arkham\u2019s Intel Explorer) and state their settlement values."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "SATOSHI_NOTHING.26DEC31",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xb00e791c299299858a0e333a31b841f51038e6f14321f25eba03c41a5b6f58f7",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "ac765b7a90451d2ff915d3a42475aef5f2b45540e4038697650574f2561bace8",
+  "settlement_values_stated": true,
+  "source_name": "Arkham\u2019s Intel Explorer"
+ },
+ "score": 87.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (a consensus of credible sources) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.028).",
-  "Tight book: 0.5\u00a2 spread."
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.030).",
+  "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.0499999999999997,
- "fair_price": 0.028,
+ "divergence_cents": 0.19999999999999984,
+ "fair_price": 0.03,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "RUS_UKR_CEASEFIRE_BY.26DEC31",
@@ -37,6 +37,6 @@
   "source_name": "a consensus of credible sources"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

@@ -1,12 +1,12 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
-  "The \u00b12% book holds only $56 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 1.9\u00a2 spread."
+  "Rules name their source (official exchange trading data and publicly reported share counts) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -16,8 +16,23 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "NVDA_MKTCAP_2026.LT4T",
  "red_flags": [],
- "rules_screen": null,
- "score": 77.0,
- "snapshot_id": "20261204T024510Z",
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x50ceca9a075d1d9a14a1e03dc7a2468e4e66b756dc59a9d1dcd8640a00156da2",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "6982358f5be6cc7038530d1e7b7188011b1129e2c133399d6bb75e289efb8a21",
+  "settlement_values_stated": true,
+  "source_name": "official exchange trading data and publicly reported share counts"
+ },
+ "score": 87.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

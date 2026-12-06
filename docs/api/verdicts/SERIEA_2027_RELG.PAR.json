@@ -1,21 +1,27 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Spread is 2.4\u00a2 \u2014 the print is a range, not a point.",
-  "One holder is 100.0% of the listed long side ($22 listed)."
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Pascal's mid sits 7.0\u00a2 from the Polymarket mirror \u2014 one of the two prints is wrong.",
+  "Mirror divergence sustained: 7.0\u00a2 now, 9.1\u00a2 last cycle.",
+  "Spread is 16.4\u00a2 wide.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 100.0% of the listed long side ($19 listed)."
  ],
  "bull_evidence": [
-  "Rules name their source (official announcements from Serie A) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.720)."
+  "Rules name their source (official announcements from Serie A) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.0,
+ "divergence_cents": 7.000000000000006,
  "fair_price": 0.72,
  "fair_price_basis": "polymarket_mirror",
- "label": "PRICED-RIGHT",
+ "label": "MISPRICED",
  "market_id": "SERIEA_2027_RELG.PAR",
- "red_flags": [],
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Mirror divergence sustained: 7.0\u00a2 now, 9.1\u00a2 last cycle."
+ ],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0x51489c274f870fde9eb028eb24a289e595d720e03fb4194e5b9aa95d79f73cfd",
@@ -32,7 +38,7 @@
   "settlement_values_stated": true,
   "source_name": "official announcements from Serie A"
  },
- "score": 85.0,
- "snapshot_id": "20261204T024510Z",
+ "score": 38.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

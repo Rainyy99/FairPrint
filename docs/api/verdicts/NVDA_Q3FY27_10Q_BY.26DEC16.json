@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (SEC EDGAR) and state their settlement values.",
+  "Tight book: 1.2\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "NVDA_Q3FY27_10Q_BY.26DEC16",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x016ff432e7f42e965ac52f94a0a2b4d13e000000000000000000000000000000",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "bd948e1564abcd7b26a0ca6833da6bd15661c0fb2178dfe7626ee231ccd563b5",
+  "settlement_values_stated": true,
+  "source_name": "SEC EDGAR"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

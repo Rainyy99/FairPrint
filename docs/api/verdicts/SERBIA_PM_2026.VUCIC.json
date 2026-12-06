@@ -4,24 +4,24 @@
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
-  "One holder is 100.0% of the listed long side ($1 listed).",
-  "Dust-priced certainty: the print is 1.4\u00a2 with resolution 59 days out and no source publication yet \u2014 certainty wearing a suit."
+  "One holder is 100.0% of the listed long side ($2 listed).",
+  "Dust-priced certainty: the print is 1.7\u00a2 with resolution 56 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "bull_evidence": [
-  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.011).",
-  "Tight book: 0.7\u00a2 spread."
+  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.015).",
+  "Tight book: 0.6\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.29999999999999993,
- "fair_price": 0.0115,
+ "divergence_cents": 0.25000000000000006,
+ "fair_price": 0.0145,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNRESOLVABLE",
  "market_id": "SERBIA_PM_2026.VUCIC",
  "red_flags": [
   "Unresolvable as written: no identifiable resolution source in the rules.",
   "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
-  "Dust-priced certainty: the print is 1.4\u00a2 with resolution 59 days out and no source publication yet \u2014 certainty wearing a suit."
+  "Dust-priced certainty: the print is 1.7\u00a2 with resolution 56 days out and no source publication yet \u2014 certainty wearing a suit."
  ],
  "rules_screen": {
   "ambiguous": true,
@@ -41,6 +41,6 @@
   "source_name": null
  },
  "score": 30.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }
