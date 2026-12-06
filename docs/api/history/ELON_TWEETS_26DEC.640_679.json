@@ -1,0 +1,78 @@
+{
+ "desk": "prediction",
+ "market_id": "ELON_TWEETS_26DEC.640_679",
+ "verdicts": [
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the 'Post Counter' figure for posts found at https://xtracker) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.006,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ELON_TWEETS_26DEC.640_679",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the 'Post Counter' figure for posts found at https://xtracker) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.006,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ELON_TWEETS_26DEC.640_679",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the 'Post Counter' figure for posts found at https://xtracker) and state their settlement values.",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.006,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ELON_TWEETS_26DEC.640_679",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  }
+ ]
+}

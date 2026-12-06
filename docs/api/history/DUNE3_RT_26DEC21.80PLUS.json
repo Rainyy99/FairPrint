@@ -68,6 +68,702 @@
    ],
    "score": 30.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 43.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.682,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 52.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.59,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 51.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.595,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 27.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 29.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.735,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 81.7\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.47350000000000003,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 33.2\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.744,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 35.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.7444999999999999,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 30.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.73,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 30.8\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.6759999999999999,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 26.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.73,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 26.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.73,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 26.2\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.719,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 27.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.735,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 32.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.75,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 28.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.73,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 33.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.7455,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 29.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.7255,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 31.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.7150000000000001,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 31.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.7145,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 31.0\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.7150000000000001,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 31.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.7145,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 31.2\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.704,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 19.2\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.644,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 17.0\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.655,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 19.2\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.644,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 16.0\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.6599999999999999,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 17.1\u00a2 wide.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.6545,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+    "Spread is 27.1\u00a2 wide \u2014 there is no single price here to trust.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+   ],
+   "bull_evidence": [],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.7044999999999999,
+   "fair_price_basis": "pascal_mid",
+   "label": "UNRESOLVABLE",
+   "market_id": "DUNE3_RT_26DEC21.80PLUS",
+   "red_flags": [
+    "Unresolvable as written: no identifiable resolution source in the rules.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 30.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
