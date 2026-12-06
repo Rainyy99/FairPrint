@@ -1,23 +1,42 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
   "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 2.0\u00a2 spread."
+  "Rules name their source (official information from the Trump administration) and state their settlement values.",
+  "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": null,
- "fair_price_basis": null,
- "label": "INSUFFICIENT_DATA",
+ "fair_price": 0.11499999999999999,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "TRUMP_ADMIN_LEAVE_2026.HEGSETH",
- "red_flags": [],
- "rules_screen": null,
- "score": 77.0,
- "snapshot_id": "20261204T024510Z",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xeae757a623cf6a8e4d63ab5ebca6739519f87f3506accbfdd75ae514a72bf461",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "962cf19aff9a1744251ef1ad1e4d6219f200175f7c532b166773c9cfc18255ea",
+  "settlement_values_stated": true,
+  "source_name": "official information from the Trump administration"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

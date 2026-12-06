@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "Unresolvable as written: no identifiable resolution source in the rules.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Tight book: 1.0\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.963,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNRESOLVABLE",
+ "market_id": "TRUMP_MEETS_26DEC31.MERZ",
+ "red_flags": [
+  "Unresolvable as written: no identifiable resolution source in the rules."
+ ],
+ "rules_screen": {
+  "ambiguous": true,
+  "condition_id": "0xbfc913bdbf771684f467988d42818a2a6fb99f40646087a0ae4aa4409c83c9bc",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": false,
+  "notes": [
+   "no identifiable resolution source in the rules",
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "46e29f2cad184fa688e2b4f88c96a379cedaa1221516dc06ff5627ff4eec987c",
+  "settlement_values_stated": true,
+  "source_name": null
+ },
+ "score": 30.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

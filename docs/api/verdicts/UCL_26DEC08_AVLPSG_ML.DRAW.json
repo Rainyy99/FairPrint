@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 100.0% of the listed long side ($81 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.235).",
+  "Tight book: 1.8\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.20000000000000018,
+ "fair_price": 0.235,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "UCL_26DEC08_AVLPSG_ML.DRAW",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xd2a3ecddf925fe91ce7202bd47f7ea616c6d4beb0951b4a00f15c0e982d5fa0f",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "2254159d35ee0e6f0a3a50467afe74b7780ca8209307bec20374ff5b81dbac3d",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

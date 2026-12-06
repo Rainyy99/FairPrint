@@ -1,22 +1,25 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Concentrated OI: one holder is 90.6% of the listed long side ($168 listed) \u2014 a settlement-relevant share in one hand."
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "Concentrated OI: one holder is 90.6% of the listed long side ($163 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (official information published by UEFA Champions League; a consensus of credible reporting may also be used) and state their settlement values.",
-  "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.155).",
-  "Tight book: 0.5\u00a2 spread."
+  "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.150).",
+  "Tight book: 1.5\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.2500000000000002,
- "fair_price": 0.155,
+ "divergence_cents": 0.24999999999999745,
+ "fair_price": 0.15,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "UCL_2027_CHAMP.ARS",
  "red_flags": [
-  "Concentrated OI: one holder is 90.6% of the listed long side ($168 listed) \u2014 a settlement-relevant share in one hand."
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Concentrated OI: one holder is 90.6% of the listed long side ($163 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -35,6 +38,6 @@
   "source_name": "official information published by UEFA Champions League; a consensus of credible reporting may also be used"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

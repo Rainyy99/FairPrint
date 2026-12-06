@@ -1,12 +1,12 @@
 {
  "bear_evidence": [
-  "Birth screen pending: this market's rules have not been fetched yet, so its settlement terms are unchecked.",
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
   "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "Spread is 2.5\u00a2 \u2014 the print is a range, not a point.",
   "No trade has ever tested this book and no interest is open \u2014 the print is untested."
  ],
  "bull_evidence": [
-  "Tight book: 1.3\u00a2 spread.",
-  "The \u00b12% book holds $4,985 on the thin side \u2014 the desk's size can exit at this print."
+  "Rules name their source (the change in basis points in the SNB policy rate resulting from the December 2026 meeting of the Swiss National Bank, relative to the level it was prior to this meeting) and state their settlement values."
  ],
  "data_timestamp": null,
  "desk": "prediction",
@@ -16,8 +16,23 @@
  "label": "INSUFFICIENT_DATA",
  "market_id": "SNB_RATE_26DEC.NO_CHANGE",
  "red_flags": [],
- "rules_screen": null,
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xd79ce698ee83c2d46b105bc511bf48de990bd3733096dadba3fa03be437ffcc8",
+  "deviation_clause": true,
+  "fallback_stated": false,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "no fallback stated if the source fails",
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "836189a49c02cf001bb79234e9cded8b509468c1e2324199e60c2b757c94caf5",
+  "settlement_values_stated": true,
+  "source_name": "the change in basis points in the SNB policy rate resulting from the December 2026 meeting of the Swiss National Bank, relative to the level it was prior to this meeting"
+ },
  "score": 87.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

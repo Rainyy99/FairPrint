@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (the TIME magazine cover or covers announcing the 2026 TIME Person of the Year; the TIME Person of the Year feature article may also be used) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.059).",
-  "Tight book: 0.7\u00a2 spread."
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.060).",
+  "Tight book: 0.6\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.10000000000000078,
- "fair_price": 0.0585,
+ "divergence_cents": 0.0,
+ "fair_price": 0.06,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "TIME_POTY_2026.NETANYAHU",
@@ -37,6 +37,6 @@
   "source_name": "the TIME magazine cover or covers announcing the 2026 TIME Person of the Year; the TIME Person of the Year feature article may also be used"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }
