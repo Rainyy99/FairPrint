@@ -124,6 +124,732 @@
    ],
    "score": 73.4,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001499 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 5 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 19h same-sign run, n=80).",
+    "Mark and oracle agree (+7 bps).",
+    "The visible book within \u00b12% covers 12282% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T05:00:12Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 5 straight candles."
+   ],
+   "score": 63.4,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00002/h while /stats/markets prints -0.001965 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 7 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00002/h, 21h same-sign run, n=80).",
+    "Mark and oracle agree (+15 bps).",
+    "The visible book within \u00b12% covers 12270% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T07:00:12Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 7 straight candles."
+   ],
+   "score": 63.4,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00002/h while /stats/markets prints -0.001828 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 9 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00002/h, 23h same-sign run, n=80).",
+    "Mark and oracle agree (+4 bps).",
+    "The visible book within \u00b12% covers 12305% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T09:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 9 straight candles."
+   ],
+   "score": 63.4,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00003/h while /stats/markets prints -0.002054 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 13 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00003/h, 27h same-sign run, n=80).",
+    "Mark and oracle agree (+7 bps).",
+    "The visible book within \u00b12% covers 12297% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T13:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 13 straight candles."
+   ],
+   "score": 63.4,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001622 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 15 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 29h same-sign run, n=80).",
+    "Mark and oracle agree (+11 bps).",
+    "The visible book within \u00b12% covers 12358% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T15:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 15 straight candles."
+   ],
+   "score": 63.4,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 17 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 31h same-sign run, n=80).",
+    "Mark and oracle agree (+4 bps).",
+    "The visible book within \u00b12% covers 12373% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T17:00:11Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 17 straight candles."
+   ],
+   "score": 63.4,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.20 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001607 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 33h same-sign run, n=80).",
+    "Mark and oracle agree (+8 bps).",
+    "The visible book within \u00b12% covers 12386% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T19:00:12Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.20 total)."
+   ],
+   "score": 73.52,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 21 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 35h same-sign run, n=80).",
+    "Mark and oracle agree (+4 bps).",
+    "The visible book within \u00b12% covers 12403% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T21:00:12Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.63 (long side holds 57.20 of 70.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 21 straight candles."
+   ],
+   "score": 63.4,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 23 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 86% of $12,725 window flow adds to the short side."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 37h same-sign run, n=80).",
+    "Mark and oracle agree (-10 bps).",
+    "The visible book within \u00b12% covers 54933% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-04T23:01:00Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 23 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 86% of $9,206 window flow adds to the short side."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 39h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 55129% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T01:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total)."
+   ],
+   "score": 56.53,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 4 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 86% of $9,111 window flow adds to the short side."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 41h same-sign run, n=80).",
+    "Mark and oracle agree (+2 bps).",
+    "The visible book within \u00b12% covers 54849% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T03:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 4 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 6 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 86% of $9,111 window flow adds to the short side."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 43h same-sign run, n=80).",
+    "Mark and oracle agree (+1 bps).",
+    "The visible book within \u00b12% covers 54912% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T05:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 6 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 86% of $9,111 window flow adds to the short side."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 45h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 55102% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T07:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total)."
+   ],
+   "score": 56.53,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 4 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 86% of $9,111 window flow adds to the short side."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 47h same-sign run, n=80).",
+    "Mark and oracle agree (+1 bps).",
+    "The visible book within \u00b12% covers 54826% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T09:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 4 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 6 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 83% of $7,183 window flow adds to the short side."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 49h same-sign run, n=80).",
+    "Mark and oracle agree (-2 bps).",
+    "The visible book within \u00b12% covers 54700% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T11:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 6 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 89% of $5,955 window flow adds to the short side."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 52h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 54916% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T14:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total)."
+   ],
+   "score": 56.53,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 13.20 of 13.40 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+    "Recent flow feeds the crowd: 83% of $3,634 window flow adds to the short side.",
+    "One wallet is 64% of the window's flow \u2014 the tape is substantially one hand."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 53h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 53428% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T15:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 13.20 of 13.40 total)."
+   ],
+   "score": 48.49,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 3 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 55h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 55107% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T17:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 3 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 5 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 57h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 54523% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T19:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 5 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 7 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 59h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 54470% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T21:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 7 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 9 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 61h same-sign run, n=80).",
+    "Mark and oracle agree (-2 bps).",
+    "The visible book within \u00b12% covers 54424% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-05T23:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 9 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 13.20 of 13.40 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 63h same-sign run, n=80).",
+    "Mark and oracle agree (+2 bps).",
+    "The visible book within \u00b12% covers 53105% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+   ],
+   "data_timestamp": "2026-12-06T01:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 13.20 of 13.40 total)."
+   ],
+   "score": 56.49,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 65h same-sign run, n=80).",
+    "Mark and oracle agree (-2 bps).",
+    "The visible book within \u00b12% covers 54358% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices.",
+    "Recent flow fades the crowd: only 25% of $893 window flow adds to the short side."
+   ],
+   "data_timestamp": "2026-12-06T03:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total)."
+   ],
+   "score": 56.53,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 3 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 67h same-sign run, n=80).",
+    "Mark and oracle agree (-0 bps).",
+    "The visible book within \u00b12% covers 54308% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices.",
+    "Recent flow fades the crowd: only 25% of $893 window flow adds to the short side."
+   ],
+   "data_timestamp": "2026-12-06T05:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 3 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 5 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 69h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 54251% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices.",
+    "Recent flow fades the crowd: only 25% of $893 window flow adds to the short side."
+   ],
+   "data_timestamp": "2026-12-06T07:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 5 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 71h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 54165% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices.",
+    "Recent flow fades the crowd: only 25% of $893 window flow adds to the short side."
+   ],
+   "data_timestamp": "2026-12-06T09:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "CROWDED",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total)."
+   ],
+   "score": 56.53,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 3 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 73h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 54065% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices.",
+    "Recent flow fades the crowd: only 25% of $893 window flow adds to the short side."
+   ],
+   "data_timestamp": "2026-12-06T11:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 3 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 5 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 75h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 54102% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices.",
+    "Recent flow fades the crowd: only 25% of $893 window flow adds to the short side."
+   ],
+   "data_timestamp": "2026-12-06T13:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 5 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "The venue's own funding prints disagree: settled records say +0.00001/h while /stats/markets prints -0.001250 with the opposite sign.",
+    "Mark-oracle divergence > 50 bps sustained over 7 straight candles.",
+    "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+   ],
+   "bull_evidence": [
+    "Settled funding is unremarkable against its own history (+0.00001/h, 77h same-sign run, n=80).",
+    "Mark and oracle agree (-1 bps).",
+    "The visible book within \u00b12% covers 53974% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices.",
+    "Recent flow fades the crowd: only 25% of $893 window flow adds to the short side."
+   ],
+   "data_timestamp": "2026-12-06T15:00:01Z",
+   "desk": "perps",
+   "fair_price": null,
+   "fair_price_basis": null,
+   "label": "FRAGILE",
+   "market_id": "HYPE-PERP",
+   "red_flags": [
+    "One-sided crowd: OI asymmetry 0.97 (short side holds 12.90 of 13.10 total).",
+    "Mark-oracle divergence > 50 bps sustained over 7 straight candles."
+   ],
+   "score": 46.53,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }

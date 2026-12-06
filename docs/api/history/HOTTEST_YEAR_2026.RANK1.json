@@ -114,6 +114,615 @@
    "red_flags": [],
    "score": 90.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.4\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.953)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.5\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.6\u00a2 of the Polymarket mirror (0.953)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.1\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.953)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.953,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.954).",
+    "Tight book: 1.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9535,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.960).",
+    "Tight book: 1.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.96,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.953)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.1\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.954)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9535,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.954)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9535,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.953).",
+    "Tight book: 1.3\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.953).",
+    "Tight book: 1.3\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.950).",
+    "Tight book: 1.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.95,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $29 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $29 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.951)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.951,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $29 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 3.8\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.7\u00a2 of the Polymarket mirror (0.952)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9515,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $40 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $40 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.952)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.952,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $40 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 3.8\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.7\u00a2 of the Polymarket mirror (0.952)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.952,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $40 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $40 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.953).",
+    "Tight book: 1.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $40 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $40 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $40 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.953).",
+    "Tight book: 1.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $40 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $29 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $29 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.953)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $29 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $31 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.3\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $31 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.953)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $31 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.953).",
+    "Tight book: 1.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.953,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.948).",
+    "Tight book: 0.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.948,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.953).",
+    "Tight book: 1.6\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.6\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.963)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.963,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.4\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.962)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9615,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.5\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.963)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9625,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.7\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.964)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9635,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.8\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.969).",
+    "The \u00b12% book holds $1,619 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9685,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.961).",
+    "Tight book: 1.6\u00a2 spread.",
+    "The \u00b12% book holds $2,231 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.961,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($9 listed).",
+    "Dust-priced certainty: the print is 97.0\u00a2 with resolution 40 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "bull_evidence": [
+    "Rules name their source (the figure in the table titled \"Land-Ocean Temperature Index (C)\" under the column \"No_Smoothing\" in the row \"2026\" (https://data) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.970).",
+    "Tight book: 1.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.97,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "MISPRICED",
+   "market_id": "HOTTEST_YEAR_2026.RANK1",
+   "red_flags": [
+    "Dust-priced certainty: the print is 97.0\u00a2 with resolution 40 days out and no source publication yet \u2014 certainty wearing a suit."
+   ],
+   "score": 65.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
