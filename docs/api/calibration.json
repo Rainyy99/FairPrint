@@ -1,102 +1,738 @@
 {
- "desk_realised_pnl": -10805.079900000004,
+ "desk_realised_pnl": -10809.046500000004,
  "note": "Paper PnL is published next to calibration, never instead of it. A bureau that is well-calibrated and slightly losing is succeeding; one that is winning and uncalibrated is lucky.",
  "perps_crowding": {
   "counts": {
-   "hit": 0,
+   "hit": 54,
    "miss": 0,
-   "pending": 15
+   "pending": 67
   },
   "graded": [
    {
     "label": "CROWDED",
-    "market_id": "ETH-PERP",
+    "market_id": "SOL-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T073305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "SOL-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T093305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "SOL-PERP",
     "outcome": "pending",
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "SOL-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "SOL-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T153259Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T093305Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T233303Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T053307Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T093304Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "BTC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T053258Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T073304Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T093309Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "BTC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T153259Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "hit",
     "snapshot_id": "20261203T153001Z"
    },
    {
     "label": "CROWDED",
     "market_id": "ETH-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T154012Z"
    },
    {
     "label": "CROWDED",
     "market_id": "ETH-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T154443Z"
    },
    {
     "label": "CROWDED",
     "market_id": "ETH-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T155132Z"
    },
    {
     "label": "FRAGILE",
     "market_id": "ETH-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ETH-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T073305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T093305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261204T233303Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T053307Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T093304Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T053258Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T073304Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T093309Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ETH-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T153259Z"
    },
    {
     "label": "CROWDED",
     "market_id": "HYPE-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T153001Z"
    },
    {
     "label": "CROWDED",
     "market_id": "HYPE-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T154012Z"
    },
    {
     "label": "CROWDED",
     "market_id": "HYPE-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T154443Z"
    },
    {
     "label": "CROWDED",
     "market_id": "HYPE-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T155132Z"
    },
    {
     "label": "CROWDED",
     "market_id": "HYPE-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T073305Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T093305Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T233303Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T053307Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T093304Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T053258Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T073304Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T093309Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "HYPE-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T153259Z"
    },
    {
     "label": "CROWDED",
     "market_id": "ZEC-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T153001Z"
    },
    {
     "label": "CROWDED",
     "market_id": "ZEC-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T154012Z"
    },
    {
     "label": "CROWDED",
     "market_id": "ZEC-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T154443Z"
    },
    {
     "label": "CROWDED",
     "market_id": "ZEC-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261203T155132Z"
    },
    {
     "label": "CROWDED",
     "market_id": "ZEC-PERP",
-    "outcome": "pending",
+    "outcome": "hit",
     "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T073305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T093305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261204T233303Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T053307Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T093304Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "label": "FRAGILE",
+    "market_id": "ZEC-PERP",
+    "outcome": "hit",
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T093309Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "label": "CROWDED",
+    "market_id": "ZEC-PERP",
+    "outcome": "pending",
+    "snapshot_id": "20261206T133310Z"
    }
   ],
   "window_hours": 72
@@ -105,39 +741,63 @@
   "buckets": [
    {
     "bucket": "0.0-0.1",
-    "n": 3,
-    "predicted_mean": 0.0385,
-    "realised_frequency": 0.0
+    "n": 118,
+    "predicted_mean": 0.03526694915254237,
+    "realised_frequency": 0.00847457627118644
    },
    {
     "bucket": "0.1-0.2",
-    "n": 2,
-    "predicted_mean": 0.16,
-    "realised_frequency": 0.0
+    "n": 65,
+    "predicted_mean": 0.14605384615384617,
+    "realised_frequency": 0.03076923076923077
+   },
+   {
+    "bucket": "0.2-0.3",
+    "n": 56,
+    "predicted_mean": 0.25527678571428575,
+    "realised_frequency": 0.30357142857142855
+   },
+   {
+    "bucket": "0.3-0.4",
+    "n": 49,
+    "predicted_mean": 0.35115306122448975,
+    "realised_frequency": 0.42857142857142855
+   },
+   {
+    "bucket": "0.4-0.5",
+    "n": 49,
+    "predicted_mean": 0.4466122448979592,
+    "realised_frequency": 0.4489795918367347
    },
    {
     "bucket": "0.5-0.6",
-    "n": 1,
-    "predicted_mean": 0.545,
-    "realised_frequency": 0.0
+    "n": 47,
+    "predicted_mean": 0.5536808510638298,
+    "realised_frequency": 0.5957446808510638
+   },
+   {
+    "bucket": "0.6-0.7",
+    "n": 35,
+    "predicted_mean": 0.6522,
+    "realised_frequency": 0.5714285714285714
    },
    {
     "bucket": "0.7-0.8",
-    "n": 1,
-    "predicted_mean": 0.757,
-    "realised_frequency": 1.0
+    "n": 25,
+    "predicted_mean": 0.7426600000000001,
+    "realised_frequency": 0.72
    },
    {
     "bucket": "0.8-0.9",
-    "n": 2,
-    "predicted_mean": 0.839,
-    "realised_frequency": 1.0
+    "n": 18,
+    "predicted_mean": 0.8536111111111111,
+    "realised_frequency": 0.9444444444444444
    },
    {
     "bucket": "0.9-1.0",
-    "n": 3,
-    "predicted_mean": 0.9580000000000001,
-    "realised_frequency": 1.0
+    "n": 19,
+    "predicted_mean": 0.9597105263157895,
+    "realised_frequency": 0.9473684210526315
    }
   ],
   "graded": [
@@ -236,10 +896,3762 @@
     "market_id": "PGL_26DEC03_AURNIP_TT.2",
     "outcome": 1.0,
     "snapshot_id": "20261203T153001Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 8.100000000000014e-05,
+    "fair_price": 0.991,
+    "market_id": "MN_01_HOUSE_2026.DEM",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.011024999999999997,
+    "fair_price": 0.895,
+    "market_id": "NBA_26DEC03_CLECHI_SP.CLE_2",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.21622499999999997,
+    "fair_price": 0.535,
+    "market_id": "NFL_26DEC03_KCLAR_ML.KC",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0004,
+    "fair_price": 0.02,
+    "market_id": "CLAUDE_OPUS_BY.26DEC03",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00011025000000000001,
+    "fair_price": 0.0105,
+    "market_id": "ELON_TWEETS_26DEC04.300_319",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 6.25e-06,
+    "fair_price": 0.0025,
+    "market_id": "HOUTHIS_ENTER_ADEN_BY.26NOV30",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T155132Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.04202499999999999,
+    "fair_price": 0.205,
+    "market_id": "NBA_26DEC03_UTAPOR_ML.UTA",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.255025,
+    "fair_price": 0.505,
+    "market_id": "NBA_26DEC03_UTAPOR_SP.POR_10",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.1444,
+    "fair_price": 0.38,
+    "market_id": "NHL_26DEC03_DALSEA_SP.SEA_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0030250000000000055,
+    "fair_price": 0.945,
+    "market_id": "NHL_26DEC03_UTAVGK_SP.VGK_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0011902500000000001,
+    "fair_price": 0.0345,
+    "market_id": "ELON_TWEETS_26DEC04.320_339",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00044099999999999993,
+    "fair_price": 0.020999999999999998,
+    "market_id": "ELON_TWEETS_26DEC05.LT40",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T024510Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0008702500000000048,
+    "fair_price": 0.9704999999999999,
+    "market_id": "ANTH_VAL_26DEC31.GTE_1P6T",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.390625,
+    "fair_price": 0.375,
+    "market_id": "PGL_26DEC04_G2LEG_ML.G2",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.06786024999999997,
+    "fair_price": 0.7395,
+    "market_id": "MSFT_HIT_26DEC.LOW465",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.12531599999999998,
+    "fair_price": 0.646,
+    "market_id": "MSFT_HIT_26NOV30.LOW457P5",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T093305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.030800249999999998,
+    "fair_price": 0.8245,
+    "market_id": "NVDA_HIT_26DEC.LOW144",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.09641025,
+    "fair_price": 0.6895,
+    "market_id": "NVDA_HIT_26NOV30.LOW144",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.10144225,
+    "fair_price": 0.6815,
+    "market_id": "PLTR_HIT_26DEC.LOW180",
+    "outcome": 1.0,
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.09302500000000002,
+    "fair_price": 0.695,
+    "market_id": "PGL_26DEC03_FURONE_M1ML.FUR",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.3481000000000001,
+    "fair_price": 0.41,
+    "market_id": "PGL_26DEC03_FUTTS_ML.FUT",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07562500000000001,
+    "fair_price": 0.725,
+    "market_id": "PGL_26DEC04_AUR100T_M1ML.AUR",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.245025,
+    "fair_price": 0.505,
+    "market_id": "PGL_26DEC04_AUR100T_M2ML.AUR",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.10889999999999997,
+    "fair_price": 0.67,
+    "market_id": "PGL_26DEC04_AUR100T_ML.AUR",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.08614224999999999,
+    "fair_price": 0.2935,
+    "market_id": "PGL_26DEC04_AUR100T_SP.100T_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.4096,
+    "fair_price": 0.36,
+    "market_id": "PGL_26DEC04_AUR100T_SP.AUR_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.245025,
+    "fair_price": 0.495,
+    "market_id": "PGL_26DEC04_AUR100T_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18489999999999998,
+    "fair_price": 0.43,
+    "market_id": "DL_26DEC04_RISEAUR_ML.RISE",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.021609000000000007,
+    "fair_price": 0.853,
+    "market_id": "ELON_TWEETS_26DEC04.340_359",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.018225,
+    "fair_price": 0.135,
+    "market_id": "ELON_TWEETS_26DEC04.360_379",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 3.6e-05,
+    "fair_price": 0.006,
+    "market_id": "ELON_TWEETS_26DEC04.380_399",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 3.0249999999999997e-05,
+    "fair_price": 0.0055,
+    "market_id": "ELON_TWEETS_26DEC04.400_419",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 2.499999999999999e-05,
+    "fair_price": 0.004999999999999999,
+    "market_id": "ELON_TWEETS_26DEC04.420_439",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.06375624999999997,
+    "fair_price": 0.7475,
+    "market_id": "MSFT_HIT_26DEC.LOW450",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.12180099999999998,
+    "fair_price": 0.651,
+    "market_id": "MSFT_HIT_26NOV30.LOW450",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0144,
+    "fair_price": 0.88,
+    "market_id": "PGL_26DEC03_FURONE_SP.FUR_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.013225,
+    "fair_price": 0.115,
+    "market_id": "PGL_26DEC03_FURONE_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00034224999999999994,
+    "fair_price": 0.0185,
+    "market_id": "META_HIT_26NOV30.LOW600",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.009506249999999997,
+    "fair_price": 0.09749999999999999,
+    "market_id": "META_HIT_26NOV30.LOW610",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.13801225,
+    "fair_price": 0.3715,
+    "market_id": "MSFT_HIT_26NOV30.HIGH480",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0004622500000000001,
+    "fair_price": 0.021500000000000002,
+    "market_id": "MSFT_HIT_26NOV30.HIGH502P5",
+    "outcome": 0.0,
+    "snapshot_id": "20261203T154443Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.17682024999999998,
+    "fair_price": 0.4205,
+    "market_id": "MSFT_HIT_26NOV30.LOW435",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0027562499999999996,
+    "fair_price": 0.0525,
+    "market_id": "MSFT_HIT_26NOV30.LOW442P5",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0038439999999999998,
+    "fair_price": 0.062,
+    "market_id": "MU_HIT_26NOV30.HIGH780",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.065025,
+    "fair_price": 0.255,
+    "market_id": "MU_HIT_26NOV30.LOW660_26NOV30",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T093305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.11526025000000002,
+    "fair_price": 0.3395,
+    "market_id": "MU_HIT_26NOV30.LOW690_26DEC01",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00050625,
+    "fair_price": 0.0225,
+    "market_id": "NVDA_HIT_26NOV30.HIGH156",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.002116,
+    "fair_price": 0.046,
+    "market_id": "NVDA_HIT_26NOV30.HIGH172",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000361,
+    "fair_price": 0.019,
+    "market_id": "NVDA_HIT_26NOV30.HIGH176",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.12460899999999998,
+    "fair_price": 0.353,
+    "market_id": "NVDA_HIT_26NOV30.LOW124",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T133320Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000256,
+    "fair_price": 0.016,
+    "market_id": "NVDA_HIT_26NOV30.LOW128",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000529,
+    "fair_price": 0.023,
+    "market_id": "NVDA_HIT_26NOV30.LOW132",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00837225,
+    "fair_price": 0.0915,
+    "market_id": "NVDA_HIT_26NOV30.LOW136",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.03802499999999998,
+    "fair_price": 0.805,
+    "market_id": "BUND_26DEC04_FCBSCP_ML.FCB",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0006002500000000001,
+    "fair_price": 0.0245,
+    "market_id": "BUND_26DEC04_FCBSCP_SP.SCP_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 3.0249999999999997e-05,
+    "fair_price": 0.0055,
+    "market_id": "BUND_26DEC04_FCBSCP_SP.SCP_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0002250000000000004,
+    "fair_price": 0.985,
+    "market_id": "BUND_26DEC04_FCBSCP_TT.0",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.378225,
+    "fair_price": 0.615,
+    "market_id": "BUND_26DEC04_FCBSCP_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.34809999999999997,
+    "fair_price": 0.41000000000000003,
+    "market_id": "DL_26DEC04_ICETRE_M1ML.ICE",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.44222500000000003,
+    "fair_price": 0.335,
+    "market_id": "DL_26DEC04_TLOG_ML.TL",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.403225,
+    "fair_price": 0.635,
+    "market_id": "DL_26DEC04_TLOG_SP.TL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.378225,
+    "fair_price": 0.385,
+    "market_id": "DL_26DEC04_TLOG_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.6320249999999998,
+    "fair_price": 0.20500000000000002,
+    "market_id": "ERE_26DEC04_TELGRO_ML.DRAW",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.44222500000000003,
+    "fair_price": 0.665,
+    "market_id": "ERE_26DEC04_TELGRO_ML.GRO",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.015625,
+    "fair_price": 0.125,
+    "market_id": "ERE_26DEC04_TELGRO_ML.TEL",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.08702499999999999,
+    "fair_price": 0.295,
+    "market_id": "LALIGA_26DEC04_ALAESP_ML.ALA",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.030624999999999996,
+    "fair_price": 0.175,
+    "market_id": "LALIGA_26DEC04_ALAESP_ML.ESP",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0011560000000000001,
+    "fair_price": 0.034,
+    "market_id": "LALIGA_26DEC04_ALAESP_SP.ALA_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.01113025,
+    "fair_price": 0.1055,
+    "market_id": "LALIGA_26DEC04_ALAESP_SP.ALA_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.000225,
+    "fair_price": 0.015,
+    "market_id": "LALIGA_26DEC04_ALAESP_SP.ESP_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000256,
+    "fair_price": 0.016,
+    "market_id": "LALIGA_26DEC04_ALAESP_SP.ESP_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.08179600000000002,
+    "fair_price": 0.714,
+    "market_id": "LALIGA_26DEC04_ALAESP_TT.1",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.20976399999999998,
+    "fair_price": 0.542,
+    "market_id": "LALIGA_26DEC04_ALAESP_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.6162249999999999,
+    "fair_price": 0.21500000000000002,
+    "market_id": "LALIGA_26DEC04_ALAESP_TT.3",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.027224999999999992,
+    "fair_price": 0.16499999999999998,
+    "market_id": "LIGUE1_26DEC04_TOUPSG_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.011025000000000002,
+    "fair_price": 0.10500000000000001,
+    "market_id": "LIGUE1_26DEC04_TOUPSG_ML.TOU",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.29648025,
+    "fair_price": 0.5445,
+    "market_id": "LIGUE1_26DEC04_TOUPSG_PP.BTTS",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.021170249999999988,
+    "fair_price": 0.8545,
+    "market_id": "LIGUE1_26DEC04_TOUPSG_SP.PSG_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00164025,
+    "fair_price": 0.0405,
+    "market_id": "LIGUE1_26DEC04_TOUPSG_SP.PSG_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0012250000000000002,
+    "fair_price": 0.035,
+    "market_id": "LIGUE1_26DEC04_TOUPSG_SP.TOU_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00015624999999999998,
+    "fair_price": 0.012499999999999999,
+    "market_id": "LIGUE1_26DEC04_TOUPSG_SP.TOU_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.24009999999999998,
+    "fair_price": 0.49,
+    "market_id": "LIGUE1_26DEC04_TOUPSG_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.011024999999999997,
+    "fair_price": 0.895,
+    "market_id": "SERIEA_26DEC04_BOLROMA_ML.BOL",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.019600000000000003,
+    "fair_price": 0.14,
+    "market_id": "SERIEA_26DEC04_BOLROMA_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.245025,
+    "fair_price": 0.495,
+    "market_id": "SERIEA_26DEC04_BOLROMA_ML.ROMA",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.016900000000000002,
+    "fair_price": 0.13,
+    "market_id": "SERIEA_26DEC04_BOLROMA_PP.BTTS",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0012250000000000002,
+    "fair_price": 0.035,
+    "market_id": "SERIEA_26DEC04_BOLROMA_SP.BOL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00050625,
+    "fair_price": 0.0225,
+    "market_id": "SERIEA_26DEC04_BOLROMA_SP.BOL_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07209225000000001,
+    "fair_price": 0.2685,
+    "market_id": "SERIEA_26DEC04_BOLROMA_SP.ROMA_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.011025000000000002,
+    "fair_price": 0.10500000000000001,
+    "market_id": "SERIEA_26DEC04_BOLROMA_SP.ROMA_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.024025,
+    "fair_price": 0.155,
+    "market_id": "SERIEA_26DEC04_BOLROMA_TT.1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.08179600000000002,
+    "fair_price": 0.28600000000000003,
+    "market_id": "SERIEA_26DEC04_BOLROMA_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.00018224999999999998,
+    "fair_price": 0.0135,
+    "market_id": "DL_26DEC04_ICETRE_M2ML.ICE",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.34809999999999997,
+    "fair_price": 0.41000000000000003,
+    "market_id": "DL_26DEC04_ICETRE_ML.ICE",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.275625,
+    "fair_price": 0.475,
+    "market_id": "DL_26DEC04_ICETRE_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.2916,
+    "fair_price": 0.45999999999999996,
+    "market_id": "DL_26DEC04_TTFL_M1ML.TT",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.16402500000000003,
+    "fair_price": 0.405,
+    "market_id": "DL_26DEC04_TTFL_M2ML.TT",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07022500000000001,
+    "fair_price": 0.265,
+    "market_id": "DL_26DEC04_TYPV_SP.PV_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.235225,
+    "fair_price": 0.515,
+    "market_id": "DL_26DEC04_TYPV_SP.TY_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.22515025000000002,
+    "fair_price": 0.47450000000000003,
+    "market_id": "DL_26DEC04_TYPV_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.11764899999999998,
+    "fair_price": 0.34299999999999997,
+    "market_id": "DL_26DEC04_YESLGD_M1ML.YES",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.5184,
+    "fair_price": 0.28,
+    "market_id": "DL_26DEC04_YESLGD_M2ML.YES",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.3249000000000001,
+    "fair_price": 0.43,
+    "market_id": "LIT_PRICE_2026.DIP_02",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000256,
+    "fair_price": 0.016,
+    "market_id": "NVDA_HIT_26NOV30.HIGH160",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.008464000000000015,
+    "fair_price": 0.9079999999999999,
+    "market_id": "TRUMP_APPROVAL_26DEC04.35P0",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0002890000000000005,
+    "fair_price": 0.983,
+    "market_id": "TRUMP_APPROVAL_26DEC04.36P0",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0002560000000000005,
+    "fair_price": 0.984,
+    "market_id": "TRUMP_APPROVAL_26DEC04.37P0",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.047306250000000015,
+    "fair_price": 0.7825,
+    "market_id": "TRUMP_APPROVAL_26DEC04.38P0",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T233303Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000144,
+    "fair_price": 0.012,
+    "market_id": "TRUMP_APPROVAL_26DEC04.39P0",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000144,
+    "fair_price": 0.012,
+    "market_id": "TRUMP_APPROVAL_26DEC04.40P0",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T213313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.055224999999999996,
+    "fair_price": 0.765,
+    "market_id": "DL_26DEC04_TTFL_ML.TT",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.09922500000000001,
+    "fair_price": 0.315,
+    "market_id": "DL_26DEC04_TTFL_SP.FL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.16809999999999994,
+    "fair_price": 0.5900000000000001,
+    "market_id": "DL_26DEC04_TTFL_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.013225,
+    "fair_price": 0.115,
+    "market_id": "DL_26DEC04_YESLGD_ML.YES",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.5184,
+    "fair_price": 0.72,
+    "market_id": "DL_26DEC04_YESLGD_SP.LGD_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.5112249999999999,
+    "fair_price": 0.28500000000000003,
+    "market_id": "DL_26DEC04_YESLGD_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.4830249999999999,
+    "fair_price": 0.695,
+    "market_id": "NBA_26DEC04_PHIATL_ML.PHI",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.540225,
+    "fair_price": 0.265,
+    "market_id": "NBA_26DEC04_PHIATL_SP.ATL_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.4624000000000001,
+    "fair_price": 0.68,
+    "market_id": "NBA_26DEC04_PHIATL_SP.PHI_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.36,
+    "fair_price": 0.6,
+    "market_id": "NBA_26DEC04_PHIATL_SP.PHI_3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0625,
+    "fair_price": 0.25,
+    "market_id": "NBA_26DEC04_PHIATL_TT.224",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.046224999999999995,
+    "fair_price": 0.215,
+    "market_id": "NBA_26DEC04_PHIATL_TT.226",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.034225,
+    "fair_price": 0.185,
+    "market_id": "NBA_26DEC04_PHIATL_TT.227",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0256,
+    "fair_price": 0.16,
+    "market_id": "NBA_26DEC04_PHIATL_TT.228",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.016900000000000002,
+    "fair_price": 0.13,
+    "market_id": "NBA_26DEC04_PHIATL_TT.230",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.30250000000000005,
+    "fair_price": 0.45,
+    "market_id": "NHL_26DEC04_SJSNYI_ML.SJS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0324,
+    "fair_price": 0.18,
+    "market_id": "NHL_26DEC04_SJSNYI_SP.SJS_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0484,
+    "fair_price": 0.22,
+    "market_id": "NHL_26DEC04_SJSNYI_TT.6",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 2.499999999999999e-05,
+    "fair_price": 0.004999999999999999,
+    "market_id": "ELON_TWEETS_26DEC05.40_64",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.225625,
+    "fair_price": 0.525,
+    "market_id": "NBA_26DEC04_SASDAL_TT.225",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.011130250000000003,
+    "fair_price": 0.10550000000000001,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_ML.SDSU",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.544644,
+    "fair_price": 0.738,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS14",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.45562500000000006,
+    "fair_price": 0.675,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS15",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.6045062500000001,
+    "fair_price": 0.7775000000000001,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS16",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.50197225,
+    "fair_price": 0.7085,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS17",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.3249000000000001,
+    "fair_price": 0.5700000000000001,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS18",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.24009999999999998,
+    "fair_price": 0.49,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS19",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.22089999999999999,
+    "fair_price": 0.47,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_SP.BOIS20",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0026522500000000005,
+    "fair_price": 0.051500000000000004,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_TT.53",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.31979025,
+    "fair_price": 0.5655,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_TT.55",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0006002499999999999,
+    "fair_price": 0.024499999999999997,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_TT.57",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.189225,
+    "fair_price": 0.435,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_TT.59",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.1369,
+    "fair_price": 0.37,
+    "market_id": "NCAAF_26DEC04_SDSUBOIS_TT.61",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.4830249999999999,
+    "fair_price": 0.695,
+    "market_id": "NCAAF_26DEC04_TTUUTAH_ML.TTU",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.038025,
+    "fair_price": 0.195,
+    "market_id": "NCAAF_26DEC04_TTUUTAH_SP.UTAH_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0006250000000000001,
+    "fair_price": 0.025,
+    "market_id": "NCAAF_26DEC04_TTUUTAH_SP.UTAH_13",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0324,
+    "fair_price": 0.18,
+    "market_id": "NCAAF_26DEC04_TTUUTAH_SP.UTAH_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0144,
+    "fair_price": 0.12,
+    "market_id": "NCAAF_26DEC04_TTUUTAH_SP.UTAH_3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.30802499999999994,
+    "fair_price": 0.445,
+    "market_id": "NCAAF_26DEC04_TTUUTAH_TT.57",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.11222499999999998,
+    "fair_price": 0.33499999999999996,
+    "market_id": "NCAAF_26DEC04_TTUUTAH_TT.71",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.235225,
+    "fair_price": 0.515,
+    "market_id": "NHL_26DEC04_BUFVAN_SP.BUF_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.003025,
+    "fair_price": 0.055,
+    "market_id": "NHL_26DEC04_BUFVAN_SP.VAN_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.130321,
+    "fair_price": 0.639,
+    "market_id": "NHL_26DEC04_BUFVAN_TT.5",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.024025,
+    "fair_price": 0.155,
+    "market_id": "NHL_26DEC04_CHISTL_ML.CHI",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0042250000000000005,
+    "fair_price": 0.065,
+    "market_id": "NHL_26DEC04_CHISTL_SP.CHI_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T013305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000169,
+    "fair_price": 0.013,
+    "market_id": "CLAUDE_OPUS_BY.26DEC04",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T233303Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 7.225000000000001e-05,
+    "fair_price": 0.0085,
+    "market_id": "ELON_TWEETS_26DEC05.65_89",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 2.499999999999999e-05,
+    "fair_price": 0.004999999999999999,
+    "market_id": "ELON_TWEETS_26DEC08.140_159",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.027225000000000013,
+    "fair_price": 0.835,
+    "market_id": "NBA_26DEC04_SASDAL_ML.SAS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.29702500000000004,
+    "fair_price": 0.545,
+    "market_id": "NBA_26DEC04_SASDAL_SP.SAS_10",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.366025,
+    "fair_price": 0.605,
+    "market_id": "NBA_26DEC04_SASDAL_SP.SAS_8",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.038025,
+    "fair_price": 0.195,
+    "market_id": "NHL_26DEC04_SEAANA_ML.SEA",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.010000000000000002,
+    "fair_price": 0.1,
+    "market_id": "NHL_26DEC04_SEAANA_SP.SEA_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.50765625,
+    "fair_price": 0.2875,
+    "market_id": "WH_PRESS_SEC_BY_2026.26DEC31",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.003249,
+    "fair_price": 0.057,
+    "market_id": "CCA_BA_2027.BAILEY",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00081225,
+    "fair_price": 0.0285,
+    "market_id": "CCA_BA_2027.COON",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000144,
+    "fair_price": 0.012,
+    "market_id": "CCA_BA_2027.EFIRA",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000256,
+    "fair_price": 0.016,
+    "market_id": "CCA_BA_2027.MADELEY",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 6.4e-05,
+    "fair_price": 0.008,
+    "market_id": "CCA_BA_2027.MADISON",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000256,
+    "fair_price": 0.016,
+    "market_id": "CCA_BA_2027.REEVES",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0017640000000000002,
+    "fair_price": 0.042,
+    "market_id": "CCA_BA_2027.REINSVE",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000256,
+    "fair_price": 0.016,
+    "market_id": "CCA_BA_2027.SEYDOUX",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.006972250000000001,
+    "fair_price": 0.0835,
+    "market_id": "CCA_BA_2027.ZENDAYA",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.43560000000000004,
+    "fair_price": 0.66,
+    "market_id": "PGL_26DEC05_NEMLEG_M2ML.NEM",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.1521,
+    "fair_price": 0.39,
+    "market_id": "PGL_26DEC05_NEMLEG_ML.NEM",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.43560000000000004,
+    "fair_price": 0.66,
+    "market_id": "PGL_26DEC05_NEMLEG_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0036000000000000008,
+    "fair_price": 0.060000000000000005,
+    "market_id": "PGL_26DEC05_NIPVIT_M2ML.NIP",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00027225000000000003,
+    "fair_price": 0.0165,
+    "market_id": "PGL_26DEC05_NIPVIT_ML.NIP",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0036000000000000064,
+    "fair_price": 0.94,
+    "market_id": "PGL_26DEC05_NIPVIT_SP.VIT_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0026010000000000004,
+    "fair_price": 0.051000000000000004,
+    "market_id": "PGL_26DEC05_NIPVIT_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.060024999999999995,
+    "fair_price": 0.245,
+    "market_id": "PGL_26DEC05_ONEMOUZ_M1ML.ONE",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.009025,
+    "fair_price": 0.095,
+    "market_id": "META_HIT_26NOV30.LOW620",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.001521,
+    "fair_price": 0.039,
+    "market_id": "MU_HIT_26NOV30.HIGH810",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.19448100000000004,
+    "fair_price": 0.5589999999999999,
+    "market_id": "PGL_26DEC05_NAVIBB_M1ML.NAVI",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.140625,
+    "fair_price": 0.625,
+    "market_id": "PGL_26DEC05_NAVIBB_M2ML.NAVI",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T093304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.136161,
+    "fair_price": 0.631,
+    "market_id": "PGL_26DEC05_NAVIBB_SP.NAVI_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T093304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.140625,
+    "fair_price": 0.375,
+    "market_id": "PGL_26DEC05_NAVIBB_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T093304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0007840000000000001,
+    "fair_price": 0.028,
+    "market_id": "PGL_26DEC05_ONEMOUZ_SP.MOUZ_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T093304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.386884,
+    "fair_price": 0.378,
+    "market_id": "PGL_26DEC05_ONEMOUZ_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T073325Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0025502499999999996,
+    "fair_price": 0.050499999999999996,
+    "market_id": "TSLA_HIT_26NOV30.LOW405",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T193301Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0001,
+    "fair_price": 0.01,
+    "market_id": "EPL_26DEC05_CHELIV_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.018225,
+    "fair_price": 0.135,
+    "market_id": "EPL_26DEC05_CHELIV_PP.BTTS",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.028899999999999974,
+    "fair_price": 0.8300000000000001,
+    "market_id": "EPL_26DEC05_CHELIV_SP.CHE_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.49070025,
+    "fair_price": 0.2995,
+    "market_id": "EPL_26DEC05_CHELIV_SP.CHE_2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.071289,
+    "fair_price": 0.267,
+    "market_id": "EPL_26DEC05_CHELIV_SP.LIV_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.015625,
+    "fair_price": 0.125,
+    "market_id": "EPL_26DEC05_CHELIV_SP.LIV_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.34809999999999997,
+    "fair_price": 0.41000000000000003,
+    "market_id": "EPL_26DEC05_CHELIV_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.003025,
+    "fair_price": 0.055,
+    "market_id": "EPL_26DEC05_CHELIV_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.140625,
+    "fair_price": 0.625,
+    "market_id": "LALIGA_26DEC05_RACDEP_ML.DEP",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07022500000000001,
+    "fair_price": 0.265,
+    "market_id": "LALIGA_26DEC05_RACDEP_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.021025000000000005,
+    "fair_price": 0.14500000000000002,
+    "market_id": "LALIGA_26DEC05_RACDEP_ML.RAC",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.065025,
+    "fair_price": 0.255,
+    "market_id": "LALIGA_26DEC05_RACDEP_SP.DEP_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.005112249999999999,
+    "fair_price": 0.0715,
+    "market_id": "LALIGA_26DEC05_RACDEP_SP.DEP_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0012250000000000002,
+    "fair_price": 0.035,
+    "market_id": "LALIGA_26DEC05_RACDEP_SP.RAC_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.009025,
+    "fair_price": 0.095,
+    "market_id": "LALIGA_26DEC05_RACDEP_SP.RAC_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.002025000000000004,
+    "fair_price": 0.955,
+    "market_id": "LALIGA_26DEC05_RACDEP_TT.0",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.6480250000000001,
+    "fair_price": 0.805,
+    "market_id": "LALIGA_26DEC05_RACDEP_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.018225,
+    "fair_price": 0.865,
+    "market_id": "PGL_26DEC05_AURFAL_M1ML.AUR",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.5476,
+    "fair_price": 0.26,
+    "market_id": "PGL_26DEC05_G2TS_M1ML.G2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0841,
+    "fair_price": 0.29,
+    "market_id": "EPL_26DEC05_AVLCRY_ML.AVL",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.4970250000000001,
+    "fair_price": 0.295,
+    "market_id": "EPL_26DEC05_AVLCRY_ML.DRAW",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.013224999999999997,
+    "fair_price": 0.11499999999999999,
+    "market_id": "EPL_26DEC05_AVLCRY_SP.AVL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0012250000000000002,
+    "fair_price": 0.035,
+    "market_id": "EPL_26DEC05_AVLCRY_SP.AVL_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.021025000000000005,
+    "fair_price": 0.14500000000000002,
+    "market_id": "EPL_26DEC05_AVLCRY_SP.CRY_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0012250000000000002,
+    "fair_price": 0.035,
+    "market_id": "EPL_26DEC05_AVLCRY_SP.CRY_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.172225,
+    "fair_price": 0.415,
+    "market_id": "EPL_26DEC05_BOUHUL_ML.BOU",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.08702499999999999,
+    "fair_price": 0.295,
+    "market_id": "EPL_26DEC05_BOUHUL_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.030624999999999996,
+    "fair_price": 0.175,
+    "market_id": "EPL_26DEC05_BOUHUL_SP.BOU_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0042250000000000005,
+    "fair_price": 0.065,
+    "market_id": "EPL_26DEC05_BOUHUL_SP.BOU_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.8271902499999999,
+    "fair_price": 0.0905,
+    "market_id": "EPL_26DEC05_BOUHUL_SP.HUL_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0004840000000000001,
+    "fair_price": 0.022000000000000002,
+    "market_id": "EPL_26DEC05_BOUHUL_SP.HUL_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.140625,
+    "fair_price": 0.375,
+    "market_id": "EPL_26DEC05_BOUHUL_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.018225,
+    "fair_price": 0.135,
+    "market_id": "EPL_26DEC05_LEEIPS_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0009,
+    "fair_price": 0.03,
+    "market_id": "EPL_26DEC05_LEEIPS_ML.IPS",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.286225,
+    "fair_price": 0.46499999999999997,
+    "market_id": "EPL_26DEC05_LEEIPS_PP.BTTS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0009609999999999999,
+    "fair_price": 0.031,
+    "market_id": "EPL_26DEC05_LEEIPS_SP.IPS_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 7.225000000000001e-05,
+    "fair_price": 0.0085,
+    "market_id": "EPL_26DEC05_LEEIPS_SP.IPS_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0081,
+    "fair_price": 0.09,
+    "market_id": "PGL_26DEC05_AURFAL_SP.FAL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 7.225000000000001e-05,
+    "fair_price": 0.0085,
+    "market_id": "ELON_TWEETS_26DEC05.140_164",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 2.499999999999999e-05,
+    "fair_price": 0.004999999999999999,
+    "market_id": "ELON_TWEETS_26DEC05.165_189",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T113304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 3.6e-05,
+    "fair_price": 0.006,
+    "market_id": "ELON_TWEETS_26DEC05.190_214",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T153305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 2.499999999999999e-05,
+    "fair_price": 0.004999999999999999,
+    "market_id": "ELON_TWEETS_26DEC05.215_239",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 3.6e-05,
+    "fair_price": 0.006,
+    "market_id": "ELON_TWEETS_26DEC05.240PLUS",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T053322Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.030624999999999996,
+    "fair_price": 0.175,
+    "market_id": "EPL_26DEC05_MUNCOV_ML.COV",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.00011025000000000001,
+    "fair_price": 0.0105,
+    "market_id": "EPL_26DEC05_MUNCOV_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0001690000000000003,
+    "fair_price": 0.987,
+    "market_id": "EPL_26DEC05_MUNCOV_ML.MUN",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0064,
+    "fair_price": 0.08,
+    "market_id": "EPL_26DEC05_MUNCOV_SP.COV_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0008702499999999999,
+    "fair_price": 0.0295,
+    "market_id": "EPL_26DEC05_MUNCOV_SP.COV_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0030250000000000055,
+    "fair_price": 0.945,
+    "market_id": "EPL_26DEC05_MUNCOV_SP.MUN_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0036,
+    "fair_price": 0.06,
+    "market_id": "LALIGA_26DEC05_RAYLEV_SP.LEV_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07562500000000001,
+    "fair_price": 0.275,
+    "market_id": "LALIGA_26DEC05_RAYLEV_SP.RAY_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.024025,
+    "fair_price": 0.155,
+    "market_id": "LALIGA_26DEC05_RAYLEV_SP.RAY_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0576,
+    "fair_price": 0.76,
+    "market_id": "LALIGA_26DEC05_RAYLEV_TT.1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.245025,
+    "fair_price": 0.505,
+    "market_id": "LALIGA_26DEC05_RAYLEV_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07840000000000001,
+    "fair_price": 0.28,
+    "market_id": "LALIGA_26DEC05_RAYLEV_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.11902499999999998,
+    "fair_price": 0.345,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_ML.AUX",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.44222500000000003,
+    "fair_price": 0.33499999999999996,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_ML.DRAW",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.10272025,
+    "fair_price": 0.3205,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_ML.LILL",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.028056249999999994,
+    "fair_price": 0.8325,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_PP.BTTS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0026010000000000004,
+    "fair_price": 0.051000000000000004,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_SP.AUX_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.015375999999999999,
+    "fair_price": 0.124,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_SP.AUX_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.06125625,
+    "fair_price": 0.2475,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_SP.LILL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.13322499999999998,
+    "fair_price": 0.365,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_SP.LILL_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.014762249999999985,
+    "fair_price": 0.8785000000000001,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_TT.1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.21622499999999997,
+    "fair_price": 0.46499999999999997,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.03591025,
+    "fair_price": 0.1895,
+    "market_id": "LIGUE1_26DEC05_LILLAUX_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.616225,
+    "fair_price": 0.215,
+    "market_id": "SERIEA_26DEC05_FROINT_ML.DRAW",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.31866025,
+    "fair_price": 0.5645,
+    "market_id": "SERIEA_26DEC05_FROINT_ML.FRO",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.055224999999999996,
+    "fair_price": 0.235,
+    "market_id": "SERIEA_26DEC05_FROINT_ML.INT",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.073441,
+    "fair_price": 0.271,
+    "market_id": "SERIEA_26DEC05_FROINT_SP.FRO_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.010712250000000001,
+    "fair_price": 0.10350000000000001,
+    "market_id": "SERIEA_26DEC05_FROINT_SP.FRO_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.016129,
+    "fair_price": 0.127,
+    "market_id": "SERIEA_26DEC05_FROINT_SP.INT_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.002116,
+    "fair_price": 0.046,
+    "market_id": "SERIEA_26DEC05_FROINT_SP.INT_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.05062499999999999,
+    "fair_price": 0.775,
+    "market_id": "SERIEA_26DEC05_FROINT_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0007022499999999983,
+    "fair_price": 0.9735,
+    "market_id": "BUND_26DEC05_SGESVW_TT.0",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.4830250000000001,
+    "fair_price": 0.305,
+    "market_id": "CFB_26DEC05_WAKEMIA_ML.WAKE",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.403225,
+    "fair_price": 0.635,
+    "market_id": "CFB_26DEC05_WAKEMIA_SP.MIA_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.265225,
+    "fair_price": 0.515,
+    "market_id": "CFB_26DEC05_WAKEMIA_SP.MIA_3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.198025,
+    "fair_price": 0.445,
+    "market_id": "CFB_26DEC05_WAKEMIA_SP.MIA_4",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.16810000000000003,
+    "fair_price": 0.41000000000000003,
+    "market_id": "CFB_26DEC05_WAKEMIA_SP.MIA_6",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.245025,
+    "fair_price": 0.505,
+    "market_id": "DL_26DEC05_NMSSTT_1MML.NMSS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T141236Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.20249999999999996,
+    "fair_price": 0.55,
+    "market_id": "DL_26DEC05_NMSSTT_2MML.NMSS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.20249999999999996,
+    "fair_price": 0.55,
+    "market_id": "DL_26DEC05_NMSSTT_SP.NMSS_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.20249999999999996,
+    "fair_price": 0.44999999999999996,
+    "market_id": "DL_26DEC05_NMSSTT_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.41602500000000003,
+    "fair_price": 0.645,
+    "market_id": "DL_26DEC05_TRELYNX_2MML.TRE",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.148225,
+    "fair_price": 0.385,
+    "market_id": "DL_26DEC05_TSLGD_1MML.TS",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.016900000000000002,
+    "fair_price": 0.87,
+    "market_id": "DL_26DEC05_TYNAVI_ML.TY",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.10889999999999997,
+    "fair_price": 0.67,
+    "market_id": "DL_26DEC05_TYNAVI_SP.TY_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.10595025000000001,
+    "fair_price": 0.3255,
+    "market_id": "DL_26DEC05_TYNAVI_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.4970250000000001,
+    "fair_price": 0.295,
+    "market_id": "EPL_26DEC05_NFOBHA_ML.DRAW",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.030624999999999996,
+    "fair_price": 0.175,
+    "market_id": "EPL_26DEC05_NFOBHA_SP.BHA_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.8372250000000001,
+    "fair_price": 0.915,
+    "market_id": "EPL_26DEC05_NFOBHA_TT.0",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.198025,
+    "fair_price": 0.445,
+    "market_id": "EPL_26DEC05_NFOBHA_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.055224999999999996,
+    "fair_price": 0.235,
+    "market_id": "EPL_26DEC05_NFOBHA_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.060024999999999995,
+    "fair_price": 0.245,
+    "market_id": "LALIGA_26DEC05_VILRSO_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.08122499999999999,
+    "fair_price": 0.285,
+    "market_id": "LALIGA_26DEC05_VILRSO_ML.RSO",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.2862249999999999,
+    "fair_price": 0.465,
+    "market_id": "LALIGA_26DEC05_VILRSO_ML.VIL",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.11594025000000002,
+    "fair_price": 0.6595,
+    "market_id": "LALIGA_26DEC05_VILRSO_PP.BTTS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.038025,
+    "fair_price": 0.195,
+    "market_id": "LALIGA_26DEC05_VILRSO_SP.RSO_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.008281,
+    "fair_price": 0.091,
+    "market_id": "LALIGA_26DEC05_VILRSO_SP.RSO_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.540225,
+    "fair_price": 0.265,
+    "market_id": "LALIGA_26DEC05_VILRSO_SP.VIL_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.015625,
+    "fair_price": 0.125,
+    "market_id": "LALIGA_26DEC05_VILRSO_SP.VIL_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.12249999999999998,
+    "fair_price": 0.65,
+    "market_id": "LALIGA_26DEC05_VILRSO_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.32433025,
+    "fair_price": 0.4305,
+    "market_id": "LALIGA_26DEC05_VILRSO_TT.3",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0012960000000000003,
+    "fair_price": 0.036000000000000004,
+    "market_id": "NHL_26DEC05_DETBOS_ML.DET",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0007839999999999999,
+    "fair_price": 0.027999999999999997,
+    "market_id": "NHL_26DEC05_DETBOS_SP.DET_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.235225,
+    "fair_price": 0.485,
+    "market_id": "NHL_26DEC05_FLAMTL_ML.FLA",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.034225,
+    "fair_price": 0.185,
+    "market_id": "NHL_26DEC05_FLAMTL_SP.FLA_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.6400000000000001,
+    "fair_price": 0.2,
+    "market_id": "NHL_26DEC05_FLAMTL_SP.MTL_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.08122500000000002,
+    "fair_price": 0.715,
+    "market_id": "NHL_26DEC05_FLAMTL_TT.5",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.33062499999999995,
+    "fair_price": 0.575,
+    "market_id": "NHL_26DEC05_FLAMTL_TT.6",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0012250000000000002,
+    "fair_price": 0.035,
+    "market_id": "EPL_26DEC05_BREMCI_ML.BRE",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.6480249999999999,
+    "fair_price": 0.195,
+    "market_id": "EPL_26DEC05_BREMCI_ML.DRAW",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.6006250000000001,
+    "fair_price": 0.775,
+    "market_id": "EPL_26DEC05_BREMCI_ML.MCI",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.46172025,
+    "fair_price": 0.3205,
+    "market_id": "EPL_26DEC05_BREMCI_PP.BTTS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.015625,
+    "fair_price": 0.125,
+    "market_id": "EPL_26DEC05_BREMCI_SP.BRE_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0018062499999999997,
+    "fair_price": 0.042499999999999996,
+    "market_id": "EPL_26DEC05_BREMCI_SP.BRE_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.057840249999999996,
+    "fair_price": 0.2405,
+    "market_id": "EPL_26DEC05_BREMCI_SP.MCI_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0012602500000000003,
+    "fair_price": 0.035500000000000004,
+    "market_id": "EPL_26DEC05_BREMCI_SP.MCI_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.20702499999999996,
+    "fair_price": 0.545,
+    "market_id": "EPL_26DEC05_BREMCI_TT.1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.030624999999999996,
+    "fair_price": 0.175,
+    "market_id": "EPL_26DEC05_BREMCI_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0012602500000000003,
+    "fair_price": 0.035500000000000004,
+    "market_id": "EPL_26DEC05_BREMCI_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.04410000000000001,
+    "fair_price": 0.21000000000000002,
+    "market_id": "ERE_26DEC05_AZPSV_ML.AZ",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.055695999999999996,
+    "fair_price": 0.236,
+    "market_id": "ERE_26DEC05_AZPSV_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.18062500000000004,
+    "fair_price": 0.575,
+    "market_id": "ERE_26DEC05_AZPSV_ML.PSV",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0002560000000000005,
+    "fair_price": 0.984,
+    "market_id": "LALIGA_26DEC05_BARCEL_ML.BAR",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.00390625,
+    "fair_price": 0.0625,
+    "market_id": "LALIGA_26DEC05_BARCEL_ML.CEL",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000256,
+    "fair_price": 0.016,
+    "market_id": "LALIGA_26DEC05_BARCEL_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.5542802499999999,
+    "fair_price": 0.2555,
+    "market_id": "LALIGA_26DEC05_BARCEL_PP.BTTS",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.2601,
+    "fair_price": 0.49,
+    "market_id": "LALIGA_26DEC05_BARCEL_SP.BAR_2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00027225000000000003,
+    "fair_price": 0.0165,
+    "market_id": "LALIGA_26DEC05_BARCEL_SP.CEL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 1.2250000000000001e-05,
+    "fair_price": 0.0035,
+    "market_id": "LALIGA_26DEC05_BARCEL_SP.CEL_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.09302500000000002,
+    "fair_price": 0.695,
+    "market_id": "LALIGA_26DEC05_BARCEL_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.45495025,
+    "fair_price": 0.3255,
+    "market_id": "LALIGA_26DEC05_BARCEL_TT.3",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07562500000000001,
+    "fair_price": 0.725,
+    "market_id": "LIGUE1_26DEC05_STRLOR_TT.1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.01836025,
+    "fair_price": 0.1355,
+    "market_id": "LIGUE1_26DEC05_STRLOR_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.065025,
+    "fair_price": 0.255,
+    "market_id": "LIGUE1_26DEC05_STRLOR_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.28090000000000004,
+    "fair_price": 0.47,
+    "market_id": "NHL_26DEC05_NJDPIT_SP.NJD_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.004830250000000001,
+    "fair_price": 0.0695,
+    "market_id": "NHL_26DEC05_NJDPIT_SP.PIT_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0004202499999999985,
+    "fair_price": 0.9795,
+    "market_id": "NHL_26DEC05_NJDPIT_TT.5",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0144,
+    "fair_price": 0.12,
+    "market_id": "SERIEA_26DEC05_NAPLEC_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.540225,
+    "fair_price": 0.735,
+    "market_id": "SERIEA_26DEC05_NAPLEC_ML.NAP",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.01703025,
+    "fair_price": 0.1305,
+    "market_id": "SERIEA_26DEC05_NAPLEC_PP.BTTS",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00070225,
+    "fair_price": 0.0265,
+    "market_id": "SERIEA_26DEC05_NAPLEC_SP.LEC_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 7.225000000000001e-05,
+    "fair_price": 0.0085,
+    "market_id": "SERIEA_26DEC05_NAPLEC_SP.LEC_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07562500000000001,
+    "fair_price": 0.275,
+    "market_id": "SERIEA_26DEC05_NAPLEC_SP.NAP_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.018632250000000003,
+    "fair_price": 0.1365,
+    "market_id": "SERIEA_26DEC05_NAPLEC_TT.1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.2025,
+    "fair_price": 0.45,
+    "market_id": "DL_26DEC05_DKICE_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.30250000000000005,
+    "fair_price": 0.55,
+    "market_id": "DL_26DEC05_GLFL_1MML.GL",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.16810000000000003,
+    "fair_price": 0.59,
+    "market_id": "DL_26DEC05_GLFL_2MML.GL",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.355216,
+    "fair_price": 0.404,
+    "market_id": "DL_26DEC05_PV1WIN_2MML.PV",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.28090000000000004,
+    "fair_price": 0.53,
+    "market_id": "DL_26DEC05_YESCH_1MML.YES",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18062500000000004,
+    "fair_price": 0.575,
+    "market_id": "DL_26DEC05_YESCH_2MML.YES",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18062500000000004,
+    "fair_price": 0.575,
+    "market_id": "ERE_26DEC05_FORPEC_ML.DRAW",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.0841,
+    "fair_price": 0.29,
+    "market_id": "ERE_26DEC05_FORPEC_ML.FOR",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.034225,
+    "fair_price": 0.185,
+    "market_id": "ERE_26DEC05_FORPEC_ML.PEC",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.018632250000000003,
+    "fair_price": 0.1365,
+    "market_id": "NCAAF_26DEC05_TEXUGA_ML.TEX",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18062500000000004,
+    "fair_price": 0.575,
+    "market_id": "NCAAF_26DEC05_TEXUGA_SP.UGA_10",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.052440999999999995,
+    "fair_price": 0.771,
+    "market_id": "NCAAF_26DEC05_TEXUGA_SP.UGA_6",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.11902499999999998,
+    "fair_price": 0.655,
+    "market_id": "NCAAF_26DEC05_TEXUGA_SP.UGA_8",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.140625,
+    "fair_price": 0.625,
+    "market_id": "NCAAF_26DEC05_TEXUGA_SP.UGA_9",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.017030250000000014,
+    "fair_price": 0.8694999999999999,
+    "market_id": "NCAAF_26DEC05_TEXUGA_TT.41",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.04839999999999999,
+    "fair_price": 0.78,
+    "market_id": "NCAAF_26DEC05_TEXUGA_TT.45",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00028900000000000003,
+    "fair_price": 0.017,
+    "market_id": "NHL_26DEC05_WSHCGY_SP.CGY_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T213300Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 9.025e-05,
+    "fair_price": 0.0095,
+    "market_id": "TRUMP_TRUTH_26DEC04_11.0_19",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T153323Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.45495025,
+    "fair_price": 0.3255,
+    "market_id": "DL_26DEC05_GLFL_ML.GL",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.09922500000000001,
+    "fair_price": 0.315,
+    "market_id": "DL_26DEC05_GLFL_SP.GL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.17639999999999995,
+    "fair_price": 0.5800000000000001,
+    "market_id": "DL_26DEC05_GLFL_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.057840249999999996,
+    "fair_price": 0.2405,
+    "market_id": "DL_26DEC05_PV1WIN_ML.PV",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.14478025,
+    "fair_price": 0.3805,
+    "market_id": "DL_26DEC05_PV1WIN_SP.PV_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.31809599999999993,
+    "fair_price": 0.43600000000000005,
+    "market_id": "DL_26DEC05_PV1WIN_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.09333024999999999,
+    "fair_price": 0.3055,
+    "market_id": "DL_26DEC05_YESCH_ML.YES",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.08122500000000002,
+    "fair_price": 0.28500000000000003,
+    "market_id": "DL_26DEC05_YESCH_SP.YES_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T173307Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.17682024999999998,
+    "fair_price": 0.5795,
+    "market_id": "DL_26DEC05_YESCH_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T193308Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18533025,
+    "fair_price": 0.5695,
+    "market_id": "NBA_26DEC05_BOSDET_TT.205",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.16402500000000003,
+    "fair_price": 0.595,
+    "market_id": "NBA_26DEC05_BOSDET_TT.206",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.24453024999999995,
+    "fair_price": 0.5055000000000001,
+    "market_id": "NBA_26DEC05_BOSDET_TT.207",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.275625,
+    "fair_price": 0.475,
+    "market_id": "NBA_26DEC05_BOSDET_TT.208",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.34222499999999995,
+    "fair_price": 0.41500000000000004,
+    "market_id": "NBA_26DEC05_BOSDET_TT.210",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18533025,
+    "fair_price": 0.5695,
+    "market_id": "NHL_26DEC05_COLNYR_ML.COL",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.024336,
+    "fair_price": 0.156,
+    "market_id": "NHL_26DEC05_COLNYR_SP.COL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.038220250000000004,
+    "fair_price": 0.1955,
+    "market_id": "NHL_26DEC05_COLNYR_SP.NYR_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.05546025000000002,
+    "fair_price": 0.7645,
+    "market_id": "NHL_26DEC05_COLNYR_TT.5",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.148225,
+    "fair_price": 0.615,
+    "market_id": "NHL_26DEC05_COLNYR_TT.6",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.002025,
+    "fair_price": 0.045,
+    "market_id": "NHL_26DEC05_TBLOTT_ML.TBL",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.000361,
+    "fair_price": 0.019,
+    "market_id": "NHL_26DEC05_TBLOTT_SP.TBL_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.30802499999999994,
+    "fair_price": 0.5549999999999999,
+    "market_id": "NHL_26DEC05_TBLOTT_TT.5",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.11902499999999998,
+    "fair_price": 0.345,
+    "market_id": "NHL_26DEC05_TBLOTT_TT.6",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.1296,
+    "fair_price": 0.36,
+    "market_id": "NHL_26DEC05_TORCAR_ML.TOR",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.11222499999999998,
+    "fair_price": 0.33499999999999996,
+    "market_id": "NHL_26DEC05_TORCAR_SP.CAR_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.015876,
+    "fair_price": 0.126,
+    "market_id": "NHL_26DEC05_TORCAR_SP.TOR_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.34047225000000003,
+    "fair_price": 0.4165,
+    "market_id": "NHL_26DEC05_TORCAR_TT.5",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.525625,
+    "fair_price": 0.275,
+    "market_id": "NHL_26DEC05_TORCAR_TT.6",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00366025,
+    "fair_price": 0.0605,
+    "market_id": "NHL_26DEC05_WPGVGK_SP.VGK_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.3364000000000001,
+    "fair_price": 0.5800000000000001,
+    "market_id": "NHL_26DEC05_WPGVGK_SP.WPG_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.13322499999999998,
+    "fair_price": 0.365,
+    "market_id": "NHL_26DEC05_WPGVGK_TT.5",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.063001,
+    "fair_price": 0.251,
+    "market_id": "NHL_26DEC05_WPGVGK_TT.6",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.30802499999999994,
+    "fair_price": 0.445,
+    "market_id": "NBA_26DEC05_BOSDET_ML.BOS",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.3721,
+    "fair_price": 0.39,
+    "market_id": "NBA_26DEC05_BOSDET_SP.BOS_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.39690000000000003,
+    "fair_price": 0.37,
+    "market_id": "NBA_26DEC05_BOSDET_SP.BOS_2",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.4489000000000001,
+    "fair_price": 0.32999999999999996,
+    "market_id": "NBA_26DEC05_BOSDET_SP.BOS_3",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.4760999999999999,
+    "fair_price": 0.31,
+    "market_id": "NBA_26DEC05_BOSDET_SP.BOS_4",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.555025,
+    "fair_price": 0.255,
+    "market_id": "NBA_26DEC05_BOSDET_SP.BOS_5",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.616225,
+    "fair_price": 0.215,
+    "market_id": "NBA_26DEC05_BOSDET_SP.BOS_6",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.265225,
+    "fair_price": 0.515,
+    "market_id": "NBA_26DEC05_BOSDET_SP.DET_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.007224999999999994,
+    "fair_price": 0.915,
+    "market_id": "NCAAF_26DEC05_INDUCLA_ML.IND",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.29702499999999993,
+    "fair_price": 0.5449999999999999,
+    "market_id": "NCAAF_26DEC05_INDUCLA_SP.IND_10",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.225625,
+    "fair_price": 0.475,
+    "market_id": "NCAAF_26DEC05_INDUCLA_SP.IND_13",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.16402500000000003,
+    "fair_price": 0.405,
+    "market_id": "NCAAF_26DEC05_INDUCLA_SP.IND_14",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.17222500000000002,
+    "fair_price": 0.41500000000000004,
+    "market_id": "NCAAF_26DEC05_INDUCLA_SP.IND_16",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.126025,
+    "fair_price": 0.645,
+    "market_id": "NCAAF_26DEC05_INDUCLA_TT.35",
+    "outcome": 1.0,
+    "snapshot_id": "20261205T233302Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07672899999999995,
+    "fair_price": 0.7230000000000001,
+    "market_id": "NCAAF_26DEC05_INDUCLA_TT.37",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.011130249999999984,
+    "fair_price": 0.8945000000000001,
+    "market_id": "NCAAF_26DEC05_INDUCLA_TT.41",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.1521,
+    "fair_price": 0.39,
+    "market_id": "NHL_26DEC05_PHIMIN_ML.PHI",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.148225,
+    "fair_price": 0.385,
+    "market_id": "NHL_26DEC05_PHIMIN_SP.MIN_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.02295225,
+    "fair_price": 0.1515,
+    "market_id": "NHL_26DEC05_PHIMIN_SP.PHI_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.20748025,
+    "fair_price": 0.4555,
+    "market_id": "NHL_26DEC05_PHIMIN_TT.5",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07371225,
+    "fair_price": 0.2715,
+    "market_id": "NHL_26DEC05_PHIMIN_TT.6",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.05929225,
+    "fair_price": 0.2435,
+    "market_id": "GOOG_YEAR_IN_SEARCH_2026.26DEC05",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.010608999999999999,
+    "fair_price": 0.103,
+    "market_id": "MLS_2026_CHAMP.CLB",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T013318Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.390625,
+    "fair_price": 0.375,
+    "market_id": "NBA_26DEC05_MEMPOR_ML.MEM",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.378225,
+    "fair_price": 0.615,
+    "market_id": "NBA_26DEC05_MEMPOR_SP.POR_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.33062499999999995,
+    "fair_price": 0.575,
+    "market_id": "NBA_26DEC05_MEMPOR_SP.POR_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.30802499999999994,
+    "fair_price": 0.5549999999999999,
+    "market_id": "NBA_26DEC05_MEMPOR_SP.POR_3",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "polymarket_mirror",
+    "brier": 0.2916,
+    "fair_price": 0.54,
+    "market_id": "NBA_26DEC05_MEMPOR_SP.POR_4",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.225625,
+    "fair_price": 0.475,
+    "market_id": "NBA_26DEC05_MEMPOR_SP.POR_5",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18966025,
+    "fair_price": 0.4355,
+    "market_id": "NBA_26DEC05_MEMPOR_SP.POR_6",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.13322499999999998,
+    "fair_price": 0.365,
+    "market_id": "NBA_26DEC05_MEMPOR_SP.POR_8",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.028899999999999995,
+    "fair_price": 0.16999999999999998,
+    "market_id": "NBA_26DEC05_MEMPOR_TT.222",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.022650250000000007,
+    "fair_price": 0.15050000000000002,
+    "market_id": "NBA_26DEC05_MEMPOR_TT.223",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.018225,
+    "fair_price": 0.135,
+    "market_id": "NBA_26DEC05_MEMPOR_TT.224",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.015625,
+    "fair_price": 0.125,
+    "market_id": "NBA_26DEC05_MEMPOR_TT.225",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.009025,
+    "fair_price": 0.095,
+    "market_id": "NBA_26DEC05_MEMPOR_TT.228",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.08643600000000003,
+    "fair_price": 0.706,
+    "market_id": "NHL_26DEC05_DALVAN_SP.DAL_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.00207025,
+    "fair_price": 0.0455,
+    "market_id": "NHL_26DEC05_DALVAN_SP.VAN_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.17222500000000002,
+    "fair_price": 0.585,
+    "market_id": "NHL_26DEC05_DALVAN_TT.5",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.32433025,
+    "fair_price": 0.4305,
+    "market_id": "NHL_26DEC05_DALVAN_TT.6",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.04410000000000001,
+    "fair_price": 0.21000000000000002,
+    "market_id": "NHL_26DEC05_UTALAK_ML.UTA",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.007224999999999999,
+    "fair_price": 0.08499999999999999,
+    "market_id": "NHL_26DEC05_UTALAK_SP.UTA_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T033305Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.15602500000000002,
+    "fair_price": 0.395,
+    "market_id": "NHL_26DEC05_UTALAK_TT.5",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T053258Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.010100250000000002,
+    "fair_price": 0.1005,
+    "market_id": "NHL_26DEC05_UTALAK_TT.6",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T053258Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 2.499999999999999e-05,
+    "fair_price": 0.004999999999999999,
+    "market_id": "ELON_TWEETS_26DEC08.180_199",
+    "outcome": 0.0,
+    "snapshot_id": "20261205T033313Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 2.499999999999999e-05,
+    "fair_price": 0.004999999999999999,
+    "market_id": "ELON_TWEETS_26DEC08.200_219",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T053258Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 3.0249999999999997e-05,
+    "fair_price": 0.0055,
+    "market_id": "ELON_TWEETS_26DEC11.80_99",
+    "outcome": 0.0,
+    "snapshot_id": "20261204T173350Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18105025,
+    "fair_price": 0.5745,
+    "market_id": "PGL_26DEC06_NIPLEG_M2ML.NIP",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T073304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18966025,
+    "fair_price": 0.5645,
+    "market_id": "PGL_26DEC06_NAVIAUR_M1ML.NAVI",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T093309Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.48233025,
+    "fair_price": 0.3055,
+    "market_id": "PGL_26DEC06_NIPLEG_ML.NIP",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T073304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.16040024999999997,
+    "fair_price": 0.5995,
+    "market_id": "PGL_26DEC06_NIPLEG_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T073304Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.1369,
+    "fair_price": 0.63,
+    "market_id": "ERE_26DEC06_HEECAM_PP.BTTS",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.011130250000000003,
+    "fair_price": 0.10550000000000001,
+    "market_id": "ERE_26DEC06_HEECAM_SP.CAM_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.22944100000000003,
+    "fair_price": 0.47900000000000004,
+    "market_id": "ERE_26DEC06_HEECAM_SP.CAM_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.044732249999999994,
+    "fair_price": 0.2115,
+    "market_id": "ERE_26DEC06_HEECAM_SP.HEE_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.009216,
+    "fair_price": 0.096,
+    "market_id": "ERE_26DEC06_HEECAM_SP.HEE_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07896100000000002,
+    "fair_price": 0.719,
+    "market_id": "ERE_26DEC06_HEECAM_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.1444,
+    "fair_price": 0.38,
+    "market_id": "ERE_26DEC06_HEECAM_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.04000000000000001,
+    "fair_price": 0.2,
+    "market_id": "LALIGA_26DEC06_OSAELC_ML.DRAW",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0081,
+    "fair_price": 0.09,
+    "market_id": "LALIGA_26DEC06_OSAELC_ML.ELC",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.5527922500000001,
+    "fair_price": 0.7435,
+    "market_id": "LALIGA_26DEC06_OSAELC_PP.BTTS",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0011902499999999997,
+    "fair_price": 0.034499999999999996,
+    "market_id": "LALIGA_26DEC06_OSAELC_SP.ELC_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0004202499999999999,
+    "fair_price": 0.020499999999999997,
+    "market_id": "LALIGA_26DEC06_OSAELC_SP.ELC_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.47472100000000006,
+    "fair_price": 0.311,
+    "market_id": "LALIGA_26DEC06_OSAELC_SP.OSA_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.017161000000000003,
+    "fair_price": 0.131,
+    "market_id": "LALIGA_26DEC06_OSAELC_SP.OSA_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.354025,
+    "fair_price": 0.595,
+    "market_id": "LALIGA_26DEC06_OSAELC_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.17766225,
+    "fair_price": 0.4215,
+    "market_id": "LALIGA_26DEC06_OSAELC_TT.3",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T133310Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.45495025,
+    "fair_price": 0.3255,
+    "market_id": "PGL_26DEC06_NAVIAUR_M2ML.NAVI",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.09000000000000002,
+    "fair_price": 0.7,
+    "market_id": "PGL_26DEC06_NAVIAUR_ML.NAVI",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.45495025,
+    "fair_price": 0.3255,
+    "market_id": "PGL_26DEC06_NAVIAUR_SP.NAVI_1",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.45495025,
+    "fair_price": 0.6745,
+    "market_id": "PGL_26DEC06_NAVIAUR_TT.2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.46854025,
+    "fair_price": 0.3155,
+    "market_id": "SERIEA_26DEC06_GENTOR_ML.DRAW",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.18062499999999998,
+    "fair_price": 0.425,
+    "market_id": "SERIEA_26DEC06_GENTOR_ML.GEN",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.07022500000000001,
+    "fair_price": 0.265,
+    "market_id": "SERIEA_26DEC06_GENTOR_ML.TOR",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.265225,
+    "fair_price": 0.485,
+    "market_id": "SERIEA_26DEC06_GENTOR_PP.BTTS",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.034225,
+    "fair_price": 0.185,
+    "market_id": "SERIEA_26DEC06_GENTOR_SP.GEN_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.004290250000000001,
+    "fair_price": 0.0655,
+    "market_id": "SERIEA_26DEC06_GENTOR_SP.GEN_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.009025,
+    "fair_price": 0.095,
+    "market_id": "SERIEA_26DEC06_GENTOR_SP.TOR_1",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.0006002500000000001,
+    "fair_price": 0.0245,
+    "market_id": "SERIEA_26DEC06_GENTOR_SP.TOR_2",
+    "outcome": 0.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.10562499999999997,
+    "fair_price": 0.675,
+    "market_id": "SERIEA_26DEC06_GENTOR_TT.1",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.366025,
+    "fair_price": 0.395,
+    "market_id": "SERIEA_26DEC06_GENTOR_TT.2",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
+   },
+   {
+    "basis": "pascal_mid",
+    "brier": 0.6480249999999999,
+    "fair_price": 0.195,
+    "market_id": "SERIEA_26DEC06_GENTOR_TT.3",
+    "outcome": 1.0,
+    "snapshot_id": "20261206T113301Z"
    }
   ],
-  "mean_brier": 0.039446645833333335,
-  "n": 12
+  "mean_brier": 0.1409201995841996,
+  "n": 481
  },
- "snapshot_id": "20261204T024510Z"
+ "snapshot_id": "20261206T153259Z"
 }

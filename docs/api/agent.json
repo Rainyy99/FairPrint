@@ -2157,7 +2157,7 @@
    "stake": 100.0
   }
  ],
- "cash": -905.0799000000005,
+ "cash": -809.0465000000005,
  "closed_positions": [
   {
    "close_reason": "red_flags",
@@ -3950,14 +3950,26 @@
    "seq": 412,
    "snapshot_id": "20261204T024510Z",
    "stake": 100.0
+  },
+  {
+   "close_reason": "verdict_decay",
+   "desk": "perps",
+   "exit_price": 51536.7,
+   "guard_filled_units": 0.001863398018089868,
+   "guard_unfilled_units": 0.0,
+   "kind": "CLOSE",
+   "market_id": "BTC-PERP",
+   "pnl": -3.9666,
+   "print_price": 51641.35,
+   "seq": 413,
+   "snapshot_id": "20261204T053322Z",
+   "stake": 100.0
   }
  ],
- "entries_total": 412,
- "equity": -808.5909145456855,
+ "entries_total": 413,
+ "equity": -809.0465000000005,
  "marks_freshness": {
-  "fresh": [
-   "BTC-PERP"
-  ],
+  "fresh": [],
   "note": "positions not in 'fresh' are marked at their last known realisable value, never an invented one"
  },
  "notes": [
@@ -3970,25 +3982,8 @@
    "snapshot_id": "20261203T155132Z"
   }
  ],
- "open_positions": [
-  {
-   "desk": "perps",
-   "entry_price": 53665.4,
-   "kind": "OPEN",
-   "mark": 51781.2,
-   "market_id": "BTC-PERP",
-   "opened_label": "LEANING",
-   "seq": 1,
-   "side": "long",
-   "snapshot_id": "20261203T153001Z",
-   "stake": 100.0,
-   "units": 0.001863398018089868,
-   "unrealised_pnl": -3.5110145456849375,
-   "verdict_label": "LEANING",
-   "verdict_score": 81.97
-  }
- ],
- "realised_pnl": -10805.079900000004,
- "snapshot_id": "20261204T024510Z",
+ "open_positions": [],
+ "realised_pnl": -10809.046500000004,
+ "snapshot_id": "20261206T153259Z",
  "starting_balance": 10000.0
 }
