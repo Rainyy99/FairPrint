@@ -102,6 +102,635 @@
    "red_flags": [],
    "score": 90.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($398 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($398 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($398 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($398 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $1,002 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($398 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $1,076 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($398 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($398 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($398 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.705).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.705,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($358 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 1.0\u00a2 of the Polymarket mirror (0.725)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.725,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $47 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $47 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($363 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.730)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.73,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $47 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($358 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.735)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.735,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $42 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $42 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($363 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.730)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.73,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $42 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "One holder is 76.5% of the listed short side ($364 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.730)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.73,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 85.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.740)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.74,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.740)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.74,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $24 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.9\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $24 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($354 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.740)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.74,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $24 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $62 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $62 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($343 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $62 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $68 \u2014 too thin to make an appeal economic.",
+    "The \u00b12% book holds only $68 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($343 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $68 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($343 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.2\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $1,035 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $1,028 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $1,061 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 76.5% of the listed short side ($344 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.745).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.745,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $89 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $89 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "One holder is 76.5% of the listed short side ($364 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information published by Bundesliga; a consensus of credible reporting may also be used) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.730)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.73,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "BUND_2027_CHAMP.BAY",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $89 \u2014 too thin to make an appeal economic."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }

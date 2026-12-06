@@ -127,6 +127,680 @@
    ],
    "score": 45.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 6.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($272 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.525)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.525,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($272 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($291 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.565)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.565,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($291 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($319 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.620)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.62,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($319 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.4\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($319 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.620)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.62,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($319 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Pascal's mid sits 2.4\u00a2 from the Polymarket mirror.",
+    "Spread is 7.1\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($271 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.55,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($271 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($355 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.4\u00a2 of the Polymarket mirror (0.685)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.685,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($355 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 5.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.685)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.685,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($352 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $56 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $56 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($394 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.770)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.77,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $56 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($394 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 6.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($391 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.760)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.76,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($391 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $10 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $10 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($402 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.780)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.78,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $10 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($402 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 3.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($400 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.775)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.775,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($400 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 7.0\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($394 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.770)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.77,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($394 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($404 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.785)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.785,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($404 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($404 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.790)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.79,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($404 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $25 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $25 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($407 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.790)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.79,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $25 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($407 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Spread is 4.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($406 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 1.1\u00a2 of the Polymarket mirror (0.800)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.8,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($406 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $30 \u2014 too thin to make an appeal economic.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "The \u00b12% book holds only $30 on the thin side \u2014 the desk's own size could not exit at this print.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($402 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.780)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.78,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $30 \u2014 too thin to make an appeal economic.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($402 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.2\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($402 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.780)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.78,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($402 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($399 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.780)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.78,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($399 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($404 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.785)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.785,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($404 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($404 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.785).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.785,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($404 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($407 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.790)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.79,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($407 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.1\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($438 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.850)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.85,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($438 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 3.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($435 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.845)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.845,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($435 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($438 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.850)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.85,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($438 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($427 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.5\u00a2 of the Polymarket mirror (0.825)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.825,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($427 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($433 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.840)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.84,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($433 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($438 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.850)."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.85,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($438 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "Concentrated OI: one holder is 97.1% of the listed long side ($435 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "bull_evidence": [
+    "Rules name their source (NPM data published at https://fe) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.845).",
+    "Tight book: 1.0\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.845,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "UNTRUSTWORTHY-SETTLEMENT",
+   "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
+   "red_flags": [
+    "Concentrated OI: one holder is 97.1% of the listed long side ($435 listed) \u2014 a settlement-relevant share in one hand."
+   ],
+   "score": 45.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
