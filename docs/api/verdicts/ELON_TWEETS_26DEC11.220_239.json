@@ -13,7 +13,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.07500000000000001,
+ "fair_price": 0.018,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "ELON_TWEETS_26DEC11.220_239",
@@ -37,6 +37,6 @@
   "source_name": "the 'Post Counter' figure for posts found at https://xtracker"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261206T133310Z",
  "standing_note": null
 }

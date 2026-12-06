@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the company that owns the first-place model (rank 1) and state their settlement values.",
+  "Tight book: 1.0\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.007,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "AI_BEST_MODEL_26DEC31.XAI",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x32c24495fa457397bd0b0be80bc7c11c9a6271cb8cee05a2bd9afaad0d7e21ec",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": false,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "d34f03e25fcb5edcf537a06651a7730d1017614e3829749d8ff8a098b5faf14d",
+  "settlement_values_stated": true,
+  "source_name": "the company that owns the first-place model (rank 1"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T133310Z",
+ "standing_note": null
+}

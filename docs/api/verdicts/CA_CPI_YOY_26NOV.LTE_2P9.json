@@ -1,0 +1,37 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the Statistics Canada Consumer Price Index monthly report released for November 2026 (https://www) and state their settlement values.",
+  "Tight book: 1.0\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": null,
+ "fair_price_basis": null,
+ "label": "INSUFFICIENT_DATA",
+ "market_id": "CA_CPI_YOY_26NOV.LTE_2P9",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0x5605b6edc4bbc165bafde2a73501d3f65782abee053ebb518623973225c93fdc",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "9b28b3071ae55822a24fd07a63d8716d8c18e7769f3e84ee951e6f7d8005e54b",
+  "settlement_values_stated": true,
+  "source_name": "the Statistics Canada Consumer Price Index monthly report released for November 2026 (https://www"
+ },
+ "score": 92.0,
+ "snapshot_id": "20261206T133310Z",
+ "standing_note": null
+}
