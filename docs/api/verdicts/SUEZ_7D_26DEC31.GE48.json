@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (IMF PortWatch) and state their settlement values.",
+  "Tight book: 1.6\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.08099999999999999,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "SUEZ_7D_26DEC31.GE48",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xfdbe4b63fbef07ba3a8c8ed67919806ecb2f254c4a9c5476a907aa178bb161f8",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "cc0868c143488a646411c616eaca5bb1a506f46a3d5eb8d419f94acf6e73a23e",
+  "settlement_values_stated": true,
+  "source_name": "IMF PortWatch"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

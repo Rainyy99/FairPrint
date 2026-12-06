@@ -1,0 +1,38 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "One holder is 100.0% of the listed long side ($4 listed)."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
+  "Pascal's mid is within 0.7\u00a2 of the Polymarket mirror (0.495).",
+  "Tight book: 0.4\u00a2 spread.",
+  "The \u00b12% book holds $2,500 on the thin side \u2014 the desk's size can exit at this print."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": 0.7000000000000006,
+ "fair_price": 0.495,
+ "fair_price_basis": "polymarket_mirror",
+ "label": "PRICED-RIGHT",
+ "market_id": "SERIEA_26DEC04_BOLROMA_ML.ROMA",
+ "red_flags": [],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xd3322de35d396382e6dc916e2412107288071043322233ad45bd0ce681388420",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "eafe1c000c01af2a5ee7849a8ae5eb12be086c23609ada40e8b0d4e4bf4be71c",
+  "settlement_values_stated": true,
+  "source_name": "the referenced on-chain Polygon condition itself"
+ },
+ "score": 90.0,
+ "snapshot_id": "20261204T193301Z",
+ "standing_note": null
+}
