@@ -102,6 +102,611 @@
    "red_flags": [],
    "score": 90.0,
    "snapshot_id": "20261204T024510Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.923).",
+    "Tight book: 1.6\u00a2 spread.",
+    "The \u00b12% book holds $3,868 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.923,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T053322Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.915).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $1,711 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.915,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T073305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.917).",
+    "Tight book: 1.3\u00a2 spread.",
+    "The \u00b12% book holds $3,737 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9175,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T093305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.920).",
+    "Tight book: 1.5\u00a2 spread.",
+    "The \u00b12% book holds $1,744 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9205,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T133320Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.917).",
+    "Tight book: 1.5\u00a2 spread.",
+    "The \u00b12% book holds $1,632 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9175,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T153305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.914).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $2,732 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9145,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T173350Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.918).",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $3,222 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.918,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T193301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.917).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $2,786 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.917,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T213313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.914).",
+    "Tight book: 1.3\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9145,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261204T233303Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.914).",
+    "Tight book: 0.8\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.914,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T013305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.914).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $2,012 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9145,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T033313Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.917).",
+    "Tight book: 0.7\u00a2 spread.",
+    "The \u00b12% book holds $1,773 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9175,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T053307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.920).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $1,195 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.92,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T073325Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.920).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $2,554 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.92,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T093304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.921).",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $1,938 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.921,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T113304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.920).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $2,176 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.92,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T141236Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.920).",
+    "Tight book: 1.5\u00a2 spread.",
+    "The \u00b12% book holds $1,127 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9205,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T153323Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.3\u00a2 of the Polymarket mirror (0.911).",
+    "Tight book: 0.9\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9115,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T173307Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.914).",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $1,151 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9145,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T193308Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.915).",
+    "Tight book: 1.1\u00a2 spread."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9155,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T213300Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.2\u00a2 of the Polymarket mirror (0.925).",
+    "Tight book: 1.1\u00a2 spread.",
+    "The \u00b12% book holds $1,476 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.925,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261205T233302Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.925).",
+    "Tight book: 1.1\u00a2 spread.",
+    "The \u00b12% book holds $3,452 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9255,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T013318Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.929).",
+    "Tight book: 0.6\u00a2 spread.",
+    "The \u00b12% book holds $2,829 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9295,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T033305Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.925).",
+    "Tight book: 1.0\u00a2 spread.",
+    "The \u00b12% book holds $3,439 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9255,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T053258Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.925).",
+    "Tight book: 0.8\u00a2 spread.",
+    "The \u00b12% book holds $2,959 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.925,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T073304Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.925).",
+    "Tight book: 0.9\u00a2 spread.",
+    "The \u00b12% book holds $6,243 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9255,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T093309Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.931).",
+    "Tight book: 1.4\u00a2 spread.",
+    "The \u00b12% book holds $1,323 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.931,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T113301Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.929).",
+    "Tight book: 1.3\u00a2 spread.",
+    "The \u00b12% book holds $2,993 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.9295,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T133310Z"
+  },
+  {
+   "bear_evidence": [
+    "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+    "One holder is 100.0% of the listed long side ($4 listed)."
+   ],
+   "bull_evidence": [
+    "Rules name their source (official information from Benjamin Netanyahu and the government of Israel) and state their settlement values.",
+    "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.927).",
+    "Tight book: 1.1\u00a2 spread.",
+    "The \u00b12% book holds $3,858 on the thin side \u2014 the desk's size can exit at this print."
+   ],
+   "data_timestamp": null,
+   "desk": "prediction",
+   "fair_price": 0.927,
+   "fair_price_basis": "polymarket_mirror",
+   "label": "PRICED-RIGHT",
+   "market_id": "NETANYAHU_OUT_BY.27JUN30",
+   "red_flags": [],
+   "score": 90.0,
+   "snapshot_id": "20261206T153259Z"
   }
  ]
 }
