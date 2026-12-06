@@ -1,0 +1,41 @@
+{
+ "bear_evidence": [
+  "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Not checked against its Polymarket mirror this cycle (inactive tier: no OI, no 24h trades).",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "No trade has ever tested this book and no interest is open \u2014 the print is untested."
+ ],
+ "bull_evidence": [
+  "Rules name their source (the median home value for all property types in the Washington, D) and state their settlement values.",
+  "Tight book: 1.6\u00a2 spread."
+ ],
+ "data_timestamp": null,
+ "desk": "prediction",
+ "divergence_cents": null,
+ "fair_price": 0.009999999999999998,
+ "fair_price_basis": "pascal_mid",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
+ "market_id": "DC_HOME_26DEC31.519_521K",
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
+ "rules_screen": {
+  "ambiguous": false,
+  "condition_id": "0xc4fa7f3ec4aeb8c8152243644984a7dc2dbc0f8d0aad4d145678f386db796ac0",
+  "deviation_clause": true,
+  "fallback_stated": true,
+  "half_settlement_stated": true,
+  "named_source": true,
+  "notes": [
+   "the exchange reserves the right to resolve differently in exceptional circumstances"
+  ],
+  "rules_changed_since_birth": false,
+  "rules_sha256": "88e9c6c2603a1b14bbf3f0c6993234d78dfc0adb0914fde2d7896a3f8ecd1129",
+  "settlement_values_stated": true,
+  "source_name": "the median home value for all property types in the Washington, D"
+ },
+ "score": 45.0,
+ "snapshot_id": "20261206T153259Z",
+ "standing_note": null
+}

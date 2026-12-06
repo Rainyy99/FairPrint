@@ -5,14 +5,14 @@
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.855).",
-  "Tight book: 1.2\u00a2 spread.",
-  "The \u00b12% book holds $4,040 on the thin side \u2014 the desk's size can exit at this print."
+  "Pascal's mid is within 1.0\u00a2 of the Polymarket mirror (0.805).",
+  "Tight book: 2.0\u00a2 spread.",
+  "The \u00b12% book holds $11,516 on the thin side \u2014 the desk's size can exit at this print."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.0,
- "fair_price": 0.855,
+ "divergence_cents": 0.9999999999999898,
+ "fair_price": 0.805,
  "fair_price_basis": "polymarket_mirror",
  "label": "PRICED-RIGHT",
  "market_id": "BUND_26DEC04_FCBSCP_ML.FCB",
@@ -33,6 +33,6 @@
   "source_name": "the referenced on-chain Polygon condition itself"
  },
  "score": 90.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261204T193301Z",
  "standing_note": null
 }

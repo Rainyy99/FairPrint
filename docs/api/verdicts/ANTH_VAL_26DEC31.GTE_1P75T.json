@@ -1,22 +1,22 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "Spread is 2.0\u00a2 \u2014 the print is a range, not a point.",
-  "Concentrated OI: one holder is 97.1% of the listed long side ($438 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 97.1% of the listed long side ($435 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "bull_evidence": [
   "Rules name their source (NPM data published at https://fe) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.850)."
+  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.845).",
+  "Tight book: 1.0\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": 0.0,
- "fair_price": 0.85,
+ "fair_price": 0.845,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "ANTH_VAL_26DEC31.GTE_1P75T",
  "red_flags": [
-  "Concentrated OI: one holder is 97.1% of the listed long side ($438 listed) \u2014 a settlement-relevant share in one hand."
+  "Concentrated OI: one holder is 97.1% of the listed long side ($435 listed) \u2014 a settlement-relevant share in one hand."
  ],
  "rules_screen": {
   "ambiguous": false,
@@ -35,6 +35,6 @@
   "source_name": "NPM data published at https://fe"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

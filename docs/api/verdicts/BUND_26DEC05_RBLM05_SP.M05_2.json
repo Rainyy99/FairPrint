@@ -7,13 +7,13 @@
  ],
  "bull_evidence": [
   "Rules name their source (the referenced on-chain Polygon condition itself) and state their settlement values.",
-  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.022).",
+  "Pascal's mid is within 0.1\u00a2 of the Polymarket mirror (0.017).",
   "Tight book: 1.3\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.10000000000000009,
- "fair_price": 0.0225,
+ "divergence_cents": 0.050000000000000044,
+ "fair_price": 0.017,
  "fair_price_basis": "polymarket_mirror",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "BUND_26DEC05_RBLM05_SP.M05_2",
@@ -36,6 +36,6 @@
   "source_name": "the referenced on-chain Polygon condition itself"
  },
  "score": 45.0,
- "snapshot_id": "20261204T024510Z",
+ "snapshot_id": "20261205T153323Z",
  "standing_note": null
 }

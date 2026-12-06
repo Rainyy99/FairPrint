@@ -8,12 +8,12 @@
  ],
  "bull_evidence": [
   "Rules name their source (a consensus of credible reporting) and state their settlement values.",
-  "Tight book: 1.0\u00a2 spread."
+  "Tight book: 0.9\u00a2 spread."
  ],
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.019,
+ "fair_price": 0.0195,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "CHN_TWN_CLASH_BY.26DEC31",
@@ -37,6 +37,6 @@
   "source_name": "a consensus of credible reporting"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

@@ -1,21 +1,25 @@
 {
  "bear_evidence": [
   "The rules reserve the exchange a right to resolve differently in exceptional circumstances.",
-  "One holder is 89.7% of the listed long side ($423 listed)."
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic.",
+  "Spread is 4.3\u00a2 \u2014 the print is a range, not a point.",
+  "The \u00b12% book holds only $0 on the thin side \u2014 the desk's own size could not exit at this print.",
+  "One holder is 89.7% of the listed long side ($438 listed)."
  ],
  "bull_evidence": [
   "Rules name their source (NPM data published at https://fe) and state their settlement values.",
-  "Pascal's mid is within 0.0\u00a2 of the Polymarket mirror (0.435).",
-  "Tight book: 1.0\u00a2 spread."
+  "Pascal's mid is within 1.0\u00a2 of the Polymarket mirror (0.460)."
  ],
  "data_timestamp": null,
  "desk": "prediction",
- "divergence_cents": 0.0,
- "fair_price": 0.435,
+ "divergence_cents": 0.9500000000000008,
+ "fair_price": 0.46,
  "fair_price_basis": "polymarket_mirror",
- "label": "PRICED-RIGHT",
+ "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "ANTH_VAL_26DEC31.GTE_2T",
- "red_flags": [],
+ "red_flags": [
+  "Deviation clause + thin book: the exchange may resolve differently, and the \u00b12% book holds only $0 \u2014 too thin to make an appeal economic."
+ ],
  "rules_screen": {
   "ambiguous": false,
   "condition_id": "0xf32da8a1740a0d58ffdf87343afefb0bcca4b355cc88e2dba8fd78a88a5308d2",
@@ -32,7 +36,7 @@
   "settlement_values_stated": true,
   "source_name": "NPM data published at https://fe"
  },
- "score": 90.0,
- "snapshot_id": "20261206T133310Z",
+ "score": 45.0,
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

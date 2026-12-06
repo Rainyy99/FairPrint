@@ -13,7 +13,7 @@
  "data_timestamp": null,
  "desk": "prediction",
  "divergence_cents": null,
- "fair_price": 0.16999999999999998,
+ "fair_price": 0.18,
  "fair_price_basis": "pascal_mid",
  "label": "UNTRUSTWORTHY-SETTLEMENT",
  "market_id": "BOE_DECISION_26DEC.NO_CHANGE",
@@ -37,6 +37,6 @@
   "source_name": "the change in basis points in the Bank Rate resulting from the December 2026 meeting of the Bank of England\u2019s Monetary Policy Committee, relative to the level it was prior to this meeting"
  },
  "score": 45.0,
- "snapshot_id": "20261206T133310Z",
+ "snapshot_id": "20261206T153259Z",
  "standing_note": null
 }

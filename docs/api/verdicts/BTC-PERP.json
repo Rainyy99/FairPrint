@@ -1,23 +1,27 @@
 {
  "bear_evidence": [
-  "One-sided crowd: OI asymmetry 0.89 (short side holds 0.44 of 0.47 total).",
-  "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself."
+  "One-sided crowd: OI asymmetry 0.90 (short side holds 0.44 of 0.46 total).",
+  "The venue's own funding prints disagree: settled records say -0.00003/h while /stats/markets prints +0.002850 with the opposite sign.",
+  "Mark-oracle divergence > 50 bps sustained over 3 straight candles.",
+  "The exit-side book is 100.0% the venue's own vAMM curve, not resting orders \u2014 depth that reprices as it is consumed, printed by the venue itself.",
+  "Recent flow feeds the crowd: 69% of $4,828 window flow adds to the short side."
  ],
  "bull_evidence": [
-  "Settled funding is unremarkable against its own history (+0.00000/h, 8h same-sign run, n=80).",
-  "Mark and oracle agree (-24 bps).",
-  "The visible book within \u00b12% covers 1193% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
+  "Settled funding is unremarkable against its own history (-0.00003/h, 2h same-sign run, n=80).",
+  "Mark and oracle agree (+3 bps).",
+  "The visible book within \u00b12% covers 1198% of the crowded side's open interest in raw dollars \u2014 subject to the vAMM caveat in the evidence, the crowd can leave at quoted prices."
  ],
- "data_timestamp": "2026-12-06T13:00:01Z",
+ "data_timestamp": "2026-12-06T15:00:01Z",
  "desk": "perps",
  "fair_price": null,
  "fair_price_basis": null,
- "label": "CROWDED",
+ "label": "FRAGILE",
  "market_id": "BTC-PERP",
  "red_flags": [
-  "One-sided crowd: OI asymmetry 0.89 (short side holds 0.44 of 0.47 total)."
+  "One-sided crowd: OI asymmetry 0.90 (short side holds 0.44 of 0.46 total).",
+  "Mark-oracle divergence > 50 bps sustained over 3 straight candles."
  ],
- "score": 65.54,
- "snapshot_id": "20261206T133310Z",
+ "score": 50.02,
+ "snapshot_id": "20261206T153259Z",
  "venue_disclosure": "Venue risk: Velocity is a small, rebuilt venue (successor to Drift, exploited Apr 2026); it paused 25-26 Nov 2026 and deposits/new accounts remain suspended. Every figure on this page is the venue's own print, checked \u2014 not endorsed."
 }
